@@ -6,10 +6,10 @@ import {
   getUserStudyPreferences, 
   setUserStudyPreferences, 
   getUserLessonStatus, 
-  setUserLessonStatus,
-  setLastStudiedLesson 
+  setUserLessonStatus
 } from '../utils/userStorage';
-import { parseLessonCode, extractUnitContext } from '../utils/unitNaming';
+import { extractUnitContext } from '../utils/unitNaming';
+import { Place, resumeIndex } from '../utils/places';
 import { renderGreekWithTonos } from '../utils/greekTypography';
 import { sanitizeEnglishPrompt, getProductionHint, ProductionHint } from '../utils/flashcardPrompt';
 import { triggerHaptic } from '../utils/haptics';
@@ -124,6 +124,9 @@ interface StudySessionProps {
   lessonId?: string;
   initialHideExcluded?: boolean;
   initialHideLearned?: boolean;
+  /** Saved place to open at. Read once, when the session mounts. */
+  resume?: Place | null;
+  onProgress?: (progress: Pick<Place, 'cardId' | 'position' | 'total' | 'finished'>) => void;
   onExit: () => void;
   onOpenHelp?: () => void;
   onOpenSettings?: () => void;
@@ -138,6 +141,8 @@ export const StudySession: React.FC<StudySessionProps> = ({
   lessonId,
   initialHideExcluded,
   initialHideLearned,
+  resume,
+  onProgress,
   onExit,
   onOpenHelp,
   onOpenSettings,
@@ -232,33 +237,8 @@ export const StudySession: React.FC<StudySessionProps> = ({
     onExit();
   }, [onExit, activeUser.id]);
 
-  // Automatically derive effective unit and lesson IDs
-  const effectiveUnitId = useMemo(() => {
-    if (unitId) return unitId;
-    if (initialCards.length > 0 && initialCards[0]?.id) {
-      const spMatch = initialCards[0].id.match(/^SP-U(\d+[A-Za-z]?)/i);
-      if (spMatch) {
-        return `unit-sp-${spMatch[1].toLowerCase()}`;
-      }
-      const a2p2Match = initialCards[0].id.match(/^A2P2-U(\d+[A-Za-z]?)/i);
-      if (a2p2Match) {
-        return `unit-a2p2-${a2p2Match[1].toLowerCase()}`;
-      }
-      const cypMatch = initialCards[0].id.match(/^CYP-U(\d+[A-Za-z]?)/i);
-      if (cypMatch) {
-        return `unit-cyp-${cypMatch[1].toLowerCase()}`;
-      }
-      const a2Match = initialCards[0].id.match(/^A2-U(\d+[A-Za-z]?)/i);
-      if (a2Match) {
-        return `unit-a2-${a2Match[1].toLowerCase()}`;
-      }
-      const match = initialCards[0].id.match(/U(\d+[A-Za-z]?)/i);
-      if (match) {
-        return `unit-${match[1].toLowerCase()}`;
-      }
-    }
-    return undefined;
-  }, [unitId, initialCards]);
+  // Only a lesson or unit session has one; mixed sessions must not claim a lesson.
+  const effectiveUnitId = unitId;
 
   const effectiveLessonId = useMemo(() => {
     if (lessonId) return lessonId;
@@ -349,7 +329,9 @@ export const StudySession: React.FC<StudySessionProps> = ({
     }, getActiveUserId())
   );
 
-  const [currentIndex, setCurrentIndex] = useState(0);
+  const [currentIndex, setCurrentIndex] = useState(() =>
+    resume ? resumeIndex(filteredCards.map((c) => c.id), resume) : 0
+  );
   const [isFlipped, setIsFlipped] = useState(false);
   const [hintStep, setHintStep] = useState<number>(0); // 0 = closed, 1 = Step 1 (first letters), 2 = Step 2 (more letters), 3 = Step 3 (sounds & guide)
   const [showNotesPeek, setShowNotesPeek] = useState<boolean>(false);
@@ -459,23 +441,8 @@ export const StudySession: React.FC<StudySessionProps> = ({
     return getProductionHint(currentCard);
   }, [currentCard]);
 
-  // Parse lesson code and unit context
-  const parsedLessonCode = useMemo(() => {
-    if (lessonNumber) return parseLessonCode(lessonNumber);
-    if (effectiveUnitId) return parseLessonCode(effectiveUnitId);
-    if (currentCard?.id) {
-      const cypMatch = currentCard.id.match(/^CYP-U(\d+[A-Za-z]?)/i);
-      if (cypMatch) return parseLessonCode(`unit-cyp-${cypMatch[1]}`);
-      const a2Match = currentCard.id.match(/^A2-U(\d+[A-Za-z]?)/i);
-      if (a2Match) return parseLessonCode(`unit-a2-${a2Match[1]}`);
-      const match = currentCard.id.match(/U(\d+[A-Za-z]?)/i);
-      if (match) return parseLessonCode(`unit-${match[1]}`);
-    }
-    return parseLessonCode('OG-01-A');
-  }, [lessonNumber, effectiveUnitId, currentCard]);
-
-  const displayLessonLabel = parsedLessonCode.lessonLabel;
-  const unitContext = useMemo(() => extractUnitContext(title), [title]);
+  const displayLessonLabel = unitId ? lessonNumber : undefined;
+  const unitContext = useMemo(() => (unitId ? extractUnitContext(title) : ''), [unitId, title]);
 
   const baseUrl = import.meta.env.BASE_URL.endsWith('/')
     ? import.meta.env.BASE_URL
@@ -530,6 +497,7 @@ export const StudySession: React.FC<StudySessionProps> = ({
         newlyUnlocked: freshlyUnlocked,
       });
       setShowCompletionModal(true);
+      onProgress?.({ cardId: null, position: 0, total: filteredCards.length, finished: true });
       triggerHaptic('success');
     } else {
       setCurrentIndex((prev) => prev + 1);
@@ -571,17 +539,11 @@ export const StudySession: React.FC<StudySessionProps> = ({
     }
   }, [audioSrc, playbackSpeed]);
 
-  // Track last studied lesson for Quick Resume
+  // Remember how far this session has got, so Home can resume it.
   useEffect(() => {
-    if (effectiveUnitId) {
-      setLastStudiedLesson({
-        unitId: effectiveUnitId,
-        lessonId: lessonId || effectiveUnitId,
-        title,
-        lessonLabel: parsedLessonCode.lessonLabel,
-      }, activeUser.id);
-    }
-  }, [effectiveUnitId, lessonId, title, parsedLessonCode.lessonLabel, activeUser.id]);
+    if (!currentCard?.id) return;
+    onProgress?.({ cardId: currentCard.id, position: currentIndex, total: filteredCards.length, finished: false });
+  }, [currentCard?.id, currentIndex, filteredCards.length]);
 
   // Single-source audio playback controller: stop previous and auto-play new card once
   useEffect(() => {
@@ -764,49 +726,51 @@ export const StudySession: React.FC<StudySessionProps> = ({
         </p>
 
         {/* Offer lesson status change */}
-        <div className="p-4 rounded-2xl bg-slate-900/90 border border-slate-800 space-y-3 text-left">
-          <div className="flex items-center justify-between">
-            <span className="text-xs font-bold uppercase tracking-wider text-slate-400">
-              Lesson Mastery Status
-            </span>
-            <span className="text-xs font-bold text-sky-400">
-              {displayLessonLabel}
-            </span>
-          </div>
-
-          {statusUpdateMessage && (
-            <div className="p-2.5 rounded-xl bg-emerald-950/70 border border-emerald-500/40 text-emerald-300 text-xs flex items-center gap-2">
-              <Check className="w-4 h-4 text-emerald-400 shrink-0" />
-              <span>{statusUpdateMessage}</span>
+        {unitId && (
+          <div className="p-4 rounded-2xl bg-slate-900/90 border border-slate-800 space-y-3 text-left">
+            <div className="flex items-center justify-between">
+              <span className="text-xs font-bold uppercase tracking-wider text-slate-400">
+                Lesson Mastery Status
+              </span>
+              <span className="text-xs font-bold text-sky-400">
+                {displayLessonLabel}
+              </span>
             </div>
-          )}
 
-          <p className="text-xs text-slate-400">
-            Update lesson status for your active profile:
-          </p>
+            {statusUpdateMessage && (
+              <div className="p-2.5 rounded-xl bg-emerald-950/70 border border-emerald-500/40 text-emerald-300 text-xs flex items-center gap-2">
+                <Check className="w-4 h-4 text-emerald-400 shrink-0" />
+                <span>{statusUpdateMessage}</span>
+              </div>
+            )}
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1">
-            {STATUS_OPTIONS.map((opt) => (
-              <button
-                key={opt.value}
-                type="button"
-                onClick={() => handleUpdateUnitStatus(opt.value)}
-                className={`p-2.5 rounded-xl text-xs font-semibold flex items-center gap-2 border transition-all text-left ${
-                  currentUnitStatus === opt.value
-                    ? opt.activeClasses
-                    : 'bg-slate-800/80 hover:bg-slate-700/80 border-slate-700 text-slate-300'
-                }`}
-              >
-                <span>{opt.icon}</span>
-                <span className="font-bold">{opt.label}</span>
-                {opt.endIcon && <span>{opt.endIcon}</span>}
-                {currentUnitStatus === opt.value && (
-                  <Check className="w-3.5 h-3.5 ml-auto text-current" />
-                )}
-              </button>
-            ))}
+            <p className="text-xs text-slate-400">
+              Update lesson status for your active profile:
+            </p>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1">
+              {STATUS_OPTIONS.map((opt) => (
+                <button
+                  key={opt.value}
+                  type="button"
+                  onClick={() => handleUpdateUnitStatus(opt.value)}
+                  className={`p-2.5 rounded-xl text-xs font-semibold flex items-center gap-2 border transition-all text-left ${
+                    currentUnitStatus === opt.value
+                      ? opt.activeClasses
+                      : 'bg-slate-800/80 hover:bg-slate-700/80 border-slate-700 text-slate-300'
+                  }`}
+                >
+                  <span>{opt.icon}</span>
+                  <span className="font-bold">{opt.label}</span>
+                  {opt.endIcon && <span>{opt.endIcon}</span>}
+                  {currentUnitStatus === opt.value && (
+                    <Check className="w-3.5 h-3.5 ml-auto text-current" />
+                  )}
+                </button>
+              ))}
+            </div>
           </div>
-        </div>
+        )}
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
           {ratingFilter !== 'all' && (
@@ -846,7 +810,7 @@ export const StudySession: React.FC<StudySessionProps> = ({
             onClick={handleExitSafely}
             className="px-5 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700 text-xs font-semibold"
           >
-            Back to Dashboard
+            Back to Home
           </button>
         </div>
       </div>
@@ -1017,13 +981,15 @@ export const StudySession: React.FC<StudySessionProps> = ({
               <ArrowLeft className="w-4 h-4" />
             </button>
             <div className="flex items-center gap-1.5 sm:gap-2 min-w-0 truncate">
-              <span className="text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded-lg bg-sky-500/15 text-sky-400 border border-sky-500/30 shrink-0">
-                {displayLessonLabel}
-              </span>
+              {displayLessonLabel && (
+                <span className="text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded-lg bg-sky-500/15 text-sky-400 border border-sky-500/30 shrink-0">
+                  {displayLessonLabel}
+                </span>
+              )}
               <span className="text-xs sm:text-sm text-slate-200 font-semibold truncate" title={title}>
                 {title}
               </span>
-              {unitContext && (
+              {unitContext && unitContext !== title && (
                 <span className="text-[10px] sm:text-xs text-slate-400 hidden md:inline shrink-0">
                   • {unitContext}
                 </span>
@@ -1895,49 +1861,51 @@ export const StudySession: React.FC<StudySessionProps> = ({
             </div>
 
             {/* Offer to change status of that lesson */}
-            <div className="p-4 rounded-2xl bg-slate-900/90 border border-slate-800 space-y-3 text-left">
-              <div className="flex items-center justify-between">
-                <span className="text-xs font-bold uppercase tracking-wider text-slate-400">
-                  Lesson Mastery Status
-                </span>
-                <span className="text-xs font-bold text-sky-400">
-                  {displayLessonLabel}
-                </span>
-              </div>
-
-              {statusUpdateMessage && (
-                <div className="p-2.5 rounded-xl bg-emerald-950/70 border border-emerald-500/40 text-emerald-300 text-xs flex items-center gap-2">
-                  <Check className="w-4 h-4 text-emerald-400 shrink-0" />
-                  <span>{statusUpdateMessage}</span>
+            {unitId && (
+              <div className="p-4 rounded-2xl bg-slate-900/90 border border-slate-800 space-y-3 text-left">
+                <div className="flex items-center justify-between">
+                  <span className="text-xs font-bold uppercase tracking-wider text-slate-400">
+                    Lesson Mastery Status
+                  </span>
+                  <span className="text-xs font-bold text-sky-400">
+                    {displayLessonLabel}
+                  </span>
                 </div>
-              )}
 
-              <p className="text-xs text-slate-400">
-                Update status for this lesson:
-              </p>
+                {statusUpdateMessage && (
+                  <div className="p-2.5 rounded-xl bg-emerald-950/70 border border-emerald-500/40 text-emerald-300 text-xs flex items-center gap-2">
+                    <Check className="w-4 h-4 text-emerald-400 shrink-0" />
+                    <span>{statusUpdateMessage}</span>
+                  </div>
+                )}
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1">
-                {STATUS_OPTIONS.map((opt) => (
-                  <button
-                    key={opt.value}
-                    type="button"
-                    onClick={() => handleUpdateUnitStatus(opt.value)}
-                    className={`p-2.5 rounded-xl text-xs font-semibold flex items-center gap-2 border transition-all text-left ${
-                      currentUnitStatus === opt.value
-                        ? opt.activeClasses
-                        : 'bg-slate-800/80 hover:bg-slate-700/80 border-slate-700 text-slate-300'
-                    }`}
-                  >
-                    <span>{opt.icon}</span>
-                    <span className="font-bold">{opt.label}</span>
-                    {opt.endIcon && <span>{opt.endIcon}</span>}
-                    {currentUnitStatus === opt.value && (
-                      <Check className="w-3.5 h-3.5 ml-auto text-current" />
-                    )}
-                  </button>
-                ))}
+                <p className="text-xs text-slate-400">
+                  Update status for this lesson:
+                </p>
+
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1">
+                  {STATUS_OPTIONS.map((opt) => (
+                    <button
+                      key={opt.value}
+                      type="button"
+                      onClick={() => handleUpdateUnitStatus(opt.value)}
+                      className={`p-2.5 rounded-xl text-xs font-semibold flex items-center gap-2 border transition-all text-left ${
+                        currentUnitStatus === opt.value
+                          ? opt.activeClasses
+                          : 'bg-slate-800/80 hover:bg-slate-700/80 border-slate-700 text-slate-300'
+                      }`}
+                    >
+                      <span>{opt.icon}</span>
+                      <span className="font-bold">{opt.label}</span>
+                      {opt.endIcon && <span>{opt.endIcon}</span>}
+                      {currentUnitStatus === opt.value && (
+                        <Check className="w-3.5 h-3.5 ml-auto text-current" />
+                      )}
+                    </button>
+                  ))}
+                </div>
               </div>
-            </div>
+            )}
 
             {/* Action Buttons */}
             <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-1">
@@ -1959,7 +1927,7 @@ export const StudySession: React.FC<StudySessionProps> = ({
                 onClick={handleExitSafely}
                 className="w-full sm:w-auto px-6 py-2.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-white text-xs font-bold shadow-lg shadow-sky-500/25 transition-all"
               >
-                Back to Dashboard
+                Back to Home
               </button>
             </div>
           </div>

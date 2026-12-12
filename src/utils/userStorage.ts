@@ -266,6 +266,7 @@ export function deleteUser(userId: string): boolean {
       `greek_deck_study_prefs_${userId}`,
       `greek_deck_daily_reviews_${userId}`,
       `greek_deck_last_lesson_${userId}`,
+      `greek_deck_recent_places_${userId}`,
       `greek_deck_learning_time_${userId}`,
     ];
     for (const k of keysToRemove) {
@@ -297,6 +298,7 @@ export function resetUserProgress(userId?: string): void {
       `greek_deck_study_prefs_${uid}`,
       `greek_deck_daily_reviews_${uid}`,
       `greek_deck_last_lesson_${uid}`,
+      `greek_deck_recent_places_${uid}`,
       `greek_deck_learning_time_${uid}`,
     ];
     for (const k of keysToRemove) {
@@ -483,26 +485,6 @@ export interface LastStudiedLesson {
   title: string;
   lessonLabel?: string;
   timestamp: string;
-}
-
-export function setLastStudiedLesson(
-  lesson: { unitId: string; lessonId: string; title: string; lessonLabel?: string },
-  userId?: string
-): void {
-  const uid = userId || getActiveUserId();
-  const data: LastStudiedLesson = {
-    ...lesson,
-    timestamp: new Date().toISOString(),
-  };
-  try {
-    const rawJson = JSON.stringify(data);
-    const key = `greek_deck_last_lesson_${uid}`;
-    localStorage.setItem(key, rawJson);
-    mirrorKeyToIndexedDB(key, rawJson);
-    if (typeof window !== 'undefined') {
-      window.dispatchEvent(new CustomEvent('greek_deck_last_lesson_change', { detail: data }));
-    }
-  } catch {}
 }
 
 export function getLastStudiedLesson(userId?: string): LastStudiedLesson | null {
