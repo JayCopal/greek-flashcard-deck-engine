@@ -1,223 +1,29 @@
-import React, { useState, useMemo } from 'react';
+import React, { useState } from 'react';
 import { 
   getLearningStatsComparison, 
-  DayHistoryItem, 
   formatDuration, 
   GREEK_RANKS 
 } from '../utils/learningTime';
 import { getActiveUser } from '../utils/userStorage';
-import { 
-  Clock, 
-  TrendingUp, 
-  Award, 
-  Flame, 
-  Calendar, 
-  Zap, 
-  Trophy, 
-  Sparkles, 
-  CheckCircle2, 
-  Lock, 
-  ArrowUpRight 
-} from 'lucide-react';
+import { Award, Calendar, Sparkles, CheckCircle2, Lock } from 'lucide-react';
 
-interface LearningTimeVisualizerProps {
-  onStartStudy?: () => void;
-}
-
-export const LearningTimeVisualizer: React.FC<LearningTimeVisualizerProps> = ({
-  onStartStudy,
-}) => {
+export const LearningTimeVisualizer: React.FC = () => {
   const activeUser = getActiveUser();
   const [viewRange, setViewRange] = useState<'7days' | '14days'>('7days');
-  const [selectedDay, setSelectedDay] = useState<DayHistoryItem | null>(null);
+  const [selectedDay, setSelectedDay] = useState<string | null>(null);
 
-  const stats = useMemo(() => getLearningStatsComparison(activeUser.id), [activeUser.id]);
+  // Read on every render so the parent's refresh reaches the chart.
+  const stats = getLearningStatsComparison(activeUser.id);
 
   const history = viewRange === '7days' ? stats.history7Days : stats.history14Days;
 
-  // Compute maximum seconds for scaling bar heights
-  const maxSeconds = useMemo(() => {
-    const dataMax = Math.max(...history.map((d) => d.seconds), 0);
-    // Ensure the goal line has space by taking max of data and 1.25 * goal
-    return Math.max(dataMax, stats.todayGoalSeconds * 1.25, 300); // at least 5 mins scale
-  }, [history, stats.todayGoalSeconds]);
+  // Scale bars so the goal line always has room (at least 5 minutes).
+  const maxSeconds = Math.max(...history.map((d) => d.seconds), stats.todayGoalSeconds * 1.25, 300);
 
-  // Set default selected day to today if none selected
-  const activeSelectedDay = selectedDay || history[history.length - 1];
+  const activeSelectedDay = history.find((d) => d.date === selectedDay) || history[history.length - 1];
 
   return (
     <div className="space-y-6">
-      {/* Motivational Banner / Coach Callout */}
-      <div className={`p-4 sm:p-5 rounded-2xl border transition-all relative overflow-hidden ${
-        stats.isAheadOfYesterday 
-          ? 'bg-gradient-to-r from-emerald-950/70 via-slate-900 to-teal-950/70 border-emerald-500/40 shadow-lg shadow-emerald-500/10' 
-          : stats.isGoalMet 
-          ? 'bg-gradient-to-r from-sky-950/70 via-slate-900 to-indigo-950/70 border-sky-500/40 shadow-lg shadow-sky-500/10'
-          : 'bg-gradient-to-r from-amber-950/60 via-slate-900 to-slate-900 border-amber-500/30 shadow-lg shadow-amber-500/10'
-      }`}>
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-          <div className="flex items-start gap-3.5">
-            <div className="text-3xl sm:text-4xl p-2 rounded-2xl bg-slate-800/80 border border-slate-700/80 shrink-0">
-              {stats.motivationalMessage.icon}
-            </div>
-            <div className="space-y-1">
-              <div className="flex items-center gap-2">
-                <span className="text-xs font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-slate-800/90 text-slate-300 border border-slate-700">
-                  Daily Momentum
-                </span>
-                {stats.isAheadOfYesterday && (
-                  <span className="text-xs font-extrabold text-emerald-400 flex items-center gap-0.5 animate-pulse">
-                    <ArrowUpRight className="w-3.5 h-3.5" /> Ahead of Yesterday!
-                  </span>
-                )}
-              </div>
-              <h3 className="text-base sm:text-lg font-bold text-white tracking-tight">
-                {stats.motivationalMessage.title}
-              </h3>
-              <p className="text-xs sm:text-sm text-slate-300 max-w-2xl leading-relaxed">
-                {stats.motivationalMessage.text}
-              </p>
-            </div>
-          </div>
-
-          {onStartStudy && (
-            <button
-              type="button"
-              onClick={onStartStudy}
-              className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-400 hover:to-indigo-400 text-white font-bold text-xs sm:text-sm shadow-md shadow-sky-500/25 transition-all hover:scale-[1.02] active:scale-95 shrink-0"
-            >
-              <Zap className="w-4 h-4 fill-current text-amber-300" />
-              <span>Study Now & Add Time</span>
-            </button>
-          )}
-        </div>
-      </div>
-
-      {/* Head-to-Head Comparisons Grid: Today vs Yesterday & This Week vs Last Week */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
-        {/* Today's Learning Time */}
-        <div className="glass-panel p-4 rounded-2xl border-slate-800 flex flex-col justify-between">
-          <div className="flex items-center justify-between text-slate-400">
-            <span className="text-xs font-semibold uppercase tracking-wider">Today's Focus</span>
-            <Clock className="w-4 h-4 text-sky-400" />
-          </div>
-          <div className="mt-2.5">
-            <div className="flex items-baseline gap-2">
-              <span className="text-2xl sm:text-3xl font-extrabold text-white">
-                {stats.todayFormatted}
-              </span>
-              <span className="text-xs text-slate-400 font-medium">
-                / {stats.todayGoalMinutes}m goal
-              </span>
-            </div>
-            {/* Progress bar towards goal */}
-            <div className="w-full bg-slate-800 h-2 rounded-full overflow-hidden mt-2">
-              <div
-                className={`h-full transition-all duration-500 ${
-                  stats.isGoalMet ? 'bg-gradient-to-r from-emerald-500 to-teal-400' : 'bg-sky-500'
-                }`}
-                style={{ width: `${stats.todayGoalProgressPct}%` }}
-              />
-            </div>
-            <p className="text-[11px] text-slate-400 mt-1.5 flex items-center justify-between">
-              <span>{stats.todayGoalProgressPct}% completed</span>
-              {stats.isGoalMet && <span className="text-emerald-400 font-semibold">Goal Met! ✓</span>}
-            </p>
-          </div>
-        </div>
-
-        {/* Comparison: Today vs Yesterday */}
-        <div className={`glass-panel p-4 rounded-2xl border transition-all flex flex-col justify-between ${
-          stats.isAheadOfYesterday
-            ? 'border-emerald-500/40 bg-emerald-950/20'
-            : stats.yesterdaySeconds > 0
-            ? 'border-amber-500/30 bg-amber-950/15'
-            : 'border-slate-800'
-        }`}>
-          <div className="flex items-center justify-between">
-            <span className="text-xs font-semibold uppercase tracking-wider text-slate-400">vs Yesterday</span>
-            <Flame className={`w-4 h-4 ${stats.isAheadOfYesterday ? 'text-emerald-400' : 'text-amber-400'}`} />
-          </div>
-          <div className="mt-2.5">
-            <div className="flex items-baseline gap-1.5">
-              <span className={`text-2xl sm:text-3xl font-extrabold ${
-                stats.isAheadOfYesterday ? 'text-emerald-400' : 'text-amber-300'
-              }`}>
-                {stats.isAheadOfYesterday ? `+${stats.diffFromYesterdayFormatted}` : stats.todayFormatted}
-              </span>
-              {stats.pctFromYesterday !== null && (
-                <span className={`text-xs font-bold px-1.5 py-0.5 rounded ${
-                  stats.pctFromYesterday >= 0 
-                    ? 'bg-emerald-500/20 text-emerald-300' 
-                    : 'bg-amber-500/20 text-amber-300'
-                }`}>
-                  {stats.pctFromYesterday >= 0 ? `+${stats.pctFromYesterday}%` : `${stats.pctFromYesterday}%`}
-                </span>
-              )}
-            </div>
-            <p className="text-[11px] text-slate-400 mt-1.5">
-              {stats.yesterdaySeconds > 0 ? (
-                stats.isAheadOfYesterday ? (
-                  <span className="text-emerald-300 font-medium">Surpassed yesterday ({stats.yesterdayFormatted})! 🚀</span>
-                ) : (
-                  <span>{stats.remainingToBeatYesterdayFormatted} to overtake yesterday ({stats.yesterdayFormatted})</span>
-                )
-              ) : (
-                <span>No study recorded yesterday</span>
-              )}
-            </p>
-          </div>
-        </div>
-
-        {/* Weekly Battle: This Week vs Last Week */}
-        <div className="glass-panel p-4 rounded-2xl border-slate-800 flex flex-col justify-between">
-          <div className="flex items-center justify-between text-slate-400">
-            <span className="text-xs font-semibold uppercase tracking-wider">Weekly Momentum</span>
-            <TrendingUp className="w-4 h-4 text-indigo-400" />
-          </div>
-          <div className="mt-2.5">
-            <div className="flex items-baseline gap-2">
-              <span className="text-2xl sm:text-3xl font-extrabold text-indigo-400">
-                {stats.thisWeekFormatted}
-              </span>
-              {stats.pctFromLastWeek !== null && (
-                <span className={`text-xs font-bold px-1.5 py-0.5 rounded ${
-                  stats.pctFromLastWeek >= 0 
-                    ? 'bg-indigo-500/20 text-indigo-300' 
-                    : 'bg-slate-700 text-slate-300'
-                }`}>
-                  {stats.pctFromLastWeek >= 0 ? `+${stats.pctFromLastWeek}%` : `${stats.pctFromLastWeek}%`}
-                </span>
-              )}
-            </div>
-            <p className="text-[11px] text-slate-400 mt-1.5">
-              Last week: <span className="text-slate-300 font-medium">{stats.lastWeekFormatted}</span>
-            </p>
-          </div>
-        </div>
-
-        {/* All-Time Study Immersion */}
-        <div className="glass-panel p-4 rounded-2xl border-slate-800 flex flex-col justify-between">
-          <div className="flex items-center justify-between text-slate-400">
-            <span className="text-xs font-semibold uppercase tracking-wider">Total Immersion</span>
-            <Trophy className="w-4 h-4 text-amber-400" />
-          </div>
-          <div className="mt-2.5">
-            <div className="flex items-baseline gap-2">
-              <span className="text-2xl sm:text-3xl font-extrabold text-amber-400">
-                {stats.allTimeFormatted}
-              </span>
-              <span className="text-xs text-amber-500/90 font-medium">
-                ({stats.allTimeXP} XP)
-              </span>
-            </div>
-            <p className="text-[11px] text-slate-400 mt-1.5">
-              Best Day: <span className="text-slate-200 font-medium">{stats.bestDay.formatted}</span>
-            </p>
-          </div>
-        </div>
-      </div>
-
       {/* Main Interactive Chart: Day-by-Day Learning Time & Goal Comparison */}
       <div className="glass-panel p-5 sm:p-6 rounded-3xl border-slate-800 space-y-4">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-2 border-b border-slate-800/80">
@@ -287,7 +93,7 @@ export const LearningTimeVisualizer: React.FC<LearningTimeVisualizerProps> = ({
               return (
                 <div
                   key={day.date}
-                  onClick={() => setSelectedDay(day)}
+                  onClick={() => setSelectedDay(day.date)}
                   className="flex-1 h-full flex flex-col justify-end items-center group cursor-pointer relative z-10"
                 >
                   {/* Floating tooltip preview on hover or selection */}

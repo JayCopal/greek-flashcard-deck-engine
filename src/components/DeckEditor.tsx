@@ -2,6 +2,7 @@ import { useState, useEffect, useRef, useMemo } from 'react';
 import { DeckData, Lesson, CardEntry, ChirpVoice, LessonStatus, SRSRating } from '../types/schema';
 import { formatLessonLabel, parseLessonCode, extractUnitContext } from '../utils/unitNaming';
 import { AudioPlayer } from './AudioPlayer';
+import { DeckHealth } from './DeckHealth';
 import { 
   getUserLessonStatus, 
   setUserLessonStatus, 
@@ -1419,6 +1420,8 @@ export const DeckEditor: React.FC<DeckEditorProps> = ({
         })}
         </div>
       )}
+
+      <DeckHealth deck={deck} onRefresh={onRefresh} canExport={!isPwaMode} />
     </div>
   );
 };

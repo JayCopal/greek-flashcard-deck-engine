@@ -5,9 +5,8 @@ import { getUserStudyPreferences, initializePersistenceEngine, TextSizePreferenc
 import { getAllSRSData, isCardDue } from './utils/srs';
 import { Home } from './components/Home';
 import { TrackView } from './components/TrackView';
-import { LearningTimeWidget } from './components/LearningTimeWidget';
 import { Practice } from './components/Practice';
-import { OverviewStats } from './components/OverviewStats';
+import { StatsPage } from './components/StatsPage';
 import { DeckEditor } from './components/DeckEditor';
 import { StudySession } from './components/StudySession';
 import { Help } from './components/Help';
@@ -377,7 +376,7 @@ export function App() {
                   ? 'bg-gradient-to-r from-sky-500 to-indigo-600 text-white shadow-md shadow-sky-500/30 border border-sky-400/30'
                   : 'text-slate-400 hover:text-white hover:bg-slate-800/70'
               }`}
-              title="Deck Statistics & Audio Health (3)"
+              title="Your statistics (3)"
             >
               <Award className={`w-3.5 h-3.5 ${activeTab === 'overview' ? 'text-emerald-300' : 'text-emerald-400'}`} />
               <span>Stats</span>
@@ -469,12 +468,9 @@ export function App() {
               />
             )}
 
-            {/* Dedicated Overview & Stats tab */}
+            {/* Statistics tab */}
             {activeTab === 'overview' && (
-              <div className="space-y-6">
-                <LearningTimeWidget onStartStudy={resumeLatest} />
-                <OverviewStats deck={deck} onRefresh={handleRefresh} />
-              </div>
+              <StatsPage deck={deck} onStartStudy={resumeLatest} />
             )}
 
             {activeTab === 'editor' && (

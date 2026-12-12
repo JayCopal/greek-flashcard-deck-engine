@@ -523,13 +523,6 @@ export interface LearningStatsComparison {
   history7Days: DayHistoryItem[];
   history14Days: DayHistoryItem[];
 
-  motivationalMessage: {
-    title: string;
-    text: string;
-    type: 'beating_yesterday' | 'goal_reached' | 'ahead' | 'catching_up' | 'start_day' | 'personal_best';
-    icon: string;
-  };
-
   unlockedBadges: AchievementBadge[];
   allBadges: AchievementBadge[];
 }
@@ -661,67 +654,6 @@ export function getLearningStatsComparison(userId?: string): LearningStatsCompar
     isUnlocked: unlockedSet.has(b.id),
   }));
 
-  // Construct motivational message based on real data
-  let motivationalMessage: LearningStatsComparison['motivationalMessage'];
-
-  if (isBestDayToday && todaySeconds > 180) {
-    motivationalMessage = {
-      title: '🎉 All-Time Personal Best!',
-      text: `You've set a new record today (${formatDuration(todaySeconds)})! Aristotle would be astounded by your focus.`,
-      type: 'personal_best',
-      icon: '🏆',
-    };
-  } else if (isGoalMet && isAheadOfYesterday && yesterdaySeconds > 0) {
-    motivationalMessage = {
-      title: '⚡ Crushing Yesterday & Daily Goal!',
-      text: `Εύγε! You're ${formatDuration(diffFromYesterdaySeconds)} ahead of yesterday (${pctFromYesterday ? `+${pctFromYesterday}%` : ''}) and conquered your daily target!`,
-      type: 'beating_yesterday',
-      icon: '🚀',
-    };
-  } else if (isAheadOfYesterday && yesterdaySeconds > 0) {
-    motivationalMessage = {
-      title: '🔥 Beating Yesterday!',
-      text: `You've learned ${formatDuration(diffFromYesterdaySeconds)} more than yesterday! Keep this momentum burning!`,
-      type: 'beating_yesterday',
-      icon: '🔥',
-    };
-  } else if (isGoalMet) {
-    motivationalMessage = {
-      title: '🎯 Daily Target Conquered!',
-      text: `You've reached your ${todayGoalMinutes}m daily target (${formatDuration(todaySeconds)}). Push further to widen your lead!`,
-      type: 'goal_reached',
-      icon: '🏛️',
-    };
-  } else if (yesterdaySeconds > 0 && todaySeconds > 0) {
-    motivationalMessage = {
-      title: '⚔️ Chasing Yesterday',
-      text: `Just ${remainingToBeatYesterdayFormatted} needed to overtake yesterday's ${formatDuration(yesterdaySeconds)} mark! You can do it!`,
-      type: 'catching_up',
-      icon: '⚔️',
-    };
-  } else if (todaySeconds > 0) {
-    motivationalMessage = {
-      title: '🌱 Strong Start Today!',
-      text: `${formatDuration(todaySeconds)} logged so far. Every minute builds lasting neural pathways in Greek!`,
-      type: 'ahead',
-      icon: '🌿',
-    };
-  } else if (yesterdaySeconds > 0) {
-    motivationalMessage = {
-      title: '☀️ Ready for Today?',
-      text: `You studied for ${formatDuration(yesterdaySeconds)} yesterday. A quick 10-minute drill will keep your streak alive!`,
-      type: 'start_day',
-      icon: '⚡',
-    };
-  } else {
-    motivationalMessage = {
-      title: '🏛️ Begin Your Greek Journey',
-      text: 'Start a study session to track your active learning time and unlock ancient wisdom ranks!',
-      type: 'start_day',
-      icon: '🦉',
-    };
-  }
-
   return {
     todaySeconds,
     todayFormatted: formatDuration(todaySeconds),
@@ -768,8 +700,6 @@ export function getLearningStatsComparison(userId?: string): LearningStatsCompar
 
     history7Days,
     history14Days,
-
-    motivationalMessage,
 
     unlockedBadges,
     allBadges: allBadgesWithStatus,
