@@ -1,6 +1,8 @@
 import { useState, useEffect, useMemo } from 'react';
-import { DeckData, Lesson } from '../types/schema';
-import { getAllSRSData, isCardDue, getCardRatingStatus } from '../utils/srs';
+import { DeckData } from '../types/schema';
+import { getAllSRSData } from '../utils/srs';
+import { PracticeSetId, resolveCards } from '../utils/places';
+import { StartStudy } from './LessonCard';
 import { getActiveUser } from '../utils/userStorage';
 import { 
   Sparkles, 
@@ -13,15 +15,7 @@ import {
 
 interface PracticeProps {
   deck: DeckData;
-  onStartStudy: (
-    cards: Lesson['entries'],
-    title: string,
-    lessonNotes?: string,
-    lessonNumber?: string,
-    options?: { hideExcluded?: boolean; hideLearned?: boolean },
-    unitId?: string,
-    lessonId?: string
-  ) => void;
+  onStartStudy: StartStudy;
 }
 
 export const Practice: React.FC<PracticeProps> = ({ deck, onStartStudy }) => {
@@ -41,26 +35,19 @@ export const Practice: React.FC<PracticeProps> = ({ deck, onStartStudy }) => {
     };
   }, []);
 
-  const { manifest, units } = deck;
+  const { units } = deck;
   const allCards = useMemo(() => units.flatMap((u) => u.lessons.flatMap((l) => l.entries)), [units]);
   const srsMap = useMemo(() => getAllSRSData(activeUser.id), [activeUser.id]);
 
-  const dueCards = useMemo(() => {
-    return allCards.filter((c) => {
-      const srs = srsMap[c.id];
-      if (!srs) return true; // new card is due
-      if (srs.isLearned || srs.isExcluded) return false;
-      return isCardDue(srs);
-    });
-  }, [allCards, srsMap]);
-
-  const againCards = useMemo(() => allCards.filter((c) => !srsMap[c.id]?.isExcluded && !srsMap[c.id]?.isLearned && getCardRatingStatus(srsMap[c.id]) === 'again'), [allCards, srsMap]);
-  const hardCards = useMemo(() => allCards.filter((c) => !srsMap[c.id]?.isExcluded && !srsMap[c.id]?.isLearned && getCardRatingStatus(srsMap[c.id]) === 'hard'), [allCards, srsMap]);
-  const goodCards = useMemo(() => allCards.filter((c) => !srsMap[c.id]?.isExcluded && !srsMap[c.id]?.isLearned && getCardRatingStatus(srsMap[c.id]) === 'good'), [allCards, srsMap]);
-  const easyCards = useMemo(() => allCards.filter((c) => !srsMap[c.id]?.isExcluded && !srsMap[c.id]?.isLearned && getCardRatingStatus(srsMap[c.id]) === 'easy'), [allCards, srsMap]);
-  const newCards = useMemo(() => allCards.filter((c) => !srsMap[c.id]?.isExcluded && !srsMap[c.id]?.isLearned && getCardRatingStatus(srsMap[c.id]) === 'new'), [allCards, srsMap]);
-  const learnedCards = useMemo(() => allCards.filter((c) => srsMap[c.id]?.isLearned && !srsMap[c.id]?.isExcluded), [allCards, srsMap]);
-  const ignoredCards = useMemo(() => allCards.filter((c) => srsMap[c.id]?.isExcluded && !srsMap[c.id]?.isLearned), [allCards, srsMap]);
+  const setOf = (set: PracticeSetId) => resolveCards(deck, { kind: 'practice', set }, srsMap);
+  const dueCards = setOf('due');
+  const againCards = setOf('again');
+  const hardCards = setOf('hard');
+  const goodCards = setOf('good');
+  const easyCards = setOf('easy');
+  const newCards = setOf('new');
+  const learnedCards = setOf('learned');
+  const ignoredCards = setOf('ignored');
   const totalPresentations = useMemo(() => {
     return allCards.reduce((acc, c) => acc + (srsMap[c.id]?.timesPresented || 0), 0);
   }, [allCards, srsMap]);
@@ -90,7 +77,7 @@ export const Practice: React.FC<PracticeProps> = ({ deck, onStartStudy }) => {
             {dueCards.length > 0 && (
               <button
                 type="button"
-                onClick={() => onStartStudy(dueCards, `${manifest.deck_title} • Due for Review`)}
+                onClick={() => onStartStudy({ kind: 'practice', set: 'due' })}
                 className="relative inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm shadow-lg shadow-amber-500/25 transition-all hover:scale-[1.02] active:scale-95"
               >
                 <span className="w-2 h-2 rounded-full bg-slate-950 animate-ping absolute top-2 right-2" />
@@ -99,7 +86,7 @@ export const Practice: React.FC<PracticeProps> = ({ deck, onStartStudy }) => {
             )}
             <button
               type="button"
-              onClick={() => onStartStudy(allCards, manifest.deck_title)}
+              onClick={() => onStartStudy({ kind: 'all' })}
               disabled={allCards.length === 0}
               className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-sky-500 hover:bg-sky-400 text-white font-semibold text-sm shadow-lg shadow-sky-500/25 transition-all hover:scale-[1.02] active:scale-95 disabled:opacity-50"
             >
@@ -128,7 +115,7 @@ export const Practice: React.FC<PracticeProps> = ({ deck, onStartStudy }) => {
           <button
             type="button"
             disabled={againCards.length === 0}
-            onClick={() => onStartStudy(againCards, `${manifest.deck_title} • Again Cards`)}
+            onClick={() => onStartStudy({ kind: 'practice', set: 'again' })}
             className="p-3.5 rounded-xl bg-rose-950/40 hover:bg-rose-950/80 border border-rose-500/30 text-left transition-all hover:scale-[1.02] active:scale-95 disabled:opacity-40 disabled:pointer-events-none group"
             title="Drill cards marked Again"
           >
@@ -145,7 +132,7 @@ export const Practice: React.FC<PracticeProps> = ({ deck, onStartStudy }) => {
           <button
             type="button"
             disabled={hardCards.length === 0}
-            onClick={() => onStartStudy(hardCards, `${manifest.deck_title} • Hard Cards`)}
+            onClick={() => onStartStudy({ kind: 'practice', set: 'hard' })}
             className="p-3.5 rounded-xl bg-amber-950/40 hover:bg-amber-950/80 border border-amber-500/30 text-left transition-all hover:scale-[1.02] active:scale-95 disabled:opacity-40 disabled:pointer-events-none group"
             title="Drill cards marked Hard"
           >
@@ -162,7 +149,7 @@ export const Practice: React.FC<PracticeProps> = ({ deck, onStartStudy }) => {
           <button
             type="button"
             disabled={goodCards.length === 0}
-            onClick={() => onStartStudy(goodCards, `${manifest.deck_title} • Good Cards`)}
+            onClick={() => onStartStudy({ kind: 'practice', set: 'good' })}
             className="p-3.5 rounded-xl bg-sky-950/40 hover:bg-sky-950/80 border border-sky-500/30 text-left transition-all hover:scale-[1.02] active:scale-95 disabled:opacity-40 disabled:pointer-events-none group"
             title="Drill cards marked Good"
           >
@@ -179,7 +166,7 @@ export const Practice: React.FC<PracticeProps> = ({ deck, onStartStudy }) => {
           <button
             type="button"
             disabled={easyCards.length === 0}
-            onClick={() => onStartStudy(easyCards, `${manifest.deck_title} • Easy Cards`)}
+            onClick={() => onStartStudy({ kind: 'practice', set: 'easy' })}
             className="p-3.5 rounded-xl bg-emerald-950/40 hover:bg-emerald-950/80 border border-emerald-500/30 text-left transition-all hover:scale-[1.02] active:scale-95 disabled:opacity-40 disabled:pointer-events-none group"
             title="Drill cards marked Easy"
           >
@@ -196,7 +183,7 @@ export const Practice: React.FC<PracticeProps> = ({ deck, onStartStudy }) => {
           <button
             type="button"
             disabled={newCards.length === 0}
-            onClick={() => onStartStudy(newCards, `${manifest.deck_title} • New Cards`)}
+            onClick={() => onStartStudy({ kind: 'practice', set: 'new' })}
             className="p-3.5 rounded-xl bg-slate-800/60 hover:bg-slate-800 border border-slate-700 text-left transition-all hover:scale-[1.02] active:scale-95 disabled:opacity-40 disabled:pointer-events-none group"
             title="Drill unreviewed new cards"
           >
@@ -213,7 +200,7 @@ export const Practice: React.FC<PracticeProps> = ({ deck, onStartStudy }) => {
           <button
             type="button"
             disabled={learnedCards.length === 0}
-            onClick={() => onStartStudy(learnedCards, `${manifest.deck_title} • Already Learnt Cards`, undefined, undefined, { hideLearned: false, hideExcluded: true })}
+            onClick={() => onStartStudy({ kind: 'practice', set: 'learned' })}
             className="p-3.5 rounded-xl bg-teal-950/40 hover:bg-teal-950/80 border border-teal-500/30 text-left transition-all hover:scale-[1.02] active:scale-95 disabled:opacity-40 disabled:pointer-events-none group"
             title="Drill cards marked as already learnt"
           >
@@ -233,7 +220,7 @@ export const Practice: React.FC<PracticeProps> = ({ deck, onStartStudy }) => {
           <button
             type="button"
             disabled={ignoredCards.length === 0}
-            onClick={() => onStartStudy(ignoredCards, `${manifest.deck_title} • Ignored Cards`, undefined, undefined, { hideExcluded: false, hideLearned: true })}
+            onClick={() => onStartStudy({ kind: 'practice', set: 'ignored' })}
             className="p-3.5 rounded-xl bg-slate-800/60 hover:bg-slate-800 border border-rose-500/40 text-left transition-all hover:scale-[1.02] active:scale-95 disabled:opacity-40 disabled:pointer-events-none group"
             title="Drill cards marked as ignored"
           >

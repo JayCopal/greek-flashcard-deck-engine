@@ -55,7 +55,8 @@ interface SettingsProps {
   installPrompt: any | null;
   isInstalled: boolean;
   onInstallApp: () => Promise<void>;
-  onGoToStudy?: () => void;
+  onOpenEditor?: () => void;
+  onOpenHelp?: () => void;
   onGoToDashboard?: () => void;
 }
 
@@ -67,6 +68,8 @@ export const Settings: React.FC<SettingsProps> = ({
   isInstalled,
   onInstallApp,
   onGoToDashboard,
+  onOpenEditor,
+  onOpenHelp,
 }) => {
   const [users, setUsers] = useState<UserProfile[]>([]);
   const [activeUser, setActiveUser] = useState<UserProfile | null>(null);
@@ -238,7 +241,30 @@ export const Settings: React.FC<SettingsProps> = ({
             onClick={onGoToDashboard}
             className="self-start sm:self-auto px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-slate-300 hover:text-white border border-slate-700 transition-colors"
           >
-            Back to Dashboard
+            Back to Home
+          </button>
+        )}
+      </div>
+
+      <div className="flex flex-wrap gap-2.5">
+        {onOpenEditor && (
+          <button
+            type="button"
+            onClick={onOpenEditor}
+            disabled={isOfflineMode}
+            title={isOfflineMode ? 'Editor disabled in offline static bundle' : 'Author & review audio (4)'}
+            className="px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-sm font-semibold text-slate-200 disabled:opacity-40"
+          >
+            Deck editor
+          </button>
+        )}
+        {onOpenHelp && (
+          <button
+            type="button"
+            onClick={onOpenHelp}
+            className="px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-sm font-semibold text-slate-200"
+          >
+            Help & shortcuts
           </button>
         )}
       </div>

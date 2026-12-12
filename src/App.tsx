@@ -1,8 +1,11 @@
 import { useState, useEffect, useMemo } from 'react';
 import { DeckData, CardEntry } from './types/schema';
-import { getUserStudyPreferences, initializePersistenceEngine, TextSizePreference, getActiveUser } from './utils/userStorage';
+import { Place, PlaceSource, describeSource, getPlaces, recordPlace, resolveCards, sourceOptions } from './utils/places';
+import { getUserStudyPreferences, initializePersistenceEngine, TextSizePreference, getActiveUser, getUserLessonNotes } from './utils/userStorage';
 import { getAllSRSData, isCardDue } from './utils/srs';
-import { Dashboard } from './components/Dashboard';
+import { Home } from './components/Home';
+import { TrackView } from './components/TrackView';
+import { LearningTimeWidget } from './components/LearningTimeWidget';
 import { Practice } from './components/Practice';
 import { OverviewStats } from './components/OverviewStats';
 import { DeckEditor } from './components/DeckEditor';
@@ -11,11 +14,8 @@ import { Help } from './components/Help';
 import { Settings } from './components/Settings';
 import { UserSelector } from './components/UserSelector';
 import { 
-  Layers, 
-  BookOpen, 
-  Play, 
+  Home as HomeIcon,
   WifiOff,
-  HelpCircle,
   Settings as SettingsIcon,
   Sparkles,
   Award
@@ -34,14 +34,9 @@ export function App() {
   const [isOfflineMode, setIsOfflineMode] = useState(false);
   const [activeTab, setActiveTab] = useState<ActiveTab>('dashboard');
 
-  // Study session state
-  const [studyCards, setStudyCards] = useState<CardEntry[]>([]);
-  const [studyTitle, setStudyTitle] = useState('Study Session');
-  const [studyLessonNotes, setStudyLessonNotes] = useState<string | undefined>();
-  const [studyLessonNumber, setStudyLessonNumber] = useState<string | undefined>();
-  const [studyUnitId, setStudyUnitId] = useState<string | undefined>();
-  const [studyLessonId, setStudyLessonId] = useState<string | undefined>();
-  const [studyOptions, setStudyOptions] = useState<{ hideExcluded?: boolean; hideLearned?: boolean } | undefined>();
+  // The running study session, and the track opened from Home
+  const [session, setSession] = useState<{ source: PlaceSource; cards: CardEntry[]; resume: Place | null } | null>(null);
+  const [openTrack, setOpenTrack] = useState<string | null>(null);
 
   // Editor jump state
   const [editorUnitId, setEditorUnitId] = useState<string | undefined>();
@@ -80,7 +75,7 @@ export function App() {
   }, []);
 
   // History & browser/hardware back button handling:
-  // When a user is studying cards, pressing browser/hardware back goes to the landing page, not exiting the app!
+  // Back from a study session goes to Home, not out of the app.
   useEffect(() => {
     if (!window.history.state || !window.history.state.tab) {
       window.history.replaceState({ tab: 'dashboard' }, '');
@@ -88,30 +83,37 @@ export function App() {
 
     const handlePopState = (e: PopStateEvent) => {
       if (activeTab === 'study') {
+        window.history.replaceState({ tab: 'dashboard' }, '');
+        setOpenTrack(null);
         setActiveTab('dashboard');
-      } else {
-        const targetTab: ActiveTab = e.state?.tab || 'dashboard';
-        setActiveTab(targetTab);
+        return;
       }
+      const targetTab: ActiveTab = e.state?.tab || 'dashboard';
+      setOpenTrack(e.state?.track ?? null);
+      setActiveTab(targetTab === 'study' && !session ? 'dashboard' : targetTab);
     };
 
     window.addEventListener('popstate', handlePopState);
     return () => window.removeEventListener('popstate', handlePopState);
-  }, [activeTab]);
+  }, [activeTab, session]);
 
   const navigateToTab = (tab: ActiveTab) => {
-    if (tab === activeTab) return;
+    if (tab === activeTab && !openTrack) return;
     window.history.pushState({ tab }, '');
+    setOpenTrack(null);
     setActiveTab(tab);
+  };
+
+  const openTrackView = (groupId: string) => {
+    window.history.pushState({ tab: 'dashboard', track: groupId }, '');
+    setOpenTrack(groupId);
   };
 
   const handleBackToLanding = () => {
     if (window.history.state?.tab === 'study') {
       window.history.back();
-      setTimeout(() => {
-        setActiveTab('dashboard');
-      }, 50);
     } else {
+      setOpenTrack(null);
       setActiveTab('dashboard');
     }
   };
@@ -214,25 +216,33 @@ export function App() {
     navigateToTab('editor');
   };
 
-  const handleStartStudy = (
-    cards: CardEntry[],
-    title: string,
-    lessonNotes?: string,
-    lessonNumber?: string,
-    options?: { hideExcluded?: boolean; hideLearned?: boolean },
-    unitId?: string,
-    lessonId?: string
-  ) => {
-    setStudyCards(cards);
-    setStudyTitle(title);
-    setStudyLessonNotes(lessonNotes);
-    setStudyLessonNumber(lessonNumber);
-    setStudyOptions(options);
-    setStudyUnitId(unitId);
-    setStudyLessonId(lessonId);
+  const handleStartStudy = (source: PlaceSource, resume?: Place) => {
+    if (!deck) return;
+    const cards = resolveCards(deck, source, getAllSRSData(getActiveUser().id));
+    if (cards.length === 0) return;
+    setSession({ source, cards, resume: resume ?? null });
     window.history.pushState({ tab: 'study' }, '');
     setActiveTab('study');
   };
+
+  // Jump to the most recent place, or the first lesson for a new learner
+  const resumeLatest = () => {
+    if (!deck) return;
+    const latest = getPlaces(deck, getActiveUser().id)[0];
+    if (latest) handleStartStudy(latest.source, latest);
+    else if (deck.units[0]) handleStartStudy({ kind: 'unit', unitId: deck.units[0].id });
+  };
+
+  const handleStudyProgress = (progress: Pick<Place, 'cardId' | 'position' | 'total' | 'finished'>) => {
+    if (!session) return;
+    const place: Place = { ...progress, source: session.source, updatedAt: new Date().toISOString() };
+    recordPlace(place, getActiveUser().id);
+    // Keeps the card if the session is remounted, e.g. after a visit to Settings
+    setSession((current) => current && { ...current, resume: place });
+  };
+
+  const described = deck && session ? describeSource(deck, session.source) : null;
+  const sessionOptions = session ? sourceOptions(session.source) : undefined;
 
   // User profile and SRS due count tracking
   const [activeUser, setActiveUser] = useState(getActiveUser());
@@ -263,7 +273,7 @@ export function App() {
     }).length;
   }, [deck, activeUser.id, srsVersion]);
 
-  // Global keyboard shortcuts for tab navigation (1: Lessons, 2: Practice, 3: Stats, 4: Editor, 5: Settings, ?: Help)
+  // Global keyboard shortcuts for tab navigation (1: Home, 2: Practice, 3: Stats, 4: Editor, 5: Settings, ?: Help)
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       if (
@@ -291,7 +301,7 @@ export function App() {
     };
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [activeTab, isOfflineMode]);
+  }, [activeTab, isOfflineMode, openTrack]);
 
   return (
     <div className={`min-h-screen text-slate-100 flex flex-col w-full max-w-full overflow-x-hidden transition-colors duration-300 ${
@@ -304,7 +314,7 @@ export function App() {
           <div 
             onClick={() => navigateToTab('dashboard')} 
             className="flex items-center gap-2.5 cursor-pointer group shrink-0"
-            title="Go to Landing Page (1)"
+            title="Go to Home (1)"
           >
             <div className="w-9 h-9 rounded-xl bg-gradient-to-tr from-sky-500 via-indigo-600 to-purple-600 flex items-center justify-center shadow-md shadow-sky-500/25 group-hover:scale-105 group-hover:shadow-sky-500/40 transition-all">
               <span className="text-white font-serif font-black text-lg leading-none">Ω</span>
@@ -326,7 +336,7 @@ export function App() {
 
           {/* Center (Desktop): Segmented Navigation Pill Bar */}
           <nav className="hidden md:flex items-center bg-slate-900/90 border border-slate-800/90 p-1 rounded-2xl shadow-inner shadow-black/30">
-            {/* Landing: Lessons */}
+            {/* Home */}
             <button
               onClick={() => navigateToTab('dashboard')}
               className={`px-3.5 py-1.5 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 ${
@@ -334,10 +344,10 @@ export function App() {
                   ? 'bg-gradient-to-r from-sky-500 to-indigo-600 text-white shadow-md shadow-sky-500/30 border border-sky-400/30'
                   : 'text-slate-400 hover:text-white hover:bg-slate-800/70'
               }`}
-              title="Lessons List & Curriculum Tracks (1)"
+              title="Home (1)"
             >
-              <Layers className="w-3.5 h-3.5" />
-              <span>Lessons</span>
+              <HomeIcon className="w-3.5 h-3.5" />
+              <span>Home</span>
             </button>
 
             {/* Targeted Practice */}
@@ -372,40 +382,10 @@ export function App() {
               <Award className={`w-3.5 h-3.5 ${activeTab === 'overview' ? 'text-emerald-300' : 'text-emerald-400'}`} />
               <span>Stats</span>
             </button>
-
-            {/* Deck Editor */}
-            <button
-              onClick={() => navigateToTab('editor')}
-              disabled={isOfflineMode}
-              className={`px-3.5 py-1.5 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 ${
-                activeTab === 'editor'
-                  ? 'bg-gradient-to-r from-sky-500 to-indigo-600 text-white shadow-md shadow-sky-500/30 border border-sky-400/30'
-                  : 'text-slate-400 hover:text-white hover:bg-slate-800/70'
-              } disabled:opacity-40 disabled:hover:bg-transparent`}
-              title={isOfflineMode ? 'Editor disabled in offline static bundle' : 'Author & Review TTS (4)'}
-            >
-              <BookOpen className="w-3.5 h-3.5" />
-              <span>Deck Editor</span>
-            </button>
           </nav>
 
           {/* Right Header Controls: Study CTA, Offline Pill, User Selector, Settings, Help */}
           <div className="flex items-center gap-2 shrink-0">
-            {/* Quick Drill Study CTA Button (Desktop & Tablet) */}
-            {deck && (
-              <button
-                onClick={() => {
-                  const allCards = deck.units.flatMap(u => u.lessons.flatMap(l => l.entries));
-                  handleStartStudy(allCards, deck.manifest.deck_title);
-                }}
-                className="hidden sm:flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-gradient-to-r from-emerald-500 to-teal-500 hover:from-emerald-400 hover:to-teal-400 text-white shadow-md shadow-emerald-500/20 active:scale-95 transition-all"
-                title="Start quick study drill of all flashcards"
-              >
-                <Play className="w-3.5 h-3.5 fill-current" />
-                <span>Quick Study</span>
-              </button>
-            )}
-
             {/* Offline Status Pill */}
             {isOfflineMode && (
               <span 
@@ -431,19 +411,6 @@ export function App() {
               title="Settings & Audio Voices (5)"
             >
               <SettingsIcon className="w-4 h-4" />
-            </button>
-
-            {/* Help Tab Button (Desktop) */}
-            <button
-              onClick={() => navigateToTab('help')}
-              className={`hidden sm:flex p-2 rounded-xl text-xs font-semibold transition-all border ${
-                activeTab === 'help'
-                  ? 'bg-sky-500 text-white border-sky-400 shadow-md shadow-sky-500/30'
-                  : 'bg-slate-900 border-slate-800 hover:border-slate-700 text-slate-400 hover:text-white'
-              }`}
-              title="Help & Keyboard Shortcuts (?)"
-            >
-              <HelpCircle className="w-4 h-4" />
             </button>
           </div>
         </div>
@@ -471,12 +438,25 @@ export function App() {
           </div>
         ) : (
           <>
-            {/* Landing page: current list of lessons ONLY */}
-            {activeTab === 'dashboard' && (
-              <Dashboard
+            {/* Home: jump back in, or browse by track */}
+            {activeTab === 'dashboard' && !openTrack && (
+              <Home
                 deck={deck}
-                onSelectLesson={handleSelectLessonFromDashboard}
                 onStartStudy={handleStartStudy}
+                onOpenTrack={openTrackView}
+                onOpenStats={() => navigateToTab('overview')}
+                onInspectLesson={handleSelectLessonFromDashboard}
+                onRefresh={handleRefresh}
+              />
+            )}
+
+            {activeTab === 'dashboard' && openTrack && (
+              <TrackView
+                deck={deck}
+                groupId={openTrack}
+                onStartStudy={handleStartStudy}
+                onBack={() => window.history.back()}
+                onInspectLesson={handleSelectLessonFromDashboard}
                 onRefresh={handleRefresh}
               />
             )}
@@ -491,10 +471,10 @@ export function App() {
 
             {/* Dedicated Overview & Stats tab */}
             {activeTab === 'overview' && (
-              <OverviewStats
-                deck={deck}
-                onRefresh={handleRefresh}
-              />
+              <div className="space-y-6">
+                <LearningTimeWidget onStartStudy={resumeLatest} />
+                <OverviewStats deck={deck} onRefresh={handleRefresh} />
+              </div>
             )}
 
             {activeTab === 'editor' && (
@@ -509,16 +489,21 @@ export function App() {
               />
             )}
 
-            {activeTab === 'study' && (
+            {activeTab === 'study' && session && described && (
               <StudySession
-                cards={studyCards.length > 0 ? studyCards : deck.units.flatMap(u => u.lessons.flatMap(l => l.entries))}
-                title={studyTitle}
-                lessonNotes={studyLessonNotes}
-                lessonNumber={studyLessonNumber}
-                unitId={studyUnitId}
-                lessonId={studyLessonId}
-                initialHideExcluded={studyOptions?.hideExcluded}
-                initialHideLearned={studyOptions?.hideLearned}
+                cards={session.cards}
+                title={described.title}
+                lessonNotes={
+                  described.lesson &&
+                  getUserLessonNotes(described.lesson.unit_id, described.lesson.lesson_id, described.lesson.lesson_notes)
+                }
+                lessonNumber={described.lessonLabel}
+                unitId={described.unitId}
+                lessonId={described.lessonId}
+                initialHideExcluded={sessionOptions?.hideExcluded}
+                initialHideLearned={sessionOptions?.hideLearned}
+                resume={session.resume}
+                onProgress={handleStudyProgress}
                 onExit={handleBackToLanding}
                 onOpenHelp={() => navigateToTab('help')}
                 onOpenSettings={() => navigateToTab('settings')}
@@ -533,25 +518,16 @@ export function App() {
                 installPrompt={installPrompt}
                 isInstalled={isInstalled}
                 onInstallApp={handleInstallClick}
-                onGoToStudy={() => {
-                  if (deck) {
-                    const allCards = deck.units.flatMap(u => u.lessons.flatMap(l => l.entries));
-                    handleStartStudy(allCards, deck.manifest.deck_title);
-                  }
-                }}
                 onGoToDashboard={() => navigateToTab('dashboard')}
+                onOpenEditor={() => navigateToTab('editor')}
+                onOpenHelp={() => navigateToTab('help')}
               />
             )}
 
             {activeTab === 'help' && (
               <Help
                 onBackToDashboard={() => navigateToTab('dashboard')}
-                onStartStudy={() => {
-                  if (deck) {
-                    const allCards = deck.units.flatMap(u => u.lessons.flatMap(l => l.entries));
-                    handleStartStudy(allCards, deck.manifest.deck_title);
-                  }
-                }}
+                onStartStudy={resumeLatest}
               />
             )}
           </>
@@ -562,7 +538,7 @@ export function App() {
       {activeTab !== 'study' && (
         <div className="fixed bottom-0 left-0 right-0 z-50 md:hidden bg-slate-950/95 backdrop-blur-xl border-t border-slate-800/90 px-3 py-1.5 shadow-2xl shadow-black">
           <div className="flex items-center justify-around max-w-md mx-auto">
-            {/* Lessons */}
+            {/* Home */}
             <button
               onClick={() => navigateToTab('dashboard')}
               className={`flex flex-col items-center justify-center py-1 px-2.5 rounded-xl transition-all ${
@@ -571,8 +547,8 @@ export function App() {
                   : 'text-slate-400 hover:text-slate-200'
               }`}
             >
-              <Layers className="w-5 h-5" />
-              <span className="text-[10px] mt-0.5">Lessons</span>
+              <HomeIcon className="w-5 h-5" />
+              <span className="text-[10px] mt-0.5">Home</span>
             </button>
 
             {/* Practice */}
@@ -591,20 +567,6 @@ export function App() {
               )}
             </button>
 
-            {/* Quick Study (Floating Center Action Button) */}
-            <button
-              onClick={() => {
-                if (deck) {
-                  const allCards = deck.units.flatMap(u => u.lessons.flatMap(l => l.entries));
-                  handleStartStudy(allCards, deck.manifest.deck_title);
-                }
-              }}
-              className="flex items-center justify-center -mt-5 w-11 h-11 rounded-2xl bg-gradient-to-tr from-emerald-500 via-teal-500 to-sky-500 text-white shadow-lg shadow-emerald-500/30 active:scale-95 transition-all border-2 border-slate-900"
-              title="Study all cards"
-            >
-              <Play className="w-5 h-5 fill-current ml-0.5" />
-            </button>
-
             {/* Stats */}
             <button
               onClick={() => navigateToTab('overview')}
@@ -616,20 +578,6 @@ export function App() {
             >
               <Award className="w-5 h-5" />
               <span className="text-[10px] mt-0.5">Stats</span>
-            </button>
-
-            {/* Deck Editor */}
-            <button
-              onClick={() => navigateToTab('editor')}
-              disabled={isOfflineMode}
-              className={`flex flex-col items-center justify-center py-1 px-2.5 rounded-xl transition-all ${
-                activeTab === 'editor'
-                  ? 'text-sky-400 font-bold'
-                  : 'text-slate-400 hover:text-slate-200'
-              } disabled:opacity-30`}
-            >
-              <BookOpen className="w-5 h-5" />
-              <span className="text-[10px] mt-0.5">Editor</span>
             </button>
           </div>
         </div>

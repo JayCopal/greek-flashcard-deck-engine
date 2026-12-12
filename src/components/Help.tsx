@@ -36,7 +36,7 @@ export const Help: React.FC<HelpProps> = ({ onBackToDashboard, onStartStudy }) =
             <button
               onClick={onBackToDashboard}
               className="p-2.5 rounded-2xl bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition-colors border border-slate-700 shadow-sm"
-              title="Back to Dashboard"
+              title="Back to Home"
             >
               <ArrowLeft className="w-5 h-5" />
             </button>
