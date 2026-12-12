@@ -309,7 +309,7 @@ export function App() {
     }`}>
       {/* Top Navigation Bar */}
       <header className={`sticky top-0 z-50 bg-slate-950/85 backdrop-blur-xl border-b border-slate-800/80 px-3 sm:px-6 lg:px-8 ${activeTab === 'study' ? 'py-1.5 sm:py-2' : 'py-2 sm:py-2.5'} w-full transition-all shadow-lg shadow-black/20`}>
-        <div className="max-w-6xl mx-auto flex items-center justify-between gap-3">
+        <div className="max-w-6xl mx-auto flex items-center justify-between gap-2 sm:gap-3">
           {/* Logo / Brand */}
           <div 
             onClick={() => navigateToTab('dashboard')} 
@@ -324,11 +324,11 @@ export function App() {
                 <span className="font-extrabold text-white text-base tracking-tight group-hover:text-sky-300 transition-colors">
                   GreekDeck
                 </span>
-                <span className="text-[10px] font-extrabold px-1.5 py-0.5 rounded-md bg-sky-500/20 text-sky-300 border border-sky-500/30">
+                <span className="hidden lg:inline text-[10px] font-extrabold px-1.5 py-0.5 rounded-md bg-sky-500/20 text-sky-300 border border-sky-500/30">
                   A1 • A2
                 </span>
               </div>
-              <p className="text-[10px] text-slate-400 font-medium hidden sm:block leading-none mt-0.5">
+              <p className="text-[10px] text-slate-400 font-medium hidden lg:block leading-none mt-0.5">
                 Audio Engine & Flashcard System
               </p>
             </div>
@@ -385,15 +385,15 @@ export function App() {
           </nav>
 
           {/* Right Header Controls: Study CTA, Offline Pill, User Selector, Settings, Help */}
-          <div className="flex items-center gap-2 shrink-0">
+          <div className="flex items-center gap-1.5 sm:gap-2 min-w-0">
             {/* Offline Status Pill */}
             {isOfflineMode && (
               <span 
-                className="inline-flex items-center gap-1 text-[11px] font-semibold text-teal-400 bg-teal-950/80 px-2.5 py-1 rounded-xl border border-teal-800"
+                className="shrink-0 inline-flex items-center gap-1 text-[11px] font-semibold text-teal-400 bg-teal-950/80 px-2.5 py-1 rounded-xl border border-teal-800"
                 title="PWA Offline Mode Active"
               >
                 <WifiOff className="w-3.5 h-3.5" />
-                <span className="hidden sm:inline">Offline</span>
+                <span className="hidden lg:inline">Offline</span>
               </span>
             )}
 
@@ -403,7 +403,7 @@ export function App() {
             {/* Settings Tab Button */}
             <button
               onClick={() => navigateToTab('settings')}
-              className={`p-2 rounded-xl text-xs font-semibold transition-all border ${
+              className={`shrink-0 p-2 rounded-xl text-xs font-semibold transition-all border ${
                 activeTab === 'settings'
                   ? 'bg-sky-500 text-white border-sky-400 shadow-md shadow-sky-500/30'
                   : 'bg-slate-900 border-slate-800 hover:border-slate-700 text-slate-400 hover:text-white'

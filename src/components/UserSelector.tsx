@@ -104,23 +104,23 @@ export const UserSelector: React.FC = () => {
   if (!activeUser) return null;
 
   return (
-    <div className="relative">
+    <div className="relative min-w-0">
       {/* Active User Button */}
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-800/90 hover:bg-slate-700/90 border border-slate-700/80 text-white transition-all shadow-sm group"
+        className="flex items-center gap-1.5 sm:gap-2 max-w-full px-2 sm:px-3 py-1.5 rounded-xl bg-slate-800/90 hover:bg-slate-700/90 border border-slate-700/80 text-white transition-all shadow-sm group"
         title="Switch or manage learner profile"
       >
         <div
-          className="w-5 h-5 rounded-full flex items-center justify-center text-[11px] font-bold text-white shadow-inner"
+          className="w-5 h-5 shrink-0 rounded-full flex items-center justify-center text-[11px] font-bold text-white shadow-inner"
           style={{ backgroundColor: activeUser.color || '#0284c7' }}
         >
           {activeUser.name.charAt(0).toUpperCase()}
         </div>
-        <span className="text-xs font-semibold max-w-[90px] sm:max-w-[120px] truncate">
+        <span className="hidden min-[360px]:block min-w-0 text-xs font-semibold max-w-[90px] sm:max-w-[120px] truncate">
           {activeUser.name}
         </span>
-        <ChevronDown className={`w-3.5 h-3.5 text-slate-400 group-hover:text-white transition-transform ${isOpen ? 'rotate-180' : ''}`} />
+        <ChevronDown className={`w-3.5 h-3.5 shrink-0 text-slate-400 group-hover:text-white transition-transform ${isOpen ? 'rotate-180' : ''}`} />
       </button>
 
       {/* Modal / Dropdown Backdrop */}
