@@ -1,0 +1,435 @@
+unit_id: unit-b1-03
+lesson_id: lesson-01
+title: 'Β1 Μάθημα 3: Υγεία & Ευεξία (Health and Wellbeing)'
+description: Appointments, the health system, symptoms and advice.
+lesson_status: not_started
+lesson_notes: 'Grammar focus: advice with πρέπει να, καλό θα ήταν να, and the imperative (πάρτε, αποφύγετε).'
+entries:
+- id: B1-U03-001
+  greek: το Γενικό Σύστημα Υγείας
+  english: General Healthcare System (GeSY)
+  notes: 'Cyprus: ΓεΣΥ.'
+  gender_or_pos: phrase
+  audio: to-geniko-systima-yg-463989.mp3
+  status: verified
+  example_el: Οι περισσότεροι κάτοικοι είναι γραμμένοι στο Γενικό Σύστημα Υγείας.
+  example_en: Most residents are registered with the General Healthcare System.
+  example_audio: oi-perissoteroi-kato-b023fb.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Describing health problems and giving advice
+- id: B1-U03-002
+  greek: ο προσωπικός γιατρός
+  english: personal doctor, GP
+  notes: ''
+  gender_or_pos: phrase
+  audio: o-prosopikos-giatros-e3acc4.mp3
+  status: verified
+  example_el: Ο προσωπικός γιατρός μου με παρέπεμψε σε καρδιολόγο.
+  example_en: My GP referred me to a cardiologist.
+  example_audio: o-prosopikos-giatros-8ee3d9.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Describing health problems and giving advice
+- id: B1-U03-003
+  greek: το παραπεμπτικό
+  english: referral note
+  notes: ''
+  gender_or_pos: noun (neuter)
+  audio: to-parapemptiko-c1c1cf.mp3
+  status: verified
+  example_el: Χρειάζομαι παραπεμπτικό για την εξέταση.
+  example_en: I need a referral for the test.
+  example_audio: chreiazomai-parapemp-fc88f8.mp3
+  grammatical_info:
+    part_of_speech: noun (neuter)
+    plural: τα παραπεμπτικά
+    accusative_singular: το παραπεμπτικό
+  keg_communicative_function: Describing health problems and giving advice
+- id: B1-U03-004
+  greek: η συνταγή
+  english: prescription, recipe
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-syntagi-f62f1d.mp3
+  status: verified
+  example_el: Το φάρμακο δίνεται μόνο με συνταγή.
+  example_en: The medicine is given only on prescription.
+  example_audio: to-farmako-dinetai-m-c66afb.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι συνταγές
+    accusative_singular: τη συνταγή
+  keg_communicative_function: Describing health problems and giving advice
+- id: B1-U03-005
+  greek: η εξέταση αίματος
+  english: blood test
+  notes: ''
+  gender_or_pos: phrase
+  audio: i-exetasi-aimatos-68ab62.mp3
+  status: verified
+  example_el: Έκανα εξέταση αίματος το πρωί.
+  example_en: I had a blood test this morning.
+  example_audio: ekana-exetasi-aimato-6fe481.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Describing health problems and giving advice
+- id: B1-U03-006
+  greek: τα πρώτα βοηθήματα
+  english: A&E, casualty department
+  notes: Cypriot usage for emergency department.
+  gender_or_pos: phrase
+  audio: ta-prota-voithimata-54e1c2.mp3
+  status: verified
+  example_el: Πήγαμε στα πρώτα βοηθήματα του νοσοκομείου.
+  example_en: We went to the hospital's casualty department.
+  example_audio: pigame-sta-prota-voi-1415c6.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Describing health problems and giving advice
+- id: B1-U03-007
+  greek: το ασθενοφόρο
+  english: ambulance
+  notes: ''
+  gender_or_pos: noun (neuter)
+  audio: to-asthenoforo-afd4a5.mp3
+  status: verified
+  example_el: Καλέστε αμέσως ασθενοφόρο.
+  example_en: Call an ambulance immediately.
+  example_audio: kaleste-amesos-asthe-c86861.mp3
+  grammatical_info:
+    part_of_speech: noun (neuter)
+    plural: τα ασθενοφόρα
+    accusative_singular: το ασθενοφόρο
+  keg_communicative_function: Describing health problems and giving advice
+- id: B1-U03-008
+  greek: η πίεση
+  english: blood pressure, pressure
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-piesi-1c07be.mp3
+  status: verified
+  example_el: Η πίεσή μου είναι λίγο ψηλή.
+  example_en: My blood pressure is a bit high.
+  example_audio: i-piesi-moy-einai-li-9d2c17.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι πιέσεις
+    accusative_singular: την πίεση
+  keg_communicative_function: Describing health problems and giving advice
+- id: B1-U03-009
+  greek: η αλλεργία
+  english: allergy
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-allergia-fed700.mp3
+  status: verified
+  example_el: Έχω αλλεργία στην πενικιλίνη.
+  example_en: I'm allergic to penicillin.
+  example_audio: echo-allergia-stin-p-79a925.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι αλλεργίες
+    accusative_singular: την αλλεργία
+  keg_communicative_function: Describing health problems and giving advice
+- id: B1-U03-010
+  greek: ο εμβολιασμός
+  english: vaccination
+  notes: ''
+  gender_or_pos: noun (masculine)
+  audio: o-emvoliasmos-818d4a.mp3
+  status: verified
+  example_el: Ο εμβολιασμός των παιδιών είναι σημαντικός.
+  example_en: Vaccinating children is important.
+  example_audio: o-emvoliasmos-ton-pa-a4a942.mp3
+  grammatical_info:
+    part_of_speech: noun (masculine)
+    plural: οι εμβολιασμοί
+    accusative_singular: τον εμβολιασμό
+  keg_communicative_function: Describing health problems and giving advice
+- id: B1-U03-011
+  greek: η διατροφή
+  english: diet, nutrition
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-diatrofi-23d037.mp3
+  status: verified
+  example_el: Η μεσογειακή διατροφή είναι υγιεινή.
+  example_en: The Mediterranean diet is healthy.
+  example_audio: i-mesogeiaki-diatrof-c5c2b0.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι διατροφές
+    accusative_singular: τη διατροφή
+  keg_communicative_function: Describing health problems and giving advice
+- id: B1-U03-012
+  greek: το άγχος
+  english: stress, anxiety
+  notes: ''
+  gender_or_pos: noun (neuter)
+  audio: to-agchos-354364.mp3
+  status: verified
+  example_el: Η άσκηση μειώνει το άγχος.
+  example_en: Exercise reduces stress.
+  example_audio: i-askisi-meionei-to--3a77eb.mp3
+  grammatical_info:
+    part_of_speech: noun (neuter)
+    plural: τα άγχη
+    accusative_singular: το άγχος
+  keg_communicative_function: Describing health problems and giving advice
+- id: B1-U03-013
+  greek: το κάπνισμα
+  english: smoking
+  notes: ''
+  gender_or_pos: noun (neuter)
+  audio: to-kapnisma-12d103.mp3
+  status: verified
+  example_el: Το κάπνισμα απαγορεύεται στους κλειστούς χώρους.
+  example_en: Smoking is banned indoors.
+  example_audio: to-kapnisma-apagorey-5feb65.mp3
+  grammatical_info:
+    part_of_speech: noun (neuter)
+    plural: τα καπνίσματα
+    accusative_singular: το κάπνισμα
+  keg_communicative_function: Describing health problems and giving advice
+- id: B1-U03-014
+  greek: αναρρώνω
+  english: to recover
+  notes: ''
+  gender_or_pos: verb
+  audio: anarrono-5eb331.mp3
+  status: verified
+  example_el: Ο παππούς αναρρώνει μετά την εγχείρηση.
+  example_en: Grandpa is recovering after the operation.
+  example_audio: o-pappoys-anarronei--390ff2.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: αναρρώνει
+    first_person_plural: αναρρώνουμε
+    verb_type: Type A
+  keg_communicative_function: Describing health problems and giving advice
+- id: B1-U03-015
+  greek: εξετάζω
+  english: to examine
+  notes: ''
+  gender_or_pos: verb
+  audio: exetazo-06d0d8.mp3
+  status: verified
+  example_el: Η γιατρός με εξέτασε προσεκτικά.
+  example_en: The doctor examined me carefully.
+  example_audio: i-giatros-me-exetase-c13280.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: εξετάζει
+    first_person_plural: εξετάζουμε
+    verb_type: Type A
+  keg_communicative_function: Describing health problems and giving advice
+- id: B1-U03-016
+  greek: νοσηλεύομαι
+  english: to be hospitalised
+  notes: ''
+  gender_or_pos: verb
+  audio: nosileyomai-29ebd6.mp3
+  status: verified
+  example_el: Νοσηλεύτηκε για τρεις μέρες.
+  example_en: They were in hospital for three days.
+  example_audio: nosileytike-gia-trei-021aa7.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: νοσηλεύεται
+    first_person_plural: νοσηλευόμαστε
+    verb_type: passive form
+  keg_communicative_function: Describing health problems and giving advice
+- id: B1-U03-017
+  greek: αποφεύγω
+  english: to avoid
+  notes: ''
+  gender_or_pos: verb
+  audio: apofeygo-120761.mp3
+  status: verified
+  example_el: Πρέπει να αποφεύγετε τα λιπαρά φαγητά.
+  example_en: You should avoid fatty food.
+  example_audio: prepei-na-apofeygete-37003a.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: αποφεύγει
+    first_person_plural: αποφεύγουμε
+    verb_type: Type A
+  keg_communicative_function: Describing health problems and giving advice
+- id: B1-U03-018
+  greek: γυμνάζομαι
+  english: to exercise
+  notes: ''
+  gender_or_pos: verb
+  audio: gymnazomai-e2b85d.mp3
+  status: verified
+  example_el: Γυμνάζομαι τρεις φορές την εβδομάδα.
+  example_en: I exercise three times a week.
+  example_audio: gymnazomai-treis-for-f0b133.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: γυμνάζεται
+    first_person_plural: γυμναζόμαστε
+    verb_type: passive form
+  keg_communicative_function: Describing health problems and giving advice
+- id: B1-U03-019
+  greek: κρυολογώ
+  english: to catch a cold
+  notes: ''
+  gender_or_pos: verb
+  audio: kryologo-4a2c6d.mp3
+  status: verified
+  example_el: Κρυολόγησα και έχω βήχα.
+  example_en: I caught a cold and have a cough.
+  example_audio: kryologisa-kai-echo--f374f8.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: κρυολογεί
+    first_person_plural: κρυολογούμε
+    verb_type: Type B
+  keg_communicative_function: Describing health problems and giving advice
+- id: B1-U03-020
+  greek: υγιεινός
+  english: healthy (food, habits)
+  notes: υγιής = healthy (person).
+  gender_or_pos: adjective
+  audio: ygieinos-0b36de.mp3
+  status: verified
+  example_el: Προσπαθώ να τρώω υγιεινό φαγητό.
+  example_en: I try to eat healthy food.
+  example_audio: prospatho-na-troo-yg-d2bfd6.mp3
+  grammatical_info:
+    part_of_speech: adjective
+    forms: υγιεινός, υγιεινή, υγιεινό
+  keg_communicative_function: Describing health problems and giving advice
+- id: B1-U03-021
+  greek: χρόνιος
+  english: chronic
+  notes: ''
+  gender_or_pos: adjective
+  audio: chronios-f3abf7.mp3
+  status: verified
+  example_el: Έχει ένα χρόνιο πρόβλημα στη μέση.
+  example_en: They have a chronic back problem.
+  example_audio: echei-ena-chronio-pr-b3a594.mp3
+  grammatical_info:
+    part_of_speech: adjective
+    forms: χρόνιος, χρόνια, χρόνιο
+  keg_communicative_function: Describing health problems and giving advice
+- id: B1-U03-022
+  greek: νιώθω ζαλάδα
+  english: I feel dizzy
+  notes: ''
+  gender_or_pos: phrase
+  audio: niotho-zalada-0da238.mp3
+  status: verified
+  example_el: Από το πρωί νιώθω ζαλάδα.
+  example_en: I've felt dizzy since this morning.
+  example_audio: apo-to-proi-niotho-z-315e6c.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Describing health problems and giving advice
+- id: B1-U03-023
+  greek: με πονάει η πλάτη μου
+  english: my back hurts
+  notes: ''
+  gender_or_pos: phrase
+  audio: me-ponaei-i-plati-mo-baba85.mp3
+  status: verified
+  example_el: Με πονάει η πλάτη μου όταν κάθομαι πολλή ώρα.
+  example_en: My back hurts when I sit for a long time.
+  example_audio: me-ponaei-i-plati-mo-204b35.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Describing health problems and giving advice
+- id: B1-U03-024
+  greek: θα ήθελα να κλείσω ραντεβού
+  english: I'd like to make an appointment
+  notes: ''
+  gender_or_pos: phrase
+  audio: tha-ithela-na-kleiso-37472f.mp3
+  status: verified
+  example_el: Θα ήθελα να κλείσω ραντεβού με τον οδοντίατρο.
+  example_en: I'd like to make an appointment with the dentist.
+  example_audio: tha-ithela-na-kleiso-3255e9.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Describing health problems and giving advice
+- id: B1-U03-025
+  greek: καλό θα ήταν να
+  english: it would be a good idea to
+  notes: ''
+  gender_or_pos: phrase
+  audio: kalo-tha-itan-na-8dd228.mp3
+  status: verified
+  example_el: Καλό θα ήταν να κόψετε το κάπνισμα.
+  example_en: It would be a good idea to stop smoking.
+  example_audio: kalo-tha-itan-na-kop-f33469.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Describing health problems and giving advice
+- id: B1-U03-026
+  greek: πόσες φορές την ημέρα;
+  english: how many times a day?
+  notes: ''
+  gender_or_pos: phrase
+  audio: poses-fores-tin-imer-c3c94b.mp3
+  status: verified
+  example_el: Πόσες φορές την ημέρα πρέπει να παίρνω το χάπι;
+  example_en: How many times a day should I take the pill?
+  example_audio: poses-fores-tin-imer-c95fcd.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Describing health problems and giving advice
+- id: B1-U03-027
+  greek: πριν από το φαγητό
+  english: before meals
+  notes: ''
+  gender_or_pos: phrase
+  audio: prin-apo-to-fagito-a283bc.mp3
+  status: verified
+  example_el: Πάρτε το φάρμακο πριν από το φαγητό.
+  example_en: Take the medicine before meals.
+  example_audio: parte-to-farmako-pri-94a5c8.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Describing health problems and giving advice
+- id: B1-U03-028
+  greek: περαστικά
+  english: get well soon
+  notes: ''
+  gender_or_pos: phrase
+  audio: perastika-fc7434.mp3
+  status: verified
+  example_el: Περαστικά, και να προσέχεις.
+  example_en: Get well soon, and take care.
+  example_audio: perastika-kai-na-pro-c6df1f.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Describing health problems and giving advice
+- id: B1-U03-029
+  greek: για καλό και για κακό
+  english: just in case
+  notes: ''
+  gender_or_pos: phrase
+  audio: gia-kalo-kai-gia-kak-811f90.mp3
+  status: verified
+  example_el: Για καλό και για κακό, έκανα και δεύτερη εξέταση.
+  example_en: Just in case, I had a second test.
+  example_audio: gia-kalo-kai-gia-kak-bca1e6.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Describing health problems and giving advice
+- id: B1-U03-030
+  greek: όσο πιο γρήγορα, τόσο το καλύτερο
+  english: the sooner the better
+  notes: ''
+  gender_or_pos: phrase
+  audio: oso-pio-grigora-toso-cb02de.mp3
+  status: verified
+  example_el: Να δεις γιατρό, όσο πιο γρήγορα, τόσο το καλύτερο.
+  example_en: See a doctor, the sooner the better.
+  example_audio: na-deis-giatro-oso-p-ee3038.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Describing health problems and giving advice

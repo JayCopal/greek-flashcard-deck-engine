@@ -1,0 +1,440 @@
+unit_id: unit-b1-02
+lesson_id: lesson-01
+title: 'Β1 Μάθημα 2: Κατοικία & Γειτονιά (Housing and Neighbourhood)'
+description: Renting, bills, repairs and complaints, with relative clauses.
+lesson_status: not_started
+lesson_notes: 'Grammar focus: που for most relative clauses; ο οποίος / η οποία / το οποίο in formal writing.'
+entries:
+- id: B1-U02-001
+  greek: ο ενοικιαστής
+  english: tenant
+  notes: ''
+  gender_or_pos: noun (masculine)
+  audio: o-enoikiastis-fa8504.mp3
+  status: verified
+  example_el: Ο ενοικιαστής πρέπει να πληρώνει στην ώρα του.
+  example_en: The tenant must pay on time.
+  example_audio: o-enoikiastis-prepei-f9fea5.mp3
+  grammatical_info:
+    part_of_speech: noun (masculine)
+    plural: οι ενοικιαστές
+    accusative_singular: τον ενοικιαστή
+  keg_communicative_function: Arranging housing and making complaints
+- id: B1-U02-002
+  greek: ο ιδιοκτήτης
+  english: owner, landlord
+  notes: ''
+  gender_or_pos: noun (masculine)
+  audio: o-idioktitis-ab5670.mp3
+  status: verified
+  example_el: Τηλεφώνησα στον ιδιοκτήτη για τη βλάβη.
+  example_en: I phoned the landlord about the fault.
+  example_audio: tilefonisa-ston-idio-7ebe0e.mp3
+  grammatical_info:
+    part_of_speech: noun (masculine)
+    plural: οι ιδιοκτήτες
+    accusative_singular: τον ιδιοκτήτη
+  keg_communicative_function: Arranging housing and making complaints
+- id: B1-U02-003
+  greek: το ενοικιαστήριο
+  english: tenancy agreement
+  notes: ''
+  gender_or_pos: noun (neuter)
+  audio: to-enoikiastirio-03d84f.mp3
+  status: verified
+  example_el: Το ενοικιαστήριο λήγει τον Ιούνιο.
+  example_en: The tenancy agreement expires in June.
+  example_audio: to-enoikiastirio-lig-442690.mp3
+  grammatical_info:
+    part_of_speech: noun (neuter)
+    plural: τα ενοικιαστήρια
+    accusative_singular: το ενοικιαστήριο
+  keg_communicative_function: Arranging housing and making complaints
+- id: B1-U02-004
+  greek: η εγγύηση
+  english: deposit, guarantee
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-eggyisi-5ba41d.mp3
+  status: verified
+  example_el: Δώσαμε εγγύηση ίση με δύο ενοίκια.
+  example_en: We paid a deposit equal to two months' rent.
+  example_audio: dosame-eggyisi-isi-m-3e54f5.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι εγγυήσεις
+    accusative_singular: την εγγύηση
+  keg_communicative_function: Arranging housing and making complaints
+- id: B1-U02-005
+  greek: ο λογαριασμός ρεύματος
+  english: electricity bill
+  notes: ''
+  gender_or_pos: phrase
+  audio: o-logariasmos-reymat-16f1b0.mp3
+  status: verified
+  example_el: Ο λογαριασμός ρεύματος ήταν πολύ ψηλός.
+  example_en: The electricity bill was very high.
+  example_audio: o-logariasmos-reymat-9acbb6.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Arranging housing and making complaints
+- id: B1-U02-006
+  greek: η υδατοπρομήθεια
+  english: water supply
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-ydatopromitheia-1ef31b.mp3
+  status: verified
+  example_el: Η υδατοπρομήθεια διακόπηκε για λίγες ώρες.
+  example_en: The water supply was cut off for a few hours.
+  example_audio: i-ydatopromitheia-di-5612cd.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι υδατοπρομήθειες
+    accusative_singular: την υδατοπρομήθεια
+  keg_communicative_function: Arranging housing and making complaints
+- id: B1-U02-007
+  greek: η βλάβη
+  english: fault, breakdown
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-vlavi-4a0de9.mp3
+  status: verified
+  example_el: Υπάρχει βλάβη στον θερμοσίφωνα.
+  example_en: There is a fault in the water heater.
+  example_audio: yparchei-vlavi-ston--03be34.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι βλάβες
+    accusative_singular: τη βλάβη
+  keg_communicative_function: Arranging housing and making complaints
+- id: B1-U02-008
+  greek: η υγρασία
+  english: damp, humidity
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-ygrasia-dfaf21.mp3
+  status: verified
+  example_el: Στο υπνοδωμάτιο έχει πολλή υγρασία.
+  example_en: There is a lot of damp in the bedroom.
+  example_audio: sto-ypnodomatio-eche-244651.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι υγρασίες
+    accusative_singular: την υγρασία
+  keg_communicative_function: Arranging housing and making complaints
+- id: B1-U02-009
+  greek: ο θόρυβος
+  english: noise
+  notes: ''
+  gender_or_pos: noun (masculine)
+  audio: o-thoryvos-c5de56.mp3
+  status: verified
+  example_el: Δεν μπορώ να κοιμηθώ από τον θόρυβο.
+  example_en: I can't sleep because of the noise.
+  example_audio: den-mporo-na-koimith-0e5a7c.mp3
+  grammatical_info:
+    part_of_speech: noun (masculine)
+    plural: οι θόρυβοι
+    accusative_singular: τον θόρυβο
+  keg_communicative_function: Arranging housing and making complaints
+- id: B1-U02-010
+  greek: η ανακαίνιση
+  english: renovation
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-anakainisi-acaadf.mp3
+  status: verified
+  example_el: Το σπίτι χρειάζεται ανακαίνιση.
+  example_en: The house needs renovating.
+  example_audio: to-spiti-chreiazetai-dc5e73.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι ανακαινίσεις
+    accusative_singular: την ανακαίνιση
+  keg_communicative_function: Arranging housing and making complaints
+- id: B1-U02-011
+  greek: η μετακόμιση
+  english: house move
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-metakomisi-a79137.mp3
+  status: verified
+  example_el: Η μετακόμιση κράτησε δύο μέρες.
+  example_en: The move took two days.
+  example_audio: i-metakomisi-kratise-b3b707.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι μετακομίσεις
+    accusative_singular: τη μετακόμιση
+  keg_communicative_function: Arranging housing and making complaints
+- id: B1-U02-012
+  greek: το προάστιο
+  english: suburb
+  notes: ''
+  gender_or_pos: noun (neuter)
+  audio: to-proastio-ff9ec8.mp3
+  status: verified
+  example_el: Μένουμε σε ένα ήσυχο προάστιο της Λευκωσίας.
+  example_en: We live in a quiet suburb of Nicosia.
+  example_audio: menoyme-se-ena-isych-f25938.mp3
+  grammatical_info:
+    part_of_speech: noun (neuter)
+    plural: τα προάστια
+    accusative_singular: το προάστιο
+  keg_communicative_function: Arranging housing and making complaints
+- id: B1-U02-013
+  greek: η κοινότητα
+  english: community
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-koinotita-0bc74d.mp3
+  status: verified
+  example_el: Η κοινότητά μας οργανώνει ένα πανηγύρι.
+  example_en: Our community is organising a festival.
+  example_audio: i-koinotita-mas-orga-29746b.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι κοινότητες
+    accusative_singular: την κοινότητα
+  keg_communicative_function: Arranging housing and making complaints
+- id: B1-U02-014
+  greek: το πεζοδρόμιο
+  english: pavement
+  notes: ''
+  gender_or_pos: noun (neuter)
+  audio: to-pezodromio-89cedc.mp3
+  status: verified
+  example_el: Τα αυτοκίνητα παρκάρουν στο πεζοδρόμιο.
+  example_en: Cars park on the pavement.
+  example_audio: ta-aytokinita-parkar-3f3a0e.mp3
+  grammatical_info:
+    part_of_speech: noun (neuter)
+    plural: τα πεζοδρόμια
+    accusative_singular: το πεζοδρόμιο
+  keg_communicative_function: Arranging housing and making complaints
+- id: B1-U02-015
+  greek: νοικιάζω
+  english: to rent
+  notes: ''
+  gender_or_pos: verb
+  audio: noikiazo-7b0291.mp3
+  status: verified
+  example_el: Νοικιάζουμε ένα διαμέρισμα κοντά στο κέντρο.
+  example_en: We rent a flat near the centre.
+  example_audio: noikiazoyme-ena-diam-747efc.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: νοικιάζει
+    first_person_plural: νοικιάζουμε
+    verb_type: Type A
+  keg_communicative_function: Arranging housing and making complaints
+- id: B1-U02-016
+  greek: μετακομίζω
+  english: to move house
+  notes: ''
+  gender_or_pos: verb
+  audio: metakomizo-ab7da0.mp3
+  status: verified
+  example_el: Θα μετακομίσουμε στη Λάρνακα τον Μάιο.
+  example_en: We will move to Larnaca in May.
+  example_audio: tha-metakomisoyme-st-73542e.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: μετακομίζει
+    first_person_plural: μετακομίζουμε
+    verb_type: Type A
+  keg_communicative_function: Arranging housing and making complaints
+- id: B1-U02-017
+  greek: επισκευάζω
+  english: to repair
+  notes: ''
+  gender_or_pos: verb
+  audio: episkeyazo-b60d06.mp3
+  status: verified
+  example_el: Ο τεχνικός επισκεύασε το κλιματιστικό.
+  example_en: The technician repaired the air conditioner.
+  example_audio: o-technikos-episkeya-474128.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: επισκευάζει
+    first_person_plural: επισκευάζουμε
+    verb_type: Type A
+  keg_communicative_function: Arranging housing and making complaints
+- id: B1-U02-018
+  greek: διαμαρτύρομαι
+  english: to complain, to protest
+  notes: ''
+  gender_or_pos: verb
+  audio: diamartyromai-bc7044.mp3
+  status: verified
+  example_el: Οι κάτοικοι διαμαρτύρονται για τα σκουπίδια.
+  example_en: Residents are complaining about the rubbish.
+  example_audio: oi-katoikoi-diamarty-51ed60.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: διαμαρτύρεται
+    first_person_plural: διαμαρτυρόμαστε
+    verb_type: passive form
+  keg_communicative_function: Arranging housing and making complaints
+- id: B1-U02-019
+  greek: ανέχομαι
+  english: to tolerate
+  notes: ''
+  gender_or_pos: verb
+  audio: anechomai-7463d9.mp3
+  status: verified
+  example_el: Δεν μπορώ να ανεχτώ άλλο τον θόρυβο.
+  example_en: I can't put up with the noise any longer.
+  example_audio: den-mporo-na-anechto-706c47.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: ανέχεται
+    first_person_plural: ανεχόμαστε
+    verb_type: passive form
+  keg_communicative_function: Arranging housing and making complaints
+- id: B1-U02-020
+  greek: ευρύχωρος
+  english: spacious
+  notes: ''
+  gender_or_pos: adjective
+  audio: eyrychoros-50146d.mp3
+  status: verified
+  example_el: Το σαλόνι είναι φωτεινό και ευρύχωρο.
+  example_en: The living room is bright and spacious.
+  example_audio: to-saloni-einai-fote-7a0ac4.mp3
+  grammatical_info:
+    part_of_speech: adjective
+    forms: ευρύχωρος, ευρύχωρη, ευρύχωρο
+  keg_communicative_function: Arranging housing and making complaints
+- id: B1-U02-021
+  greek: επιπλωμένος
+  english: furnished
+  notes: ''
+  gender_or_pos: adjective
+  audio: epiplomenos-8fc6ce.mp3
+  status: verified
+  example_el: Νοικιάζεται πλήρως επιπλωμένο στούντιο.
+  example_en: Fully furnished studio to let.
+  example_audio: noikiazetai-pliros-e-3edea2.mp3
+  grammatical_info:
+    part_of_speech: adjective
+    forms: επιπλωμένος, επιπλωμένη, επιπλωμένο
+  keg_communicative_function: Arranging housing and making complaints
+- id: B1-U02-022
+  greek: το σπίτι στο οποίο
+  english: the house in which
+  notes: Formal relative.
+  gender_or_pos: phrase
+  audio: to-spiti-sto-opoio-3a5733.mp3
+  status: verified
+  example_el: Το σπίτι στο οποίο μεγάλωσα ήταν μικρό.
+  example_en: The house I grew up in was small.
+  example_audio: to-spiti-sto-opoio-m-3e85b5.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Arranging housing and making complaints
+- id: B1-U02-023
+  greek: η γειτόνισσα που
+  english: the (female) neighbour who
+  notes: ''
+  gender_or_pos: phrase
+  audio: i-geitonissa-poy-dacbac.mp3
+  status: verified
+  example_el: Η γειτόνισσα που μένει απέναντι είναι γιατρός.
+  example_en: The neighbour who lives opposite is a doctor.
+  example_audio: i-geitonissa-poy-men-f16777.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Arranging housing and making complaints
+- id: B1-U02-024
+  greek: θα ήθελα να αναφέρω ένα πρόβλημα
+  english: I would like to report a problem
+  notes: ''
+  gender_or_pos: phrase
+  audio: tha-ithela-na-anafer-112b66.mp3
+  status: verified
+  example_el: Θα ήθελα να αναφέρω ένα πρόβλημα με τον δρόμο μας.
+  example_en: I would like to report a problem with our road.
+  example_audio: tha-ithela-na-anafer-b4e9f1.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Arranging housing and making complaints
+- id: B1-U02-025
+  greek: σας παρακαλώ να φροντίσετε
+  english: please see to it
+  notes: ''
+  gender_or_pos: phrase
+  audio: sas-parakalo-na-fron-2de744.mp3
+  status: verified
+  example_el: Σας παρακαλώ να φροντίσετε να διορθωθεί η βλάβη.
+  example_en: Please see that the fault is fixed.
+  example_audio: sas-parakalo-na-fron-1e7f93.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Arranging housing and making complaints
+- id: B1-U02-026
+  greek: εδώ και μέρες
+  english: for days now
+  notes: ''
+  gender_or_pos: phrase
+  audio: edo-kai-meres-0e6e01.mp3
+  status: verified
+  example_el: Η λάμπα του δρόμου είναι χαλασμένη εδώ και μέρες.
+  example_en: The street light has been broken for days.
+  example_audio: i-lampa-toy-dromoy-e-15e87d.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Arranging housing and making complaints
+- id: B1-U02-027
+  greek: πότε λήγει το συμβόλαιο;
+  english: when does the contract expire?
+  notes: ''
+  gender_or_pos: phrase
+  audio: pote-ligei-to-symvol-ae8b65.mp3
+  status: verified
+  example_el: Πότε λήγει το συμβόλαιο του διαμερίσματος;
+  example_en: When does the flat contract expire?
+  example_audio: pote-ligei-to-symvol-bad8fb.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Arranging housing and making complaints
+- id: B1-U02-028
+  greek: συμπεριλαμβάνονται στο ενοίκιο
+  english: are included in the rent
+  notes: ''
+  gender_or_pos: phrase
+  audio: symperilamvanontai-s-1facc9.mp3
+  status: verified
+  example_el: Το νερό και το ίντερνετ συμπεριλαμβάνονται στο ενοίκιο.
+  example_en: Water and internet are included in the rent.
+  example_audio: to-nero-kai-to-inter-c20c00.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Arranging housing and making complaints
+- id: B1-U02-029
+  greek: αν δεν κάνω λάθος
+  english: if I'm not mistaken
+  notes: ''
+  gender_or_pos: phrase
+  audio: an-den-kano-lathos-df8e7c.mp3
+  status: verified
+  example_el: Αν δεν κάνω λάθος, η εγγύηση επιστρέφεται.
+  example_en: If I'm not mistaken, the deposit is returned.
+  example_audio: an-den-kano-lathos-i-1a5d4b.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Arranging housing and making complaints
+- id: B1-U02-030
+  greek: με αποτέλεσμα να
+  english: with the result that
+  notes: ''
+  gender_or_pos: phrase
+  audio: me-apotelesma-na-2c5e73.mp3
+  status: verified
+  example_el: Έσπασε ένας σωλήνας, με αποτέλεσμα να πλημμυρίσει η κουζίνα.
+  example_en: A pipe burst, with the result that the kitchen flooded.
+  example_audio: espase-enas-solinas--d2692c.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Arranging housing and making complaints

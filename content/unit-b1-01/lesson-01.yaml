@@ -1,0 +1,445 @@
+unit_id: unit-b1-01
+lesson_id: lesson-01
+title: 'Β1 Μάθημα 1: Εργασία & Επάγγελμα (Work and Employment)'
+description: Jobs, contracts, rights and workplace talk, with the perfect tense.
+lesson_status: not_started
+lesson_notes: 'Grammar focus: Παρακείμενος (έχω + -σει): έχω δουλέψει, έχεις τελειώσει. Use it for experience
+  up to now.'
+entries:
+- id: B1-U01-001
+  greek: η απασχόληση
+  english: employment
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-apascholisi-7b97f0.mp3
+  status: verified
+  example_el: Η πλήρης απασχόληση είναι σαράντα ώρες την εβδομάδα.
+  example_en: Full-time employment is forty hours a week.
+  example_audio: i-pliris-apascholisi-3409a4.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι απασχολήσεις
+    accusative_singular: την απασχόληση
+  keg_communicative_function: Talking about work experience and conditions
+- id: B1-U01-002
+  greek: η σύμβαση
+  english: contract
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-symvasi-97b455.mp3
+  status: verified
+  example_el: Υπέγραψα σύμβαση για έναν χρόνο.
+  example_en: I signed a one-year contract.
+  example_audio: ypegrapsa-symvasi-gi-dab660.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι συμβάσεις
+    accusative_singular: τη σύμβαση
+  keg_communicative_function: Talking about work experience and conditions
+- id: B1-U01-003
+  greek: ο μισθός
+  english: salary
+  notes: ''
+  gender_or_pos: noun (masculine)
+  audio: o-misthos-73fe69.mp3
+  status: verified
+  example_el: Ο μισθός μου αυξήθηκε τον Ιανουάριο.
+  example_en: My salary went up in January.
+  example_audio: o-misthos-moy-ayxith-239ee5.mp3
+  grammatical_info:
+    part_of_speech: noun (masculine)
+    plural: οι μισθοί
+    accusative_singular: τον μισθό
+  keg_communicative_function: Talking about work experience and conditions
+- id: B1-U01-004
+  greek: ο εργοδότης
+  english: employer
+  notes: ''
+  gender_or_pos: noun (masculine)
+  audio: o-ergodotis-15f80f.mp3
+  status: verified
+  example_el: Ο εργοδότης πληρώνει τις κοινωνικές ασφαλίσεις.
+  example_en: The employer pays the social insurance.
+  example_audio: o-ergodotis-plironei-47631a.mp3
+  grammatical_info:
+    part_of_speech: noun (masculine)
+    plural: οι εργοδότες
+    accusative_singular: τον εργοδότη
+  keg_communicative_function: Talking about work experience and conditions
+- id: B1-U01-005
+  greek: ο υπάλληλος
+  english: employee, clerk
+  notes: ''
+  gender_or_pos: noun (masculine)
+  audio: o-ypallilos-2092ff.mp3
+  status: verified
+  example_el: Η εταιρεία έχει είκοσι υπαλλήλους.
+  example_en: The company has twenty employees.
+  example_audio: i-etaireia-echei-eik-ba5464.mp3
+  grammatical_info:
+    part_of_speech: noun (masculine)
+    plural: οι υπάλληλοι
+    accusative_singular: τον υπάλληλο
+  keg_communicative_function: Talking about work experience and conditions
+- id: B1-U01-006
+  greek: η άδεια
+  english: leave, permit
+  notes: άδεια εργασίας = work permit.
+  gender_or_pos: noun (feminine)
+  audio: i-adeia-c6b89c.mp3
+  status: verified
+  example_el: Θα πάρω άδεια τον Αύγουστο.
+  example_en: I'll take leave in August.
+  example_audio: tha-paro-adeia-ton-a-5d99d1.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι άδειες
+    accusative_singular: την άδεια
+  keg_communicative_function: Talking about work experience and conditions
+- id: B1-U01-007
+  greek: η υπερωρία
+  english: overtime
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-yperoria-f9e01e.mp3
+  status: verified
+  example_el: Αυτή την εβδομάδα έκανα πολλές υπερωρίες.
+  example_en: I did a lot of overtime this week.
+  example_audio: ayti-tin-evdomada-ek-277f36.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι υπερωρίες
+    accusative_singular: την υπερωρία
+  keg_communicative_function: Talking about work experience and conditions
+- id: B1-U01-008
+  greek: η ανεργία
+  english: unemployment
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-anergia-357cef.mp3
+  status: verified
+  example_el: Η ανεργία στους νέους έχει μειωθεί.
+  example_en: Youth unemployment has fallen.
+  example_audio: i-anergia-stoys-neoy-880ddb.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι ανεργίες
+    accusative_singular: την ανεργία
+  keg_communicative_function: Talking about work experience and conditions
+- id: B1-U01-009
+  greek: η συνέντευξη
+  english: interview
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-synenteyxi-740af7.mp3
+  status: verified
+  example_el: Έχω συνέντευξη για δουλειά την Παρασκευή.
+  example_en: I have a job interview on Friday.
+  example_audio: echo-synenteyxi-gia--9375ac.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι συνεντεύξεις
+    accusative_singular: τη συνέντευξη
+  keg_communicative_function: Talking about work experience and conditions
+- id: B1-U01-010
+  greek: το βιογραφικό
+  english: CV
+  notes: ''
+  gender_or_pos: noun (neuter)
+  audio: to-viografiko-fc7d3f.mp3
+  status: verified
+  example_el: Έστειλα το βιογραφικό μου σε τρεις εταιρείες.
+  example_en: I sent my CV to three companies.
+  example_audio: esteila-to-viografik-9d1c22.mp3
+  grammatical_info:
+    part_of_speech: noun (neuter)
+    plural: τα βιογραφικά
+    accusative_singular: το βιογραφικό
+  keg_communicative_function: Talking about work experience and conditions
+- id: B1-U01-011
+  greek: η εμπειρία
+  english: experience
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-empeiria-dcc375.mp3
+  status: verified
+  example_el: Έχω πέντε χρόνια εμπειρία στην πληροφορική.
+  example_en: I have five years' experience in IT.
+  example_audio: echo-pente-chronia-e-4a5f7d.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι εμπειρίες
+    accusative_singular: την εμπειρία
+  keg_communicative_function: Talking about work experience and conditions
+- id: B1-U01-012
+  greek: η προϋπόθεση
+  english: requirement, condition
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-proypothesi-94e3c8.mp3
+  status: verified
+  example_el: Η γνώση ελληνικών είναι απαραίτητη προϋπόθεση.
+  example_en: Knowledge of Greek is a necessary condition.
+  example_audio: i-gnosi-ellinikon-ei-06916e.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι προϋποθέσεις
+    accusative_singular: την προϋπόθεση
+  keg_communicative_function: Talking about work experience and conditions
+- id: B1-U01-013
+  greek: η σύνταξη
+  english: pension
+  notes: βγαίνω στη σύνταξη = retire.
+  gender_or_pos: noun (feminine)
+  audio: i-syntaxi-4d8a26.mp3
+  status: verified
+  example_el: Ο πατέρας μου βγήκε στη σύνταξη πέρσι.
+  example_en: My father retired last year.
+  example_audio: o-pateras-moy-vgike--f24586.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι συντάξεις
+    accusative_singular: τη σύνταξη
+  keg_communicative_function: Talking about work experience and conditions
+- id: B1-U01-014
+  greek: προσλαμβάνω
+  english: to hire
+  notes: ''
+  gender_or_pos: verb
+  audio: proslamvano-7c2ed7.mp3
+  status: verified
+  example_el: Η εταιρεία προσέλαβε δύο καινούριους μηχανικούς.
+  example_en: The company hired two new engineers.
+  example_audio: i-etaireia-proselave-1c3899.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: προσλαμβάνει
+    first_person_plural: προσλαμβάνουμε
+    verb_type: irregular (aorist προσέλαβα)
+  keg_communicative_function: Talking about work experience and conditions
+- id: B1-U01-015
+  greek: απολύω
+  english: to dismiss, to fire
+  notes: ''
+  gender_or_pos: verb
+  audio: apolyo-9dd511.mp3
+  status: verified
+  example_el: Τον απέλυσαν χωρίς προειδοποίηση.
+  example_en: They dismissed him without notice.
+  example_audio: ton-apelysan-choris--d9d387.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: απολύει
+    first_person_plural: απολύουμε
+    verb_type: Type A
+  keg_communicative_function: Talking about work experience and conditions
+- id: B1-U01-016
+  greek: παραιτούμαι
+  english: to resign
+  notes: ''
+  gender_or_pos: verb
+  audio: paraitoymai-795b31.mp3
+  status: verified
+  example_el: Παραιτήθηκα για να βρω καλύτερη δουλειά.
+  example_en: I resigned to find a better job.
+  example_audio: paraitithika-gia-na--81e627.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: παραιτείται
+    first_person_plural: παραιτούμαστε
+    verb_type: passive form
+  keg_communicative_function: Talking about work experience and conditions
+- id: B1-U01-017
+  greek: διεκδικώ
+  english: to claim, to fight for
+  notes: ''
+  gender_or_pos: verb
+  audio: diekdiko-059280.mp3
+  status: verified
+  example_el: Οι εργαζόμενοι διεκδικούν καλύτερες συνθήκες.
+  example_en: The workers are demanding better conditions.
+  example_audio: oi-ergazomenoi-diekd-651a30.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: διεκδικεί
+    first_person_plural: διεκδικούμε
+    verb_type: Type B
+  keg_communicative_function: Talking about work experience and conditions
+- id: B1-U01-018
+  greek: συνεργάζομαι
+  english: to collaborate
+  notes: ''
+  gender_or_pos: verb
+  audio: synergazomai-a777c7.mp3
+  status: verified
+  example_el: Συνεργάζομαι με συναδέλφους από πολλές χώρες.
+  example_en: I work with colleagues from many countries.
+  example_audio: synergazomai-me-syna-fb94ff.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: συνεργάζεται
+    first_person_plural: συνεργαζόμαστε
+    verb_type: passive form
+  keg_communicative_function: Talking about work experience and conditions
+- id: B1-U01-019
+  greek: εξυπηρετώ
+  english: to serve, to help
+  notes: ''
+  gender_or_pos: verb
+  audio: exypireto-1bb2c9.mp3
+  status: verified
+  example_el: Εξυπηρετούμε πελάτες από τις εννιά ως τις πέντε.
+  example_en: We serve customers from nine to five.
+  example_audio: exypiretoyme-pelates-c29059.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: εξυπηρετεί
+    first_person_plural: εξυπηρετούμε
+    verb_type: Type B
+  keg_communicative_function: Talking about work experience and conditions
+- id: B1-U01-020
+  greek: υπεύθυνος
+  english: responsible, in charge
+  notes: ''
+  gender_or_pos: adjective
+  audio: ypeythynos-f62149.mp3
+  status: verified
+  example_el: Είμαι υπεύθυνη για τις πωλήσεις.
+  example_en: I am responsible for sales.
+  example_audio: eimai-ypeythyni-gia--bd7600.mp3
+  grammatical_info:
+    part_of_speech: adjective
+    forms: υπεύθυνος, υπεύθυνη, υπεύθυνο
+  keg_communicative_function: Talking about work experience and conditions
+- id: B1-U01-021
+  greek: μόνιμος
+  english: permanent
+  notes: ''
+  gender_or_pos: adjective
+  audio: monimos-d67984.mp3
+  status: verified
+  example_el: Ψάχνω μόνιμη δουλειά.
+  example_en: I'm looking for a permanent job.
+  example_audio: psachno-monimi-doyle-291690.mp3
+  grammatical_info:
+    part_of_speech: adjective
+    forms: μόνιμος, μόνιμη, μόνιμο
+  keg_communicative_function: Talking about work experience and conditions
+- id: B1-U01-022
+  greek: προσωρινός
+  english: temporary
+  notes: ''
+  gender_or_pos: adjective
+  audio: prosorinos-2433b9.mp3
+  status: verified
+  example_el: Η θέση είναι προσωρινή, για έξι μήνες.
+  example_en: The post is temporary, for six months.
+  example_audio: i-thesi-einai-prosor-27aac7.mp3
+  grammatical_info:
+    part_of_speech: adjective
+    forms: προσωρινός, προσωρινή, προσωρινό
+  keg_communicative_function: Talking about work experience and conditions
+- id: B1-U01-023
+  greek: η μερική απασχόληση
+  english: part-time work
+  notes: ''
+  gender_or_pos: phrase
+  audio: i-meriki-apascholisi-2f9933.mp3
+  status: verified
+  example_el: Δουλεύω με μερική απασχόληση γιατί σπουδάζω.
+  example_en: I work part time because I'm studying.
+  example_audio: doyleyo-me-meriki-ap-09678d.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Talking about work experience and conditions
+- id: B1-U01-024
+  greek: οι κοινωνικές ασφαλίσεις
+  english: social insurance
+  notes: ''
+  gender_or_pos: phrase
+  audio: oi-koinonikes-asfali-7aa883.mp3
+  status: verified
+  example_el: Πληρώνω κοινωνικές ασφαλίσεις εδώ και έξι χρόνια.
+  example_en: I have been paying social insurance for six years.
+  example_audio: plirono-koinonikes-a-0238bc.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Talking about work experience and conditions
+- id: B1-U01-025
+  greek: έχω δουλέψει
+  english: I have worked
+  notes: Perfect tense.
+  gender_or_pos: phrase
+  audio: echo-doylepsei-e4e8c6.mp3
+  status: verified
+  example_el: Έχω δουλέψει σε ξενοδοχείο και σε τράπεζα.
+  example_en: I have worked in a hotel and in a bank.
+  example_audio: echo-doylepsei-se-xe-66f00d.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Talking about work experience and conditions
+- id: B1-U01-026
+  greek: δεν έχω ξανακάνει
+  english: I have never done before
+  notes: ''
+  gender_or_pos: phrase
+  audio: den-echo-xanakanei-2767ea.mp3
+  status: verified
+  example_el: Δεν έχω ξανακάνει αυτή τη δουλειά.
+  example_en: I have never done this job before.
+  example_audio: den-echo-xanakanei-a-ff471e.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Talking about work experience and conditions
+- id: B1-U01-027
+  greek: με ενδιαφέρει η θέση
+  english: I'm interested in the position
+  notes: ''
+  gender_or_pos: phrase
+  audio: me-endiaferei-i-thes-476a36.mp3
+  status: verified
+  example_el: Με ενδιαφέρει η θέση του λογιστή.
+  example_en: I'm interested in the accountant position.
+  example_audio: me-endiaferei-i-thes-bc5948.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Talking about work experience and conditions
+- id: B1-U01-028
+  greek: θα ήθελα να κάνω αίτηση
+  english: I would like to apply
+  notes: ''
+  gender_or_pos: phrase
+  audio: tha-ithela-na-kano-a-93d980.mp3
+  status: verified
+  example_el: Θα ήθελα να κάνω αίτηση για τη θέση.
+  example_en: I would like to apply for the position.
+  example_audio: tha-ithela-na-kano-a-c07425.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Talking about work experience and conditions
+- id: B1-U01-029
+  greek: εδώ και
+  english: for, since (ongoing)
+  notes: Use the present tense in Greek.
+  gender_or_pos: phrase
+  audio: edo-kai-bea83c.mp3
+  status: verified
+  example_el: Δουλεύω σε αυτή την εταιρεία εδώ και τρία χρόνια.
+  example_en: I have been working at this company for three years.
+  example_audio: doyleyo-se-ayti-tin--b170ae.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Talking about work experience and conditions
+- id: B1-U01-030
+  greek: από τότε που
+  english: ever since
+  notes: ''
+  gender_or_pos: phrase
+  audio: apo-tote-poy-f048ba.mp3
+  status: verified
+  example_el: Από τότε που άλλαξα δουλειά, κοιμάμαι καλύτερα.
+  example_en: Ever since I changed jobs, I've slept better.
+  example_audio: apo-tote-poy-allaxa--2bc613.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Talking about work experience and conditions

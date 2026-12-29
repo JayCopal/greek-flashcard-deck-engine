@@ -11,6 +11,7 @@ import {
 import { extractUnitContext } from '../utils/unitNaming';
 import { Place, resumeIndex } from '../utils/places';
 import { renderGreekWithTonos } from '../utils/greekTypography';
+import { isListeningCard } from '../utils/listening';
 import { sanitizeEnglishPrompt, getProductionHint, ProductionHint } from '../utils/flashcardPrompt';
 import { triggerHaptic } from '../utils/haptics';
 import { 
@@ -333,6 +334,7 @@ export const StudySession: React.FC<StudySessionProps> = ({
     resume ? resumeIndex(filteredCards.map((c) => c.id), resume) : 0
   );
   const [isFlipped, setIsFlipped] = useState(false);
+  const [showTranscript, setShowTranscript] = useState(false);
   const [hintStep, setHintStep] = useState<number>(0); // 0 = closed, 1 = Step 1 (first letters), 2 = Step 2 (more letters), 3 = Step 3 (sounds & guide)
   const [showNotesPeek, setShowNotesPeek] = useState<boolean>(false);
 
@@ -558,9 +560,10 @@ export const StudySession: React.FC<StudySessionProps> = ({
     setIsAudioPlaying(false);
     setHintStep(0);
     setShowNotesPeek(false);
+    setShowTranscript(false);
 
-    // If auto-play is enabled and we are showing Greek on the front (greek_to_english), play once
-    if (autoPlayAudio && studyDirection === 'greek_to_english' && audioSrc) {
+    // If auto-play is enabled and the front is heard or read in Greek, play once
+    if (autoPlayAudio && (studyDirection === 'greek_to_english' || isListeningCard(currentCard)) && audioSrc) {
       const timer = setTimeout(() => {
         if (audioRef.current) {
           audioRef.current.currentTime = 0;
@@ -664,7 +667,7 @@ export const StudySession: React.FC<StudySessionProps> = ({
       } else if (e.code === 'ArrowDown') {
         e.preventDefault();
         // In English -> Greek mode, lock native audio before flipping to avoid spoiling the Greek pronunciation
-        if (studyDirection === 'english_to_greek' && !isFlipped) {
+        if (studyDirection === 'english_to_greek' && !isFlipped && !isListeningCard(currentCard)) {
           return;
         }
         handlePlayAudio(); // DOWN ARROW: PLAY NATIVE AUDIO
@@ -703,7 +706,7 @@ export const StudySession: React.FC<StudySessionProps> = ({
 
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [handleFlip, handlePlayAudio, handleNext, handlePrevious, handleRateSRS, handleToggleLearned, handleToggleExcluded, studyDirection, isFlipped, handleExitSafely]);
+  }, [handleFlip, handlePlayAudio, handleNext, handlePrevious, handleRateSRS, handleToggleLearned, handleToggleExcluded, studyDirection, isFlipped, handleExitSafely, currentCard]);
 
   // Count how many total cards are learned and excluded
   const allSRS = getAllSRSData(activeUser.id);
@@ -1342,7 +1345,43 @@ export const StudySession: React.FC<StudySessionProps> = ({
 
             {/* Prompt Content */}
             <div className="flex-1 min-h-0 flex flex-col justify-center items-center text-center py-1 sm:py-2 space-y-2.5 sm:space-y-3.5 my-auto w-full overflow-y-auto">
-              {studyDirection === 'greek_to_english' ? (
+              {isListeningCard(currentCard) ? (
+                <div className="flex flex-col items-center gap-3 sm:gap-4 w-full px-2">
+                  <span className="text-[10px] font-bold uppercase tracking-wider text-cyan-300 px-2.5 py-0.5 rounded-full bg-cyan-950/70 border border-cyan-800/60">
+                    Listen, then answer
+                  </span>
+                  <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-white leading-snug max-w-lg">
+                    {currentCard.listening_question}
+                  </h2>
+                  <button
+                    type="button"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      handlePlayAudio();
+                    }}
+                    className="w-20 h-20 rounded-full inline-flex items-center justify-center bg-cyan-600 hover:bg-cyan-500 text-white shadow-xl shadow-cyan-600/30 transition-all active:scale-95"
+                    aria-label={isAudioPlaying ? 'Pause the recording' : 'Play the recording'}
+                  >
+                    {isAudioPlaying ? <Pause className="w-8 h-8" /> : <Volume2 className="w-8 h-8" />}
+                  </button>
+                  {showTranscript ? (
+                    <p className="text-base sm:text-lg text-slate-200 font-serif whitespace-pre-line leading-relaxed max-w-lg">
+                      {renderGreekWithTonos(currentCard.greek, highlightTonos)}
+                    </p>
+                  ) : (
+                    <button
+                      type="button"
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        setShowTranscript(true);
+                      }}
+                      className="text-xs text-slate-400 hover:text-cyan-300 underline underline-offset-2"
+                    >
+                      Show the text (try without it first)
+                    </button>
+                  )}
+                </div>
+              ) : studyDirection === 'greek_to_english' ? (
                 <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white tracking-wide font-serif leading-tight drop-shadow-sm px-2">
                   {renderGreekWithTonos(currentCard.greek, highlightTonos)}
                 </h2>
@@ -1562,7 +1601,11 @@ export const StudySession: React.FC<StudySessionProps> = ({
               {/* Word Header Block */}
               <div className="shrink-0 w-full px-2 text-center mb-2">
                 <div className="flex items-baseline justify-center gap-2 flex-wrap">
-                  <h2 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-teal-300 font-serif leading-tight">
+                  <h2 className={`font-extrabold text-teal-300 font-serif ${
+                    isListeningCard(currentCard)
+                      ? 'text-base sm:text-lg leading-relaxed whitespace-pre-line w-full'
+                      : 'text-xl sm:text-2xl md:text-3xl leading-tight'
+                  }`}>
                     {renderGreekWithTonos(currentCard.greek, highlightTonos)}
                   </h2>
                   {currentCard.phonetic_hint && (
@@ -1576,6 +1619,12 @@ export const StudySession: React.FC<StudySessionProps> = ({
                     ? currentCard.english
                     : sanitizeEnglishPrompt(currentCard.english)}
                 </h3>
+                {isListeningCard(currentCard) && currentCard.listening_answer && (
+                  <p className="mt-2 text-sm sm:text-base text-cyan-200 bg-cyan-950/50 border border-cyan-800/50 rounded-xl px-3 py-1.5">
+                    <span className="font-semibold">{currentCard.listening_question}</span>{' '}
+                    {currentCard.listening_answer}
+                  </p>
+                )}
                 {currentCard.grammatical_info && (
                   <div className="flex flex-wrap items-center justify-center gap-1.5 text-xs text-slate-300 pt-1">
                     {currentCard.grammatical_info.plural && (

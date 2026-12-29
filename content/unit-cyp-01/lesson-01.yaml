@@ -49,8 +49,10 @@ entries:
     in 1960.
   example2_el: Η Κυπριακή Δημοκρατία είναι πλήρες κράτος μέλος της Ευρωπαϊκής Ένωσης.
   example2_en: The Republic of Cyprus is a full member state of the European Union.
-  audio: null
-  status: pending_tts
+  audio: i-kypriaki-dimokrati-80e0fe.mp3
+  status: verified
+  example_audio: i-kypriaki-dimokrati-5cda2d.mp3
+  example2_audio: i-kypriaki-dimokrati-338209.mp3
 - id: CYP-U01-002
   greek: — Ποιο είναι το πολίτευμα της Κυπριακής Δημοκρατίας; — Προεδρική Δημοκρατία.
   phonetic_hint: PEE-oh EE-neh toh poh-LEE-tev-mah tees kee-pree-ah-KEES theem-oh-krah-TEE-ahs?
@@ -70,8 +72,10 @@ entries:
   example2_el: Το πολίτευμα της Κύπρου καθορίζεται από το Σύνταγμα του 1960.
   example2_en: The system of government of Cyprus is defined by the Constitution of
     1960.
-  audio: null
-  status: pending_tts
+  audio: poio-einai-to-polite-904e29.mp3
+  status: verified
+  example_audio: stin-proedriki-dimok-2667db.mp3
+  example2_audio: to-politeyma-tis-kyp-25bdd6.mp3
 - id: CYP-U01-003
   greek: το Σύνταγμα
   phonetic_hint: toh SEEN-dahg-mah
@@ -93,8 +97,10 @@ entries:
     των πολιτών.
   example2_en: The Constitution safeguards the fundamental rights and freedoms of
     citizens.
-  audio: null
-  status: pending_tts
+  audio: to-syntagma-a5572b.mp3
+  status: verified
+  example_audio: to-syntagma-tis-kypr-d5ff7b.mp3
+  example2_audio: to-syntagma-katochyr-1432ca.mp3
 - id: CYP-U01-004
   greek: — Ποιες είναι οι επίσημες γλώσσες της Κυπριακής Δημοκρατίας; — Η ελληνική
     και η τουρκική.
@@ -117,8 +123,10 @@ entries:
     του κράτους.
   example2_en: The English language is widely used but is not an official language
     of the state.
-  audio: null
-  status: pending_tts
+  audio: poies-einai-oi-episi-9cb92f.mp3
+  status: verified
+  example_audio: symfona-me-to-arthro-fd888a.mp3
+  example2_audio: i-aggliki-glossa-chr-dcd988.mp3
 - id: CYP-U01-005
   greek: η διάκριση των εξουσιών
   phonetic_hint: ee thee-AH-kree-see ton ehk-soo-see-ON
@@ -137,8 +145,10 @@ entries:
     Cyprus.
   example2_el: Οι τρεις εξουσίες είναι η εκτελεστική, η νομοθετική και η δικαστική.
   example2_en: The three powers are the executive, the legislative, and the judicial.
-  audio: null
-  status: pending_tts
+  audio: i-diakrisi-ton-exoys-24caa0.mp3
+  status: verified
+  example_audio: i-diakrisi-ton-exoys-75f2d7.mp3
+  example2_audio: oi-treis-exoysies-ei-72785b.mp3
 - id: CYP-U01-006
   greek: η εκτελεστική εξουσία
   phonetic_hint: ee ehk-teh-leh-stee-KEE ehk-soo-SEE-ah
@@ -159,8 +169,10 @@ entries:
     βουλευτές.
   example2_en: Members of the executive branch cannot simultaneously be members of
     parliament.
-  audio: null
-  status: pending_tts
+  audio: i-ektelestiki-exoysi-17365e.mp3
+  status: verified
+  example_audio: stin-kypro-i-ekteles-c3f0d6.mp3
+  example2_audio: ta-meli-tis-ektelest-684555.mp3
 - id: CYP-U01-007
   greek: — Πόσα χρόνια διαρκεί η θητεία του Προέδρου της Κυπριακής Δημοκρατίας; —
     Πέντε χρόνια.
@@ -182,8 +194,10 @@ entries:
     την επόμενη Κυριακή.
   example2_en: If no candidate receives over 50%, a second round is held the following
     Sunday.
-  audio: null
-  status: pending_tts
+  audio: posa-chronia-diarkei-85888a.mp3
+  status: verified
+  example_audio: oi-proedrikes-ekloge-f1f48f.mp3
+  example2_audio: an-kanenas-ypopsifio-a51651.mp3
 - id: CYP-U01-008
   greek: — Ποιος είναι ο σημερινός Πρόεδρος της Κυπριακής Δημοκρατίας; — Ο Νίκος Χριστοδουλίδης.
   phonetic_hint: pyos EE-neh oh see-meh-ree-NOHS PROH-eth-ros tees kee-pree-ah-KEES
@@ -203,8 +217,10 @@ entries:
     Εξωτερικών.
   example2_en: Before being elected President, Nikos Christodoulides had served as
     Minister of Foreign Affairs.
-  audio: null
-  status: pending_tts
+  audio: poios-einai-o-simeri-a627df.mp3
+  status: verified
+  example_audio: o-nikos-christodoyli-ef8b03.mp3
+  example2_audio: prin-eklegei-proedro-a63bb2.mp3
 - id: CYP-U01-009
   greek: το Υπουργικό Συμβούλιο
   phonetic_hint: toh ee-poor-yee-KOH seem-VOO-lee-oh
@@ -226,8 +242,10 @@ entries:
     Μέγαρο στη Λευκωσία.
   example2_en: The meetings of the Council of Ministers take place at the Presidential
     Palace in Nicosia.
-  audio: null
-  status: pending_tts
+  audio: to-ypoyrgiko-symvoyl-ae3a39.mp3
+  status: verified
+  example_audio: to-ypoyrgiko-symvoyl-493bf3.mp3
+  example2_audio: oi-synedriaseis-toy--e9005e.mp3
 - id: CYP-U01-010
   greek: η νομοθετική εξουσία
   phonetic_hint: ee noh-moh-theh-tee-KEE ehk-soo-SEE-ah
@@ -244,8 +262,10 @@ entries:
   example_en: Which body exercises legislative power in Cyprus? The House of Representatives.
   example2_el: Η νομοθετική εξουσία ψηφίζει τους νόμους και τον κρατικό προϋπολογισμό.
   example2_en: The legislative branch votes on laws and the state budget.
-  audio: null
-  status: pending_tts
+  audio: i-nomothetiki-exoysi-448155.mp3
+  status: verified
+  example_audio: poio-organo-askei-ti-1e29f5.mp3
+  example2_audio: i-nomothetiki-exoysi-fbd079.mp3
 - id: CYP-U01-011
   greek: η Βουλή των Αντιπροσώπων
   phonetic_hint: ee voo-LEE ton ahn-dee-proh-SOH-pon
@@ -265,8 +285,10 @@ entries:
     απουσιάζει στο εξωτερικό.
   example2_en: The President of the House deputizes for the President of the Republic
     when he is abroad.
-  audio: null
-  status: pending_tts
+  audio: i-voyli-ton-antipros-ac142e.mp3
+  status: verified
+  example_audio: i-voyli-ton-antipros-fc9fb4.mp3
+  example2_audio: o-proedros-tis-voyli-1b7852.mp3
 - id: CYP-U01-012
   greek: — Πόσοι Ελληνοκύπριοι βουλευτές εκλέγονται στη Βουλή των Αντιπροσώπων; —
     Πενήντα έξι (56) βουλευτές.
@@ -288,8 +310,10 @@ entries:
   example2_el: Οι 24 έδρες των Τουρκοκυπρίων βουλευτών παραμένουν κενές από το 1964.
   example2_en: The 24 seats of the Turkish Cypriot MPs have remained vacant since
     1964.
-  audio: null
-  status: pending_tts
+  audio: posoi-ellinokyprioi--35b4ed.mp3
+  status: verified
+  example_audio: synolika-oi-voyleyti-e1f3d1.mp3
+  example2_audio: oi-24-edres-ton-toyr-640af3.mp3
 - id: CYP-U01-013
   greek: — Ποιες είναι οι τρεις αναγνωρισμένες θρησκευτικές ομάδες στη Βουλή; — Οι
     Μαρωνίτες, οι Αρμένιοι και οι Λατίνοι.
@@ -312,8 +336,10 @@ entries:
     να ανήκουν στην ελληνοκυπριακή κοινότητα.
   example2_en: Following the 1960 referendum, the three religious groups chose to
     belong to the Greek Cypriot community.
-  audio: null
-  status: pending_tts
+  audio: poies-einai-oi-treis-039564.mp3
+  status: verified
+  example_audio: oi-maronites-oi-arme-8206e6.mp3
+  example2_audio: meta-to-dimopsifisma-d67a9c.mp3
 - id: CYP-U01-014
   greek: — Ποια είναι η Πρόεδρος της Βουλής των Αντιπροσώπων; — Η Αννίτα Δημητρίου.
   phonetic_hint: pyah EE-neh ee PROH-eth-ros tees voo-LEES ton ahn-dee-proh-SOH-pon?
@@ -334,8 +360,10 @@ entries:
     της Κυπριακής Δημοκρατίας.
   example2_en: The President of the House is the second highest state official of
     the Republic of Cyprus.
-  audio: null
-  status: pending_tts
+  audio: poia-einai-i-proedro-eb8ec7.mp3
+  status: verified
+  example_audio: i-annita-dimitrioy-e-ec5f81.mp3
+  example2_audio: o-proedros-tis-voyli-344207.mp3
 - id: CYP-U01-015
   greek: η δικαστική εξουσία
   phonetic_hint: ee thee-kah-stee-KEE ehk-soo-SEE-ah
@@ -355,8 +383,10 @@ entries:
     Δικαστήριο και το Ανώτατο Δικαστήριο.
   example2_en: At the top of the judiciary are the Supreme Constitutional Court and
     the Supreme Court.
-  audio: null
-  status: pending_tts
+  audio: i-dikastiki-exoysia-f2e5c9.mp3
+  status: verified
+  example_audio: i-dikastiki-exoysia--772fa0.mp3
+  example2_audio: stin-koryfi-tis-dika-5ba4b6.mp3
 - id: CYP-U01-016
   greek: το Ανώτατο Δικαστήριο
   phonetic_hint: toh ah-NOH-tah-toh thee-kah-STEE-ree-oh
@@ -376,8 +406,10 @@ entries:
     Republic.
   example2_el: Κάθε επαρχία της Κύπρου διαθέτει το δικό της Επαρχιακό Δικαστήριο.
   example2_en: Each district of Cyprus has its own District Court.
-  audio: null
-  status: pending_tts
+  audio: to-anotato-dikastiri-9d3c30.mp3
+  status: verified
+  example_audio: oi-dikastes-toy-anot-3b00b6.mp3
+  example2_audio: kathe-eparchia-tis-k-3ead48.mp3
 - id: CYP-U01-017
   greek: ο Γενικός Εισαγγελέας
   phonetic_hint: oh yeh-nee-KOHS ee-sahng-gheh-LEH-ahs
@@ -397,8 +429,10 @@ entries:
     and heads the Law Office.
   example2_el: Ο Γενικός Εισαγγελέας της Δημοκρατίας είναι ο Γιώργος Σαββίδης.
   example2_en: The Attorney General of the Republic is George Savvides.
-  audio: null
-  status: pending_tts
+  audio: o-genikos-eisaggelea-7ae027.mp3
+  status: verified
+  example_audio: o-genikos-eisaggelea-eed3fe.mp3
+  example2_audio: o-genikos-eisaggelea-a7b0d5.mp3
 - id: CYP-U01-018
   greek: ο Γενικός Ελεγκτής
   phonetic_hint: oh yeh-nee-KOHS eh-lehng-KTEES
@@ -416,8 +450,10 @@ entries:
   example_en: The Auditor General audits the expenditures and revenues of the state.
   example2_el: Η Ελεγκτική Υπηρεσία είναι ανεξάρτητος θεσμός της Κυπριακής Δημοκρατίας.
   example2_en: The Audit Office is an independent institution of the Republic of Cyprus.
-  audio: null
-  status: pending_tts
+  audio: o-genikos-elegktis-6bb279.mp3
+  status: verified
+  example_audio: o-genikos-elegktis-e-a7a968.mp3
+  example2_audio: i-elegktiki-ypiresia-709a69.mp3
 - id: CYP-U01-019
   greek: ο Επίτροπος Διοικήσεως
   phonetic_hint: oh eh-PEE-troh-pos thee-ee-KEE-seh-os
@@ -438,8 +474,10 @@ entries:
     η Μαρία Στυλιανού-Λοττίδη.
   example2_en: The Commissioner for Administration and the Protection of Human Rights
     is Maria Stylianou-Lottides.
-  audio: null
-  status: pending_tts
+  audio: o-epitropos-dioikise-6ebd93.mp3
+  status: verified
+  example_audio: oi-polites-mporoyn-n-92802e.mp3
+  example2_audio: i-epitropos-dioikise-e66fb0.mp3
 - id: CYP-U01-020
   greek: η σημαία της Κύπρου
   phonetic_hint: ee see-MEH-ah tees KEE-proo
@@ -461,8 +499,10 @@ entries:
     και Τουρκοκυπρίων.
   example2_en: The two olive branches on the flag symbolize peace between Greek Cypriots
     and Turkish Cypriots.
-  audio: null
-  status: pending_tts
+  audio: i-simaia-tis-kyproy-2d3c79.mp3
+  status: verified
+  example_audio: ti-apeikonizei-i-sim-a00b54.mp3
+  example2_audio: ta-dyo-kladia-elias--50ca71.mp3
 - id: CYP-U01-021
   greek: — Ποιος σχεδίασε τη σημαία της Κυπριακής Δημοκρατίας; — Ο Τουρκοκύπριος ζωγράφος
     Ισμέτ Γκιουνέι.
@@ -484,8 +524,10 @@ entries:
     τους στη σημαία τους.
   example2_en: Cyprus and Kosovo are the only countries that depict their map on their
     flag.
-  audio: null
-  status: pending_tts
+  audio: poios-schediase-ti-s-710388.mp3
+  status: verified
+  example_audio: i-simaia-tis-kyproy--4da89f.mp3
+  example2_audio: i-kypros-kai-to-koso-81fb07.mp3
 - id: CYP-U01-022
   greek: — Ποιος είναι ο Εθνικός Ύμνος της Κύπρου; — Ο «Ύμνος εις την Ελευθερίαν»
     του Διονυσίου Σολωμού.
@@ -507,8 +549,10 @@ entries:
     το 1966.
   example2_en: The Council of Ministers officially established the National Anthem
     in Cyprus in 1966.
-  audio: null
-  status: pending_tts
+  audio: poios-einai-o-ethnik-b67460.mp3
+  status: verified
+  example_audio: o-ethnikos-ymnos-tis-b2afec.mp3
+  example2_audio: to-ypoyrgiko-symvoyl-ea1d9a.mp3
 - id: CYP-U01-023
   greek: ο Δημοκρατικός Συναγερμός (ΔΗΣΥ)
   phonetic_hint: oh theem-oh-krah-tee-KOHS see-nah-yer-MOHS (THEE-SEE)
@@ -527,8 +571,10 @@ entries:
     Glafcos Clerides.
   example2_el: Πρόεδρος του Δημοκρατικού Συναγερμού είναι η Αννίτα Δημητρίου.
   example2_en: The President of the Democratic Rally is Annita Demetriou.
-  audio: null
-  status: pending_tts
+  audio: o-dimokratikos-synag-e31bf5.mp3
+  status: verified
+  example_audio: o-dimokratikos-synag-1be561.mp3
+  example2_audio: proedros-toy-dimokra-81d8c6.mp3
 - id: CYP-U01-024
   greek: το Ανορθωτικό Κόμμα Εργαζόμενου Λαού (ΑΚΕΛ)
   phonetic_hint: toh ah-nor-thoh-tee-KOH KOH-mah ehr-ghah-ZOH-meh-noo lah-OO (ah-KEHL)
@@ -549,8 +595,10 @@ entries:
     Στεφάνου.
   example2_en: The General Secretary of the Central Committee of AKEL is Stefanos
     Stefanou.
-  audio: null
-  status: pending_tts
+  audio: to-anorthotiko-komma-dfa7b7.mp3
+  status: verified
+  example_audio: to-akel-einai-to-meg-042543.mp3
+  example2_audio: genikos-grammateas-t-262870.mp3
 - id: CYP-U01-025
   greek: το Δημοκρατικό Κόμμα (ΔΗΚΟ)
   phonetic_hint: toh theem-oh-krah-tee-KOH KOH-mah (THEE-KOH)
@@ -569,8 +617,10 @@ entries:
     and belongs to the political Center.
   example2_el: Πρόεδρος του Δημοκρατικού Κόμματος είναι ο Νικόλας Παπαδόπουλος.
   example2_en: The President of the Democratic Party is Nikolas Papadopoulos.
-  audio: null
-  status: pending_tts
+  audio: to-dimokratiko-komma-54742e.mp3
+  status: verified
+  example_audio: to-dimokratiko-komma-cc4f7c.mp3
+  example2_audio: proedros-toy-dimokra-b69199.mp3
 - id: CYP-U01-026
   greek: η ΕΔΕΚ (Κίνημα Σοσιαλδημοκρατών)
   phonetic_hint: ee eh-THEHK (KEE-nee-mah soh-syahl-theem-oh-krah-TON)
@@ -586,8 +636,10 @@ entries:
   example_en: EDEK was founded in 1969 by the physician and politician Vassos Lyssarides.
   example2_el: Η ΕΔΕΚ εκπροσωπεί τον χώρο της σοσιαλδημοκρατίας στην Κυπριακή Βουλή.
   example2_en: EDEK represents the space of social democracy in the Cypriot Parliament.
-  audio: null
-  status: pending_tts
+  audio: i-edek-kinima-sosial-cfc285.mp3
+  status: verified
+  example_audio: i-edek-idrythike-to--d824e0.mp3
+  example2_audio: i-edek-ekprosopei-to-1de2f2.mp3
 - id: CYP-U01-027
   greek: η καθολική ψηφοφορία
   phonetic_hint: ee kah-thoh-lee-KEE psee-foh-foh-REE-ah
@@ -606,8 +658,10 @@ entries:
     years of age.
   example2_el: Η ψηφοφορία στις εκλογές είναι άμεση, καθολική και μυστική.
   example2_en: Voting in elections is direct, universal, and secret.
-  audio: null
-  status: pending_tts
+  audio: i-katholiki-psifofor-2f0844.mp3
+  status: verified
+  example_audio: to-dikaioma-psifoy-s-f24256.mp3
+  example2_audio: i-psifoforia-stis-ek-920bef.mp3
 - id: CYP-U01-028
   greek: το Προεδρικό Μέγαρο
   phonetic_hint: toh proh-eth-ree-KOH MEH-ghah-roh
@@ -629,8 +683,10 @@ entries:
     στη συνέχεια.
   example2_en: The building was destroyed during the 1974 coup and was subsequently
     rebuilt.
-  audio: null
-  status: pending_tts
+  audio: to-proedriko-megaro-a6ea23.mp3
+  status: verified
+  example_audio: to-proedriko-megaro--17b6eb.mp3
+  example2_audio: to-ktirio-katastrafi-211c22.mp3
 - id: CYP-U01-029
   greek: — Ποιος αναπληρώνει τον Πρόεδρο της Δημοκρατίας όταν απουσιάζει ή κωλύεται;
     — Ο Πρόεδρος της Βουλής των Αντιπροσώπων.
@@ -653,8 +709,10 @@ entries:
     παραμένει κενή από το 1963.
   example2_en: The post of Vice-President of the Republic, reserved for a Turkish
     Cypriot, has remained vacant since 1963.
-  audio: null
-  status: pending_tts
+  audio: poios-anaplironei-to-233d5a.mp3
+  status: verified
+  example_audio: otan-o-proedros-tis--73fc0c.mp3
+  example2_audio: i-thesi-toy-antiproe-d45cb4.mp3
 - id: CYP-U01-030
   greek: η Κεντρική Τράπεζα της Κύπρου
   phonetic_hint: ee kehn-dree-KEE TRAH-peh-zah tees KEE-proo
@@ -673,5 +731,7 @@ entries:
     of the Eurosystem since 2008.
   example2_el: Διοικητής της Κεντρικής Τράπεζας της Κύπρου είναι ο Χριστόδουλος Πατσαλίδης.
   example2_en: The Governor of the Central Bank of Cyprus is Christodoulos Patsalides.
-  audio: null
-  status: pending_tts
+  audio: i-kentriki-trapeza-t-85f852.mp3
+  status: verified
+  example_audio: i-kentriki-trapeza-t-938f34.mp3
+  example2_audio: dioikitis-tis-kentri-5d7daa.mp3

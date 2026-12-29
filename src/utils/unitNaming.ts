@@ -27,6 +27,8 @@ export function normalizeGroupTag(rawGroup: string, orderNum?: number): string {
   if (norm === 'kega2p1' || norm === 'kega21' || norm === 'keg2p1' || norm === 'keg21' || norm === 'a2p1' || norm === 'a21') return 'KEG-A2-P1';
   if (norm === 'kega2p2' || norm === 'kega22' || norm === 'keg2p2' || norm === 'keg22' || norm === 'a2p2' || norm === 'a22') return 'KEG-A2-P2';
   if (norm === 'kega2' || norm === 'keg2') return 'KEG-A2-P1';
+  if (norm === 'kega2ls' || norm === 'unitls') return 'KEG-A2-LS';
+  if (norm === 'kegb1' || norm === 'unitb1') return 'KEG-B1';
   if (norm === 'cyp' || norm === 'cypexam' || norm === 'cyprus') return 'CYP-Exam';
   if (norm === 'klika1' || norm === 'klik1') return 'Klik-A1';
   if (norm === 'klika2' || norm === 'klik2') return 'Klik-A2';
@@ -96,6 +98,8 @@ export function parseLessonCode(orderOrId: string | number | undefined, fallback
       prefixForFormatted = 'KEG-A2-WR-P2';
     } else if (group === 'KEG-A2-SP') {
       prefixForFormatted = 'SP';
+    } else if (group === 'KEG-A2-LS' || group === 'KEG-B1') {
+      prefixForFormatted = group;
     } else if (group === 'CYP-Exam') {
       prefixForFormatted = 'CYP';
     } else if (group === 'Klik-A1') {
@@ -341,6 +345,8 @@ export function getGroupTitle(group: string): string {
   if (norm === 'kega2wr' || norm === 'kegwr' || norm === 'writing') {
     return 'Ελληνομάθεια Α2 - Γραπτά: Μέρος 1 (KEG-A2 Writing P1: Core Framework)';
   }
+  if (norm === 'kega2ls') return 'Ελληνομάθεια Α2 - Κατανόηση Προφορικού Λόγου (KEG-A2 Listening)';
+  if (norm === 'kegb1') return 'Ελληνομάθεια Β1 - Πολιτογράφηση (KEG-B1)';
   if (norm === 'cypexam' || norm === 'cyp' || norm === 'cyprus') return 'Εξετάσεις Πολιτογράφησης Κύπρου (CYP-Exam)';
   if (norm === 'kega1' || norm === 'keg1' || norm === 'oga1' || norm === 'og') return 'Ελληνομάθεια Α1 (KEG-A1)';
   if (norm === 'klika1' || norm === 'klik1') return 'Κλικ στα Ελληνικά Α1 (Klik-A1)';
@@ -456,6 +462,32 @@ export function getGroupAccentStyles(group: string): GroupAccentStyles {
       dotColor: 'bg-violet-400',
       hoverGlow: 'hover:shadow-violet-500/10',
       titleHover: 'group-hover:text-violet-300',
+    };
+  }
+
+  if (norm === 'kega2ls') {
+    return {
+      borderLeft: 'border-l-cyan-500',
+      borderLeftHover: 'hover:border-l-cyan-400',
+      pillBg: 'bg-cyan-500/15 text-cyan-300 border-cyan-500/30',
+      badgeBg: 'bg-cyan-950/70 text-cyan-300 border-cyan-700/50',
+      badgeIconColor: 'text-cyan-400',
+      dotColor: 'bg-cyan-400',
+      hoverGlow: 'hover:shadow-cyan-500/10',
+      titleHover: 'group-hover:text-cyan-300',
+    };
+  }
+
+  if (norm === 'kegb1') {
+    return {
+      borderLeft: 'border-l-fuchsia-500',
+      borderLeftHover: 'hover:border-l-fuchsia-400',
+      pillBg: 'bg-fuchsia-500/15 text-fuchsia-300 border-fuchsia-500/30',
+      badgeBg: 'bg-fuchsia-950/70 text-fuchsia-300 border-fuchsia-700/50',
+      badgeIconColor: 'text-fuchsia-400',
+      dotColor: 'bg-fuchsia-400',
+      hoverGlow: 'hover:shadow-fuchsia-500/10',
+      titleHover: 'group-hover:text-fuchsia-300',
     };
   }
 
@@ -598,6 +630,52 @@ export function getGroupMetadata(group: string): GroupMetadata {
       dotColor: 'bg-indigo-400',
       progressGradient: 'from-indigo-500 to-cyan-400',
       glowEffect: 'hover:shadow-indigo-500/15',
+    };
+  }
+
+  if (norm === 'kega2ls') {
+    return {
+      id: 'KEG-A2-LS',
+      shortLabel: 'KEG-A2 Listening',
+      name: 'Ελληνομάθεια Α2 - Κατανόηση Προφορικού Λόγου (KEG-A2 Listening)',
+      greekTitle: 'Ελληνομάθεια Α2 - Κατανόηση Προφορικού Λόγου (KEG-A2 Listening)',
+      subtitle: 'Ανακοινώσεις, Μηνύματα & Διάλογοι (120 Κάρτες)',
+      levelBadge: 'KEG-A2 Listening',
+      description: 'Άκουσε πρώτα, απάντησε και μετά δες το κείμενο. 120 ηχητικά αποσπάσματα με ήχο Chirp-3 HD.',
+      gradientBg: 'from-cyan-950/70 via-slate-900/90 to-slate-900/90',
+      accentBorder: 'border-cyan-500/30',
+      accentBorderActive: 'border-cyan-400 ring-2 ring-cyan-500/40 shadow-lg shadow-cyan-500/20',
+      accentText: 'text-cyan-400',
+      accentBg: 'bg-cyan-500/10',
+      badgeBg: 'bg-cyan-500/20',
+      badgeBorder: 'border-cyan-500/40',
+      badgeText: 'text-cyan-300',
+      dotColor: 'bg-cyan-400',
+      progressGradient: 'from-cyan-500 to-sky-400',
+      glowEffect: 'hover:shadow-cyan-500/15',
+    };
+  }
+
+  if (norm === 'kegb1') {
+    return {
+      id: 'KEG-B1',
+      shortLabel: 'KEG-B1',
+      name: 'Ελληνομάθεια Β1 - Πολιτογράφηση (KEG-B1)',
+      greekTitle: 'Ελληνομάθεια Β1 - Πολιτογράφηση (KEG-B1)',
+      subtitle: 'Λεξιλόγιο, Γραμματική & Ακουστική Κατανόηση (280 Κάρτες)',
+      levelBadge: 'KEG-B1',
+      description: 'Προετοιμασία γλώσσας Β1 για την πολιτογράφηση: 8 θεματικά μαθήματα και 2 μαθήματα ακρόασης (280 κάρτες με ήχο Chirp-3 HD).',
+      gradientBg: 'from-fuchsia-950/70 via-slate-900/90 to-slate-900/90',
+      accentBorder: 'border-fuchsia-500/30',
+      accentBorderActive: 'border-fuchsia-400 ring-2 ring-fuchsia-500/40 shadow-lg shadow-fuchsia-500/20',
+      accentText: 'text-fuchsia-400',
+      accentBg: 'bg-fuchsia-500/10',
+      badgeBg: 'bg-fuchsia-500/20',
+      badgeBorder: 'border-fuchsia-500/40',
+      badgeText: 'text-fuchsia-300',
+      dotColor: 'bg-fuchsia-400',
+      progressGradient: 'from-fuchsia-500 to-pink-400',
+      glowEffect: 'hover:shadow-fuchsia-500/15',
     };
   }
 

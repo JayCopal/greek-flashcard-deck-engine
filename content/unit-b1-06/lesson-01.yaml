@@ -1,0 +1,439 @@
+unit_id: unit-b1-06
+lesson_id: lesson-01
+title: 'Β1 Μάθημα 6: Μέσα Ενημέρωσης & Τεχνολογία (Media and Technology)'
+description: News, internet and technology, with reported speech.
+lesson_status: not_started
+lesson_notes: 'Grammar focus: reported speech with ότι / πως; reported requests and orders with να.'
+entries:
+- id: B1-U06-001
+  greek: η είδηση
+  english: news item
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-eidisi-c47135.mp3
+  status: verified
+  example_el: Άκουσα την είδηση στο ραδιόφωνο.
+  example_en: I heard the news on the radio.
+  example_audio: akoysa-tin-eidisi-st-902939.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι ειδήσεις
+    accusative_singular: την είδηση
+  keg_communicative_function: Reporting news and discussing technology
+- id: B1-U06-002
+  greek: η εφημερίδα
+  english: newspaper
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-efimerida-6e7f8b.mp3
+  status: verified
+  example_el: Διαβάζω την εφημερίδα στο διαδίκτυο.
+  example_en: I read the newspaper online.
+  example_audio: diavazo-tin-efimerid-0c858d.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι εφημερίδες
+    accusative_singular: την εφημερίδα
+  keg_communicative_function: Reporting news and discussing technology
+- id: B1-U06-003
+  greek: ο δημοσιογράφος
+  english: journalist
+  notes: ''
+  gender_or_pos: noun (masculine)
+  audio: o-dimosiografos-415ef5.mp3
+  status: verified
+  example_el: Ο δημοσιογράφος πήρε συνέντευξη από τον υπουργό.
+  example_en: The journalist interviewed the minister.
+  example_audio: o-dimosiografos-pire-8bca54.mp3
+  grammatical_info:
+    part_of_speech: noun (masculine)
+    plural: οι δημοσιογράφοι
+    accusative_singular: τον δημοσιογράφο
+  keg_communicative_function: Reporting news and discussing technology
+- id: B1-U06-004
+  greek: η εκπομπή
+  english: broadcast, programme
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-ekpompi-aaf7ba.mp3
+  status: verified
+  example_el: Αυτή η εκπομπή μιλάει για την υγεία.
+  example_en: This programme is about health.
+  example_audio: ayti-i-ekpompi-milae-59cd4b.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι εκπομπές
+    accusative_singular: την εκπομπή
+  keg_communicative_function: Reporting news and discussing technology
+- id: B1-U06-005
+  greek: η διαφήμιση
+  english: advertisement
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-diafimisi-3ac696.mp3
+  status: verified
+  example_el: Η τηλεόραση έχει πάρα πολλές διαφημίσεις.
+  example_en: Television has far too many adverts.
+  example_audio: i-tileorasi-echei-pa-4350ff.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι διαφημίσεις
+    accusative_singular: τη διαφήμιση
+  keg_communicative_function: Reporting news and discussing technology
+- id: B1-U06-006
+  greek: το διαδίκτυο
+  english: internet
+  notes: ''
+  gender_or_pos: noun (neuter)
+  audio: to-diadiktyo-d31213.mp3
+  status: verified
+  example_el: Στο διαδίκτυο βρίσκεις πολλές πληροφορίες.
+  example_en: You find a lot of information on the internet.
+  example_audio: sto-diadiktyo-vriske-6b322d.mp3
+  grammatical_info:
+    part_of_speech: noun (neuter)
+    plural: τα διαδίκτυα
+    accusative_singular: το διαδίκτυο
+  keg_communicative_function: Reporting news and discussing technology
+- id: B1-U06-007
+  greek: τα μέσα κοινωνικής δικτύωσης
+  english: social media
+  notes: ''
+  gender_or_pos: phrase
+  audio: ta-mesa-koinonikis-d-e80b77.mp3
+  status: verified
+  example_el: Περνάω πολλή ώρα στα μέσα κοινωνικής δικτύωσης.
+  example_en: I spend a lot of time on social media.
+  example_audio: pernao-polli-ora-sta-5b985a.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Reporting news and discussing technology
+- id: B1-U06-008
+  greek: η ιστοσελίδα
+  english: website
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-istoselida-8ce2fb.mp3
+  status: verified
+  example_el: Η αίτηση βρίσκεται στην ιστοσελίδα του υπουργείου.
+  example_en: The application is on the ministry's website.
+  example_audio: i-aitisi-vrisketai-s-ca16cf.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι ιστοσελίδες
+    accusative_singular: την ιστοσελίδα
+  keg_communicative_function: Reporting news and discussing technology
+- id: B1-U06-009
+  greek: ο κωδικός πρόσβασης
+  english: password
+  notes: ''
+  gender_or_pos: phrase
+  audio: o-kodikos-prosvasis-f58ed5.mp3
+  status: verified
+  example_el: Ξέχασα τον κωδικό πρόσβασης.
+  example_en: I forgot the password.
+  example_audio: xechasa-ton-kodiko-p-318a31.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Reporting news and discussing technology
+- id: B1-U06-010
+  greek: ο υπολογιστής
+  english: computer
+  notes: ''
+  gender_or_pos: noun (masculine)
+  audio: o-ypologistis-82f7ea.mp3
+  status: verified
+  example_el: Ο υπολογιστής μου δεν ανοίγει.
+  example_en: My computer won't turn on.
+  example_audio: o-ypologistis-moy-de-e4ba26.mp3
+  grammatical_info:
+    part_of_speech: noun (masculine)
+    plural: οι υπολογιστές
+    accusative_singular: τον υπολογιστή
+  keg_communicative_function: Reporting news and discussing technology
+- id: B1-U06-011
+  greek: η συσκευή
+  english: device, appliance
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-syskeyi-84b2be.mp3
+  status: verified
+  example_el: Κλείστε τις συσκευές που δεν χρησιμοποιείτε.
+  example_en: Switch off the devices you aren't using.
+  example_audio: kleiste-tis-syskeyes-0a3da5.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι συσκευές
+    accusative_singular: τη συσκευή
+  keg_communicative_function: Reporting news and discussing technology
+- id: B1-U06-012
+  greek: η πληροφορία
+  english: piece of information
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-pliroforia-7f99c6.mp3
+  status: verified
+  example_el: Πρέπει να ελέγχουμε κάθε πληροφορία.
+  example_en: We must check every piece of information.
+  example_audio: prepei-na-elegchoyme-83d0fc.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι πληροφορίες
+    accusative_singular: την πληροφορία
+  keg_communicative_function: Reporting news and discussing technology
+- id: B1-U06-013
+  greek: η παραπληροφόρηση
+  english: misinformation
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-parapliroforisi-20a497.mp3
+  status: verified
+  example_el: Η παραπληροφόρηση διαδίδεται γρήγορα.
+  example_en: Misinformation spreads fast.
+  example_audio: i-parapliroforisi-di-9a160c.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι παραπληροφορήσεις
+    accusative_singular: την παραπληροφόρηση
+  keg_communicative_function: Reporting news and discussing technology
+- id: B1-U06-014
+  greek: δημοσιεύω
+  english: to publish
+  notes: ''
+  gender_or_pos: verb
+  audio: dimosieyo-a4be15.mp3
+  status: verified
+  example_el: Η εφημερίδα δημοσίευσε το άρθρο χθες.
+  example_en: The newspaper published the article yesterday.
+  example_audio: i-efimerida-dimosiey-f2d8df.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: δημοσιεύει
+    first_person_plural: δημοσιεύουμε
+    verb_type: Type A
+  keg_communicative_function: Reporting news and discussing technology
+- id: B1-U06-015
+  greek: ενημερώνω
+  english: to inform
+  notes: ''
+  gender_or_pos: verb
+  audio: enimerono-874469.mp3
+  status: verified
+  example_el: Θα σας ενημερώσουμε με ηλεκτρονικό μήνυμα.
+  example_en: We will inform you by email.
+  example_audio: tha-sas-enimerosoyme-bff847.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: ενημερώνει
+    first_person_plural: ενημερώνουμε
+    verb_type: Type A
+  keg_communicative_function: Reporting news and discussing technology
+- id: B1-U06-016
+  greek: κατεβάζω
+  english: to download
+  notes: ''
+  gender_or_pos: verb
+  audio: katevazo-21bb06.mp3
+  status: verified
+  example_el: Κατέβασα την εφαρμογή στο κινητό.
+  example_en: I downloaded the app on my mobile.
+  example_audio: katevasa-tin-efarmog-4e18a6.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: κατεβάζει
+    first_person_plural: κατεβάζουμε
+    verb_type: Type A
+  keg_communicative_function: Reporting news and discussing technology
+- id: B1-U06-017
+  greek: συνδέομαι
+  english: to connect, to log in
+  notes: ''
+  gender_or_pos: verb
+  audio: syndeomai-de27da.mp3
+  status: verified
+  example_el: Δεν μπορώ να συνδεθώ στο ίντερνετ.
+  example_en: I can't connect to the internet.
+  example_audio: den-mporo-na-syndeth-062799.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: συνδέεται
+    first_person_plural: συνδεόμαστε
+    verb_type: passive form
+  keg_communicative_function: Reporting news and discussing technology
+- id: B1-U06-018
+  greek: ανακοινώνω
+  english: to announce
+  notes: ''
+  gender_or_pos: verb
+  audio: anakoinono-9cf090.mp3
+  status: verified
+  example_el: Η κυβέρνηση ανακοίνωσε νέα μέτρα.
+  example_en: The government announced new measures.
+  example_audio: i-kyvernisi-anakoino-c8cd64.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: ανακοινώνει
+    first_person_plural: ανακοινώνουμε
+    verb_type: Type A
+  keg_communicative_function: Reporting news and discussing technology
+- id: B1-U06-019
+  greek: ισχυρίζομαι
+  english: to claim
+  notes: ''
+  gender_or_pos: verb
+  audio: ischyrizomai-25c09e.mp3
+  status: verified
+  example_el: Ισχυρίζεται ότι δεν ήξερε τίποτα.
+  example_en: They claim they knew nothing.
+  example_audio: ischyrizetai-oti-den-6a1031.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: ισχυρίζεται
+    first_person_plural: ισχυριζόμαστε
+    verb_type: passive form
+  keg_communicative_function: Reporting news and discussing technology
+- id: B1-U06-020
+  greek: αξιόπιστος
+  english: reliable
+  notes: ''
+  gender_or_pos: adjective
+  audio: axiopistos-ecf685.mp3
+  status: verified
+  example_el: Ψάχνω αξιόπιστες πηγές.
+  example_en: I look for reliable sources.
+  example_audio: psachno-axiopistes-p-4f9612.mp3
+  grammatical_info:
+    part_of_speech: adjective
+    forms: αξιόπιστος, αξιόπιστη, αξιόπιστο
+  keg_communicative_function: Reporting news and discussing technology
+- id: B1-U06-021
+  greek: εθισμένος
+  english: addicted
+  notes: ''
+  gender_or_pos: adjective
+  audio: ethismenos-6aca3a.mp3
+  status: verified
+  example_el: Πολλοί νέοι είναι εθισμένοι στο κινητό.
+  example_en: Many young people are addicted to their phones.
+  example_audio: polloi-neoi-einai-et-a00d85.mp3
+  grammatical_info:
+    part_of_speech: adjective
+    forms: εθισμένος, εθισμένη, εθισμένο
+  keg_communicative_function: Reporting news and discussing technology
+- id: B1-U06-022
+  greek: σύμφωνα με
+  english: according to
+  notes: ''
+  gender_or_pos: phrase
+  audio: symfona-me-5023f6.mp3
+  status: verified
+  example_el: Σύμφωνα με τις ειδήσεις, αύριο θα έχει απεργία.
+  example_en: According to the news, there will be a strike tomorrow.
+  example_audio: symfona-me-tis-eidis-c9ce8d.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Reporting news and discussing technology
+- id: B1-U06-023
+  greek: μου είπε ότι
+  english: told me that
+  notes: ''
+  gender_or_pos: phrase
+  audio: moy-eipe-oti-d921e8.mp3
+  status: verified
+  example_el: Μου είπε ότι θα αργήσει.
+  example_en: They told me they would be late.
+  example_audio: moy-eipe-oti-tha-arg-f43b1c.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Reporting news and discussing technology
+- id: B1-U06-024
+  greek: μου ζήτησε να
+  english: asked me to
+  notes: ''
+  gender_or_pos: phrase
+  audio: moy-zitise-na-43dff2.mp3
+  status: verified
+  example_el: Μου ζήτησε να της στείλω τα έγγραφα.
+  example_en: She asked me to send her the documents.
+  example_audio: moy-zitise-na-tis-st-d2bbec.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Reporting news and discussing technology
+- id: B1-U06-025
+  greek: ρώτησε αν
+  english: asked whether
+  notes: ''
+  gender_or_pos: phrase
+  audio: rotise-an-77131a.mp3
+  status: verified
+  example_el: Ρώτησε αν έχουμε ίντερνετ.
+  example_en: They asked whether we have internet.
+  example_audio: rotise-an-echoyme-in-aaf501.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Reporting news and discussing technology
+- id: B1-U06-026
+  greek: λέγεται ότι
+  english: it is said that
+  notes: ''
+  gender_or_pos: phrase
+  audio: legetai-oti-332930.mp3
+  status: verified
+  example_el: Λέγεται ότι οι τιμές θα ανέβουν.
+  example_en: It is said that prices will rise.
+  example_audio: legetai-oti-oi-times-d99cf8.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Reporting news and discussing technology
+- id: B1-U06-027
+  greek: κατά τη γνώμη μου
+  english: in my opinion
+  notes: ''
+  gender_or_pos: phrase
+  audio: kata-ti-gnomi-moy-b38262.mp3
+  status: verified
+  example_el: Κατά τη γνώμη μου, η τεχνολογία βοηθάει πολύ.
+  example_en: In my opinion, technology helps a lot.
+  example_audio: kata-ti-gnomi-moy-i--57cea7.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Reporting news and discussing technology
+- id: B1-U06-028
+  greek: έχει και τα θετικά και τα αρνητικά του
+  english: it has both pros and cons
+  notes: ''
+  gender_or_pos: phrase
+  audio: echei-kai-ta-thetika-6a0840.mp3
+  status: verified
+  example_el: Το διαδίκτυο έχει και τα θετικά και τα αρνητικά του.
+  example_en: The internet has both pros and cons.
+  example_audio: to-diadiktyo-echei-k-0846d4.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Reporting news and discussing technology
+- id: B1-U06-029
+  greek: μείναμε χωρίς σήμα
+  english: we were left with no signal
+  notes: ''
+  gender_or_pos: phrase
+  audio: meiname-choris-sima-ee2a3b.mp3
+  status: verified
+  example_el: Στο βουνό μείναμε χωρίς σήμα.
+  example_en: In the mountains we had no signal.
+  example_audio: sto-voyno-meiname-ch-578af8.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Reporting news and discussing technology
+- id: B1-U06-030
+  greek: έγινε της μόδας
+  english: it became fashionable
+  notes: ''
+  gender_or_pos: phrase
+  audio: egine-tis-modas-8d5554.mp3
+  status: verified
+  example_el: Η τηλεργασία έγινε της μόδας.
+  example_en: Remote work became fashionable.
+  example_audio: i-tilergasia-egine-t-caa5a5.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Reporting news and discussing technology

@@ -1,0 +1,437 @@
+unit_id: unit-b1-05
+lesson_id: lesson-01
+title: 'Β1 Μάθημα 5: Περιβάλλον & Κοινωνία (Environment and Society)'
+description: Environment, city life and social issues, with conditionals.
+lesson_status: not_started
+lesson_notes: 'Grammar focus: αν + ενεστώτας → θα (real); αν + παρατατικός → θα + παρατατικός (unreal).'
+entries:
+- id: B1-U05-001
+  greek: το περιβάλλον
+  english: environment
+  notes: ''
+  gender_or_pos: noun (neuter)
+  audio: to-perivallon-981ac9.mp3
+  status: verified
+  example_el: Όλοι πρέπει να προστατεύουμε το περιβάλλον.
+  example_en: We must all protect the environment.
+  example_audio: oloi-prepei-na-prost-bbf516.mp3
+  grammatical_info:
+    part_of_speech: noun (neuter)
+    plural: τα περιβάλλοντα
+    accusative_singular: το περιβάλλον
+  keg_communicative_function: Discussing problems, causes and solutions
+- id: B1-U05-002
+  greek: η ρύπανση
+  english: pollution
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-rypansi-a56e8e.mp3
+  status: verified
+  example_el: Η ρύπανση του αέρα είναι πρόβλημα στις πόλεις.
+  example_en: Air pollution is a problem in cities.
+  example_audio: i-rypansi-toy-aera-e-d8ade4.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι ρυπάνσεις
+    accusative_singular: τη ρύπανση
+  keg_communicative_function: Discussing problems, causes and solutions
+- id: B1-U05-003
+  greek: η ανακύκλωση
+  english: recycling
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-anakyklosi-aadc72.mp3
+  status: verified
+  example_el: Η ανακύκλωση μειώνει τα σκουπίδια.
+  example_en: Recycling reduces rubbish.
+  example_audio: i-anakyklosi-meionei-8e8613.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι ανακυκλώσεις
+    accusative_singular: την ανακύκλωση
+  keg_communicative_function: Discussing problems, causes and solutions
+- id: B1-U05-004
+  greek: η λειψυδρία
+  english: water shortage
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-leipsydria-aeaad3.mp3
+  status: verified
+  example_el: Η λειψυδρία είναι σοβαρό πρόβλημα στην Κύπρο.
+  example_en: Water shortage is a serious problem in Cyprus.
+  example_audio: i-leipsydria-einai-s-46276f.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι λειψυδρίες
+    accusative_singular: τη λειψυδρία
+  keg_communicative_function: Discussing problems, causes and solutions
+- id: B1-U05-005
+  greek: η πυρκαγιά
+  english: wildfire, fire
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-pyrkagia-4ed19f.mp3
+  status: verified
+  example_el: Η πυρκαγιά κατέστρεψε μεγάλη δασική έκταση.
+  example_en: The fire destroyed a large area of forest.
+  example_audio: i-pyrkagia-katestrep-e8cc9f.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι πυρκαγιές
+    accusative_singular: την πυρκαγιά
+  keg_communicative_function: Discussing problems, causes and solutions
+- id: B1-U05-006
+  greek: η κλιματική αλλαγή
+  english: climate change
+  notes: ''
+  gender_or_pos: phrase
+  audio: i-klimatiki-allagi-1c2da4.mp3
+  status: verified
+  example_el: Η κλιματική αλλαγή φέρνει πιο ζεστά καλοκαίρια.
+  example_en: Climate change is bringing hotter summers.
+  example_audio: i-klimatiki-allagi-f-12c024.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Discussing problems, causes and solutions
+- id: B1-U05-007
+  greek: η ηλιακή ενέργεια
+  english: solar energy
+  notes: ''
+  gender_or_pos: phrase
+  audio: i-iliaki-energeia-efb466.mp3
+  status: verified
+  example_el: Η Κύπρος μπορεί να αξιοποιήσει την ηλιακή ενέργεια.
+  example_en: Cyprus can make use of solar energy.
+  example_audio: i-kypros-mporei-na-a-18aede.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Discussing problems, causes and solutions
+- id: B1-U05-008
+  greek: οι δημόσιες συγκοινωνίες
+  english: public transport
+  notes: ''
+  gender_or_pos: phrase
+  audio: oi-dimosies-sygkoino-e57856.mp3
+  status: verified
+  example_el: Αν υπήρχαν καλύτερες δημόσιες συγκοινωνίες, θα άφηνα το αυτοκίνητο.
+  example_en: If public transport were better, I would leave the car.
+  example_audio: an-ypirchan-kalytere-a79c15.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Discussing problems, causes and solutions
+- id: B1-U05-009
+  greek: η κυκλοφοριακή συμφόρηση
+  english: traffic congestion
+  notes: ''
+  gender_or_pos: phrase
+  audio: i-kykloforiaki-symfo-567361.mp3
+  status: verified
+  example_el: Η κυκλοφοριακή συμφόρηση είναι έντονη το πρωί.
+  example_en: Traffic congestion is bad in the morning.
+  example_audio: i-kykloforiaki-symfo-914046.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Discussing problems, causes and solutions
+- id: B1-U05-010
+  greek: η κοινωνία
+  english: society
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-koinonia-0405f1.mp3
+  status: verified
+  example_el: Ζούμε σε μια πολυπολιτισμική κοινωνία.
+  example_en: We live in a multicultural society.
+  example_audio: zoyme-se-mia-polypol-4f43fb.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι κοινωνίες
+    accusative_singular: την κοινωνία
+  keg_communicative_function: Discussing problems, causes and solutions
+- id: B1-U05-011
+  greek: ο κάτοικος
+  english: resident
+  notes: ''
+  gender_or_pos: noun (masculine)
+  audio: o-katoikos-503ad5.mp3
+  status: verified
+  example_el: Οι κάτοικοι ζήτησαν ένα καινούριο πάρκο.
+  example_en: Residents asked for a new park.
+  example_audio: oi-katoikoi-zitisan--bcf1bf.mp3
+  grammatical_info:
+    part_of_speech: noun (masculine)
+    plural: οι κάτοικοι
+    accusative_singular: τον κάτοικο
+  keg_communicative_function: Discussing problems, causes and solutions
+- id: B1-U05-012
+  greek: ο εθελοντής
+  english: volunteer
+  notes: ''
+  gender_or_pos: noun (masculine)
+  audio: o-ethelontis-ebd735.mp3
+  status: verified
+  example_el: Εκατοντάδες εθελοντές καθάρισαν τις παραλίες.
+  example_en: Hundreds of volunteers cleaned the beaches.
+  example_audio: ekatontades-ethelont-64a27e.mp3
+  grammatical_info:
+    part_of_speech: noun (masculine)
+    plural: οι εθελοντές
+    accusative_singular: τον εθελοντή
+  keg_communicative_function: Discussing problems, causes and solutions
+- id: B1-U05-013
+  greek: η φτώχεια
+  english: poverty
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-ftocheia-bacbb1.mp3
+  status: verified
+  example_el: Η φτώχεια αυξάνεται σε πολλές χώρες.
+  example_en: Poverty is rising in many countries.
+  example_audio: i-ftocheia-ayxanetai-9c1735.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι φτώχειες
+    accusative_singular: τη φτώχεια
+  keg_communicative_function: Discussing problems, causes and solutions
+- id: B1-U05-014
+  greek: η λύση
+  english: solution
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-lysi-88db69.mp3
+  status: verified
+  example_el: Πρέπει να βρούμε μια μόνιμη λύση.
+  example_en: We must find a permanent solution.
+  example_audio: prepei-na-vroyme-mia-0916ab.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι λύσεις
+    accusative_singular: τη λύση
+  keg_communicative_function: Discussing problems, causes and solutions
+- id: B1-U05-015
+  greek: προστατεύω
+  english: to protect
+  notes: ''
+  gender_or_pos: verb
+  audio: prostateyo-3fcdab.mp3
+  status: verified
+  example_el: Ο νόμος προστατεύει τα δάση.
+  example_en: The law protects the forests.
+  example_audio: o-nomos-prostateyei--4568b4.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: προστατεύει
+    first_person_plural: προστατεύουμε
+    verb_type: Type A
+  keg_communicative_function: Discussing problems, causes and solutions
+- id: B1-U05-016
+  greek: εξοικονομώ
+  english: to save (energy, water)
+  notes: ''
+  gender_or_pos: verb
+  audio: exoikonomo-926cfc.mp3
+  status: verified
+  example_el: Εξοικονομούμε νερό όταν κάνουμε σύντομο ντους.
+  example_en: We save water by taking short showers.
+  example_audio: exoikonomoyme-nero-o-5db5b0.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: εξοικονομεί
+    first_person_plural: εξοικονομούμε
+    verb_type: Type B
+  keg_communicative_function: Discussing problems, causes and solutions
+- id: B1-U05-017
+  greek: ανακυκλώνω
+  english: to recycle
+  notes: ''
+  gender_or_pos: verb
+  audio: anakyklono-c6f6d0.mp3
+  status: verified
+  example_el: Ανακυκλώνουμε χαρτί, γυαλί και πλαστικό.
+  example_en: We recycle paper, glass and plastic.
+  example_audio: anakyklonoyme-charti-74a27e.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: ανακυκλώνει
+    first_person_plural: ανακυκλώνουμε
+    verb_type: Type A
+  keg_communicative_function: Discussing problems, causes and solutions
+- id: B1-U05-018
+  greek: μολύνω
+  english: to pollute
+  notes: ''
+  gender_or_pos: verb
+  audio: molyno-807843.mp3
+  status: verified
+  example_el: Τα εργοστάσια μολύνουν τα ποτάμια.
+  example_en: Factories pollute the rivers.
+  example_audio: ta-ergostasia-molyno-ae9a9e.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: μολύνει
+    first_person_plural: μολύνουμε
+    verb_type: Type A
+  keg_communicative_function: Discussing problems, causes and solutions
+- id: B1-U05-019
+  greek: συμμετέχω
+  english: to take part
+  notes: ''
+  gender_or_pos: verb
+  audio: symmetecho-a6cb06.mp3
+  status: verified
+  example_el: Συμμετέχω σε μια περιβαλλοντική οργάνωση.
+  example_en: I take part in an environmental organisation.
+  example_audio: symmetecho-se-mia-pe-e4e48e.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: συμμετέχει
+    first_person_plural: συμμετέχουμε
+    verb_type: Type A
+  keg_communicative_function: Discussing problems, causes and solutions
+- id: B1-U05-020
+  greek: επιβαρύνω
+  english: to burden, to harm
+  notes: ''
+  gender_or_pos: verb
+  audio: epivaryno-339220.mp3
+  status: verified
+  example_el: Η σπατάλη επιβαρύνει το περιβάλλον.
+  example_en: Waste harms the environment.
+  example_audio: i-spatali-epivarynei-d627b1.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: επιβαρύνει
+    first_person_plural: επιβαρύνουμε
+    verb_type: Type A
+  keg_communicative_function: Discussing problems, causes and solutions
+- id: B1-U05-021
+  greek: σοβαρός
+  english: serious
+  notes: ''
+  gender_or_pos: adjective
+  audio: sovaros-e43506.mp3
+  status: verified
+  example_el: Είναι ένα σοβαρό κοινωνικό ζήτημα.
+  example_en: It is a serious social issue.
+  example_audio: einai-ena-sovaro-koi-a34cbb.mp3
+  grammatical_info:
+    part_of_speech: adjective
+    forms: σοβαρός, σοβαρή, σοβαρό
+  keg_communicative_function: Discussing problems, causes and solutions
+- id: B1-U05-022
+  greek: απαραίτητος
+  english: essential
+  notes: ''
+  gender_or_pos: adjective
+  audio: aparaititos-510934.mp3
+  status: verified
+  example_el: Η συνεργασία όλων είναι απαραίτητη.
+  example_en: Everyone's cooperation is essential.
+  example_audio: i-synergasia-olon-ei-9f3298.mp3
+  grammatical_info:
+    part_of_speech: adjective
+    forms: απαραίτητος, απαραίτητη, απαραίτητο
+  keg_communicative_function: Discussing problems, causes and solutions
+- id: B1-U05-023
+  greek: αν συνεχίσουμε έτσι
+  english: if we carry on like this
+  notes: ''
+  gender_or_pos: phrase
+  audio: an-synechisoyme-etsi-f2cfe3.mp3
+  status: verified
+  example_el: Αν συνεχίσουμε έτσι, δεν θα έχουμε αρκετό νερό.
+  example_en: If we carry on like this, we won't have enough water.
+  example_audio: an-synechisoyme-etsi-d5d80d.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Discussing problems, causes and solutions
+- id: B1-U05-024
+  greek: αν ήμουν δήμαρχος
+  english: if I were mayor
+  notes: ''
+  gender_or_pos: phrase
+  audio: an-imoyn-dimarchos-0b3389.mp3
+  status: verified
+  example_el: Αν ήμουν δήμαρχος, θα έφτιαχνα ποδηλατόδρομους.
+  example_en: If I were mayor, I would build cycle paths.
+  example_audio: an-imoyn-dimarchos-t-4880b7.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Discussing problems, causes and solutions
+- id: B1-U05-025
+  greek: οφείλεται σε
+  english: is due to
+  notes: ''
+  gender_or_pos: phrase
+  audio: ofeiletai-se-563497.mp3
+  status: verified
+  example_el: Η κίνηση οφείλεται στα πολλά αυτοκίνητα.
+  example_en: The traffic is due to the number of cars.
+  example_audio: i-kinisi-ofeiletai-s-7406dd.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Discussing problems, causes and solutions
+- id: B1-U05-026
+  greek: έχει ως συνέπεια
+  english: results in
+  notes: ''
+  gender_or_pos: phrase
+  audio: echei-os-synepeia-dca6b3.mp3
+  status: verified
+  example_el: Η ξηρασία έχει ως συνέπεια την αύξηση των τιμών.
+  example_en: Drought results in higher prices.
+  example_audio: i-xirasia-echei-os-s-e15fe3.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Discussing problems, causes and solutions
+- id: B1-U05-027
+  greek: από τη μία πλευρά
+  english: on the one hand
+  notes: ''
+  gender_or_pos: phrase
+  audio: apo-ti-mia-pleyra-47a0e1.mp3
+  status: verified
+  example_el: Από τη μία πλευρά ο τουρισμός βοηθάει την οικονομία.
+  example_en: On the one hand tourism helps the economy.
+  example_audio: apo-ti-mia-pleyra-o--979057.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Discussing problems, causes and solutions
+- id: B1-U05-028
+  greek: από την άλλη πλευρά
+  english: on the other hand
+  notes: ''
+  gender_or_pos: phrase
+  audio: apo-tin-alli-pleyra-3a402d.mp3
+  status: verified
+  example_el: Από την άλλη πλευρά, επιβαρύνει το περιβάλλον.
+  example_en: On the other hand, it harms the environment.
+  example_audio: apo-tin-alli-pleyra--a96408.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Discussing problems, causes and solutions
+- id: B1-U05-029
+  greek: αξίζει να αναφερθεί
+  english: it is worth mentioning
+  notes: ''
+  gender_or_pos: phrase
+  audio: axizei-na-anaferthei-dcf178.mp3
+  status: verified
+  example_el: Αξίζει να αναφερθεί ότι πολλοί νέοι είναι εθελοντές.
+  example_en: It is worth mentioning that many young people volunteer.
+  example_audio: axizei-na-anaferthei-d59650.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Discussing problems, causes and solutions
+- id: B1-U05-030
+  greek: όσο περνάει ο καιρός
+  english: as time goes by
+  notes: ''
+  gender_or_pos: phrase
+  audio: oso-pernaei-o-kairos-fb67c3.mp3
+  status: verified
+  example_el: Όσο περνάει ο καιρός, το πρόβλημα μεγαλώνει.
+  example_en: As time goes by, the problem grows.
+  example_audio: oso-pernaei-o-kairos-7ce4d4.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Discussing problems, causes and solutions

@@ -1067,3 +1067,133 @@ units:
     file: unit-wr2-06/lesson-01.yaml
     title: 'Μάθημα 6: Γραπτός Λόγος — Προσομοιώσεις Εξετάσεων ΚΕΓ Α2 (A2 Writing:
       Mock Exam Capstone)'
+- id: unit-ls-01
+  title: 'Ακρόαση 1: Ανακοινώσεις (Public Announcements)'
+  description: Station, airport, port, shop and school announcements.
+  order: KEG-A2-LS-01-A
+  lessons:
+  - id: lesson-01
+    file: unit-ls-01/lesson-01.yaml
+    title: 'Ακρόαση 1: Ανακοινώσεις (Public Announcements)'
+- id: unit-ls-02
+  title: 'Ακρόαση 2: Καιρός & Ραδιόφωνο (Weather and Radio)'
+  description: Weather forecasts, radio adverts and short radio notices.
+  order: KEG-A2-LS-02-A
+  lessons:
+  - id: lesson-01
+    file: unit-ls-02/lesson-01.yaml
+    title: 'Ακρόαση 2: Καιρός & Ραδιόφωνο (Weather and Radio)'
+- id: unit-ls-03
+  title: 'Ακρόαση 3: Τηλεφωνικά Μηνύματα (Phone Messages)'
+  description: Voicemails about appointments, changes of plan and requests.
+  order: KEG-A2-LS-03-A
+  lessons:
+  - id: lesson-01
+    file: unit-ls-03/lesson-01.yaml
+    title: 'Ακρόαση 3: Τηλεφωνικά Μηνύματα (Phone Messages)'
+- id: unit-ls-04
+  title: 'Ακρόαση 4: Διάλογοι στην Καθημερινότητα (Everyday Dialogues)'
+  description: Two-person exchanges in shops, cafés, surgeries and offices.
+  order: KEG-A2-LS-04-A
+  lessons:
+  - id: lesson-01
+    file: unit-ls-04/lesson-01.yaml
+    title: 'Ακρόαση 4: Διάλογοι στην Καθημερινότητα (Everyday Dialogues)'
+- id: unit-ls-05
+  title: 'Ακρόαση 5: Αριθμοί, Ώρα & Τιμές (Numbers, Times and Prices)'
+  description: Catching times, prices, dates, phone numbers and addresses by ear.
+  order: KEG-A2-LS-05-A
+  lessons:
+  - id: lesson-01
+    file: unit-ls-05/lesson-01.yaml
+    title: 'Ακρόαση 5: Αριθμοί, Ώρα & Τιμές (Numbers, Times and Prices)'
+- id: unit-ls-06
+  title: 'Ακρόαση 6: Παγίδες & Αλλαγές (Traps and Changes of Plan)'
+  description: Corrections, negatives and changes of plan where the first detail you
+    hear is wrong.
+  order: KEG-A2-LS-06-A
+  lessons:
+  - id: lesson-01
+    file: unit-ls-06/lesson-01.yaml
+    title: 'Ακρόαση 6: Παγίδες & Αλλαγές (Traps and Changes of Plan)'
+- id: unit-b1-01
+  title: 'Β1 Μάθημα 1: Εργασία & Επάγγελμα (Work and Employment)'
+  description: Jobs, contracts, rights and workplace talk, with the perfect tense.
+  order: KEG-B1-01-A
+  lessons:
+  - id: lesson-01
+    file: unit-b1-01/lesson-01.yaml
+    title: 'Β1 Μάθημα 1: Εργασία & Επάγγελμα (Work and Employment)'
+- id: unit-b1-02
+  title: 'Β1 Μάθημα 2: Κατοικία & Γειτονιά (Housing and Neighbourhood)'
+  description: Renting, bills, repairs and complaints, with relative clauses.
+  order: KEG-B1-02-A
+  lessons:
+  - id: lesson-01
+    file: unit-b1-02/lesson-01.yaml
+    title: 'Β1 Μάθημα 2: Κατοικία & Γειτονιά (Housing and Neighbourhood)'
+- id: unit-b1-03
+  title: 'Β1 Μάθημα 3: Υγεία & Ευεξία (Health and Wellbeing)'
+  description: Appointments, the health system, symptoms and advice.
+  order: KEG-B1-03-A
+  lessons:
+  - id: lesson-01
+    file: unit-b1-03/lesson-01.yaml
+    title: 'Β1 Μάθημα 3: Υγεία & Ευεξία (Health and Wellbeing)'
+- id: unit-b1-04
+  title: 'Β1 Μάθημα 4: Δημόσιες Υπηρεσίες & Πολιτογράφηση (Public Services and Citizenship)'
+  description: Applications, documents and official language for naturalisation and
+    residency.
+  order: KEG-B1-04-A
+  lessons:
+  - id: lesson-01
+    file: unit-b1-04/lesson-01.yaml
+    title: 'Β1 Μάθημα 4: Δημόσιες Υπηρεσίες & Πολιτογράφηση (Public Services and Citizenship)'
+- id: unit-b1-05
+  title: 'Β1 Μάθημα 5: Περιβάλλον & Κοινωνία (Environment and Society)'
+  description: Environment, city life and social issues, with conditionals.
+  order: KEG-B1-05-A
+  lessons:
+  - id: lesson-01
+    file: unit-b1-05/lesson-01.yaml
+    title: 'Β1 Μάθημα 5: Περιβάλλον & Κοινωνία (Environment and Society)'
+- id: unit-b1-06
+  title: 'Β1 Μάθημα 6: Μέσα Ενημέρωσης & Τεχνολογία (Media and Technology)'
+  description: News, internet and technology, with reported speech.
+  order: KEG-B1-06-A
+  lessons:
+  - id: lesson-01
+    file: unit-b1-06/lesson-01.yaml
+    title: 'Β1 Μάθημα 6: Μέσα Ενημέρωσης & Τεχνολογία (Media and Technology)'
+- id: unit-b1-07
+  title: 'Β1 Μάθημα 7: Εκπαίδευση & Επιχειρηματολογία (Education and Argument)'
+  description: Studies, opinions and the connectors that build an argument.
+  order: KEG-B1-07-A
+  lessons:
+  - id: lesson-01
+    file: unit-b1-07/lesson-01.yaml
+    title: 'Β1 Μάθημα 7: Εκπαίδευση & Επιχειρηματολογία (Education and Argument)'
+- id: unit-b1-08
+  title: 'Β1 Μάθημα 8: Πολιτισμός, Ταξίδια & Εμπειρίες (Culture and Experiences)'
+  description: Traditions, celebrations and narrating experiences, with the past perfect.
+  order: KEG-B1-08-A
+  lessons:
+  - id: lesson-01
+    file: unit-b1-08/lesson-01.yaml
+    title: 'Β1 Μάθημα 8: Πολιτισμός, Ταξίδια & Εμπειρίες (Culture and Experiences)'
+- id: unit-b1-09
+  title: 'Β1 Ακρόαση 9: Ειδήσεις & Συνεντεύξεις (News and Interviews)'
+  description: News items and interview answers at B1 speed and length.
+  order: KEG-B1-09-A
+  lessons:
+  - id: lesson-01
+    file: unit-b1-09/lesson-01.yaml
+    title: 'Β1 Ακρόαση 9: Ειδήσεις & Συνεντεύξεις (News and Interviews)'
+- id: unit-b1-10
+  title: 'Β1 Ακρόαση 10: Υπηρεσίες & Συζητήσεις (Services and Discussions)'
+  description: Two-person conversations at public services, work and home.
+  order: KEG-B1-10-A
+  lessons:
+  - id: lesson-01
+    file: unit-b1-10/lesson-01.yaml
+    title: 'Β1 Ακρόαση 10: Υπηρεσίες & Συζητήσεις (Services and Discussions)'

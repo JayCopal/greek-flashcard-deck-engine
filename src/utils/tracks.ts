@@ -14,7 +14,7 @@ export interface Track {
 
 const ORDER = [
   'KEG-A1', 'OG-A1', 'Klik-A1', 'Klik-A2', 'KEG-A2-P1', 'KEG-A2-P2',
-  'KEG-A2-WR-P1', 'KEG-A2-WR-P2', 'KEG-A2-SP', 'CYP-Exam',
+  'KEG-A2-WR-P1', 'KEG-A2-WR-P2', 'KEG-A2-LS', 'KEG-A2-SP', 'KEG-B1', 'CYP-Exam',
 ];
 
 const rank = (id: string) => {

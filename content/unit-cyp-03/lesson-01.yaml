@@ -57,8 +57,10 @@ entries:
     νησί της Μεσογείου μετά τη Σικελία και τη Σαρδηνία.
   example2_en: With an area of 9,251 square kilometers, Cyprus is the third largest
     island in the Mediterranean after Sicily and Sardinia.
-  audio: null
-  status: pending_tts
+  audio: se-poio-meros-tis-me-c16bf5.mp3
+  status: verified
+  example_audio: i-kypros-vrisketai-s-0cf0e5.mp3
+  example2_audio: me-ektasi-9-251-tetr-273859.mp3
 - id: CYP-U03-002
   greek: — Ποιες είναι οι έξι (6) επαρχίες της Κυπριακής Δημοκρατίας; — Λευκωσία,
     Λεμεσός, Λάρνακα, Πάφος, Αμμόχωστος και Κερύνεια.
@@ -78,8 +80,10 @@ entries:
     είναι η μικρότερη σε έκταση.
   example2_en: The Nicosia district is the largest in population, while the Kyrenia
     district is the smallest in area.
-  audio: null
-  status: pending_tts
+  audio: poies-einai-oi-exi-6-e0045c.mp3
+  status: verified
+  example_audio: i-kypriaki-dimokrati-45afe5.mp3
+  example2_audio: i-eparchia-leykosias-62d925.mp3
 - id: CYP-U03-003
   greek: η Λευκωσία (η πρωτεύουσα)
   phonetic_hint: ee lef-koh-SEE-ah (ee proh-TEH-voo-sah)
@@ -100,8 +104,10 @@ entries:
     του 16ου αιώνα.
   example2_en: The old city of Nicosia is surrounded by the circular Venetian Walls
     of the 16th century.
-  audio: null
-  status: pending_tts
+  audio: i-leykosia-i-proteyo-3137ee.mp3
+  status: verified
+  example_audio: i-leykosia-einai-i-p-e33103.mp3
+  example2_audio: i-palia-poli-tis-ley-d3d6ad.mp3
 - id: CYP-U03-004
   greek: η Λεμεσός
   phonetic_hint: ee leh-meh-SOHS
@@ -123,8 +129,10 @@ entries:
     Γιορτή του Κρασιού.
   example2_en: In Limassol, the grand Carnival and the traditional Wine Festival are
     organized every year.
-  audio: null
-  status: pending_tts
+  audio: i-lemesos-738823.mp3
+  status: verified
+  example_audio: i-lemesos-diathetei--6094f7.mp3
+  example2_audio: sti-lemeso-diorganon-3a8d9f.mp3
 - id: CYP-U03-005
   greek: η Λάρνακα
   phonetic_hint: ee LAHR-nah-kah
@@ -146,8 +154,10 @@ entries:
     Αλυκής Λάρνακας.
   example2_en: In winter, thousands of pink flamingos are hosted at the Larnaca Salt
     Lake wetland.
-  audio: null
-  status: pending_tts
+  audio: i-larnaka-57eecb.mp3
+  status: verified
+  example_audio: i-larnaka-einai-chti-8dcf27.mp3
+  example2_audio: ton-cheimona-chiliad-b9cd24.mp3
 - id: CYP-U03-006
   greek: η Πάφος
   phonetic_hint: ee PAH-fos
@@ -169,8 +179,10 @@ entries:
     με τον μύθο της γέννησης της θεάς Αφροδίτης.
   example2_en: In the Paphos district lies Petra tou Romiou, which is linked to the
     myth of the birth of the goddess Aphrodite.
-  audio: null
-  status: pending_tts
+  audio: i-pafos-5d160c.mp3
+  status: verified
+  example_audio: i-pafos-ypirxe-polit-5b6eac.mp3
+  example2_audio: stin-eparchia-pafoy--24cace.mp3
 - id: CYP-U03-007
   greek: — Σε ποια επαρχία ανήκει η Πόλη Χρυσοχούς; — Στην επαρχία Πάφου.
   phonetic_hint: seh pyah eh-pahr-KHEE-ah ah-NEE-kee ee POH-lee khree-soh-KHOOS? steen
@@ -191,8 +203,10 @@ entries:
     της Αφροδίτης.
   example2_en: Near Polis Chrysochous are the small harbor of Latchi and the Baths
     of Aphrodite.
-  audio: null
-  status: pending_tts
+  audio: se-poia-eparchia-ani-c65094.mp3
+  status: verified
+  example_audio: i-poli-chrysochoys-v-507a48.mp3
+  example2_audio: konta-stin-poli-chry-b60059.mp3
 - id: CYP-U03-008
   greek: — Σε ποια επαρχία ανήκουν η Αγία Νάπα, το Παραλίμνι και ο Πρωταράς; — Στην
     επαρχία Αμμοχώστου.
@@ -215,8 +229,10 @@ entries:
     Νάπα και τον Πρωταρά στην επαρχία Αμμοχώστου.
   example2_en: The Cape Greco National Forest Park is located between Ayia Napa and
     Protaras in the Famagusta district.
-  audio: null
-  status: pending_tts
+  audio: se-poia-eparchia-ani-0750b6.mp3
+  status: verified
+  example_audio: to-paralimni-apotele-028574.mp3
+  example2_audio: to-ethniko-dasiko-pa-60b0c7.mp3
 - id: CYP-U03-009
   greek: — Ποια επαρχία της Κύπρου βρίσκεται ολόκληρη υπό τουρκική κατοχή από το 1974;
     — Η επαρχία Κερύνειας.
@@ -238,8 +254,10 @@ entries:
     το αρχαίο καράβι της Κερύνειας.
   example2_en: In the city of Kyrenia stands the medieval castle where the ancient
     Kyrenia ship is exhibited.
-  audio: null
-  status: pending_tts
+  audio: poia-eparchia-tis-ky-1a4baf.mp3
+  status: verified
+  example_audio: i-eparchia-keryneias-223138.mp3
+  example2_audio: stin-poli-tis-keryne-a23d53.mp3
 - id: CYP-U03-010
   greek: η οροσειρά του Τροόδους
   phonetic_hint: ee oh-roh-see-RAH too troh-OH-thoos
@@ -259,8 +277,10 @@ entries:
     and main water source of Cyprus.
   example2_el: Οι κορυφές Μαδαρή και Παπούτσα ανήκουν στην οροσειρά του Τροόδους.
   example2_en: The peaks Madari and Papoutsa belong to the Troodos mountain range.
-  audio: null
-  status: pending_tts
+  audio: i-oroseira-toy-trood-e7e6a2.mp3
+  status: verified
+  example_audio: i-oroseira-toy-trood-19e121.mp3
+  example2_audio: oi-koryfes-madari-ka-c2a580.mp3
 - id: CYP-U03-011
   greek: — Ποια είναι η ψηλότερη κορυφή της Κύπρου; — Ο Όλυμπος (Χιονίστρα) στο Τρόοδος,
     με ύψος 1.952 μέτρα.
@@ -282,8 +302,10 @@ entries:
     κατοικημένο χωριό της Κύπρου.
   example2_en: Prodromos, at an altitude of 1,380 meters in Troodos, is the highest
     inhabited village in Cyprus.
-  audio: null
-  status: pending_tts
+  audio: poia-einai-i-psilote-8b0f68.mp3
+  status: verified
+  example_audio: o-olympos-gnostos-ka-88b845.mp3
+  example2_audio: o-prodromos-se-ypsom-98c05a.mp3
 - id: CYP-U03-012
   greek: η οροσειρά του Πενταδακτύλου
   phonetic_hint: ee oh-roh-see-RAH too pehn-dah-thahk-TEE-loo
@@ -305,8 +327,10 @@ entries:
     1.024 μέτρα.
   example2_en: The highest peak of Pentadaktylos is Kyparissovouno with a height of
     1,024 meters.
-  audio: null
-  status: pending_tts
+  audio: i-oroseira-toy-penta-1b053c.mp3
+  status: verified
+  example_audio: stin-oroseira-toy-pe-52248c.mp3
+  example2_audio: i-psiloteri-koryfi-t-79dbdf.mp3
 - id: CYP-U03-013
   greek: η πεδιάδα της Μεσαορίας
   phonetic_hint: ee peh-thee-AH-thah tees meh-sah-oh-REE-ahs
@@ -328,8 +352,10 @@ entries:
     δημητριακά και πατάτες.
   example2_en: Mesaoria is the main breadbasket of Cyprus, where cereals and potatoes
     are cultivated.
-  audio: null
-  status: pending_tts
+  audio: i-pediada-tis-mesaor-935fc9.mp3
+  status: verified
+  example_audio: i-pediada-tis-mesaor-bb4dee.mp3
+  example2_audio: i-mesaoria-apotelei--17fd5f.mp3
 - id: CYP-U03-014
   greek: — Ποιος είναι ο μεγαλύτερος ποταμός της Κύπρου; — Ο Πεδιαίος (ή Πηδιάς).
   phonetic_hint: pyos EE-neh oh meh-ghah-LEE-teh-ros poh-tah-MOHS tees KEE-proo? oh
@@ -350,8 +376,10 @@ entries:
     βροχές του χειμώνα και το λιώσιμο του χιονιού.
   example2_en: All rivers in Cyprus are seasonal streams fed by winter rains and melting
     snow.
-  audio: null
-  status: pending_tts
+  audio: poios-einai-o-megaly-6af897.mp3
+  status: verified
+  example_audio: o-pediaios-potamos-e-bcb8cb.mp3
+  example2_audio: oloi-oi-potamoi-tis--1d2503.mp3
 - id: CYP-U03-015
   greek: — Ποιο είναι το μεγαλύτερο φράγμα της Κύπρου; — Το φράγμα του Κούρη στην
     επαρχία Λεμεσού.
@@ -374,8 +402,10 @@ entries:
     της Ευρέτου στην Πόλη Χρυσοχούς.
   example2_en: Other large dams in Cyprus are Asprokremmos in Paphos and Evretou in
     Polis Chrysochous.
-  audio: null
-  status: pending_tts
+  audio: poio-einai-to-megaly-ffd4cd.mp3
+  status: verified
+  example_audio: to-fragma-toy-koyri--3c394d.mp3
+  example2_audio: alla-megala-fragmata-1137d8.mp3
 - id: CYP-U03-016
   greek: η χερσόνησος του Ακάμα
   phonetic_hint: ee kher-SOH-nee-sos too ah-KAH-mah
@@ -397,8 +427,10 @@ entries:
     θαλάσσιες χελώνες Καρέτα-Καρέτα και Πράσινη Χελώνα.
   example2_en: On Lara Beach in Akamas, the protected Loggerhead (Caretta caretta)
     and Green sea turtles lay their eggs.
-  audio: null
-  status: pending_tts
+  audio: i-chersonisos-toy-ak-f9748d.mp3
+  status: verified
+  example_audio: i-chersonisos-toy-ak-ab309f.mp3
+  example2_audio: stin-paralia-tis-lar-16f468.mp3
 - id: CYP-U03-017
   greek: η χερσόνησος της Καρπασίας
   phonetic_hint: ee kher-SOH-nee-sos tees kahr-pah-SEE-ahs
@@ -420,8 +452,10 @@ entries:
     χωριά των Ελληνοκυπρίων εγκλωβισμένων.
   example2_en: In Karpasia, wild donkeys live freely and the villages of the enclaved
     Greek Cypriots are located.
-  audio: null
-  status: pending_tts
+  audio: i-chersonisos-tis-ka-91d483.mp3
+  status: verified
+  example_audio: sto-voreioanatoliko--2ffa1e.mp3
+  example2_audio: stin-karpasia-zoyn-e-299bbd.mp3
 - id: CYP-U03-018
   greek: το κυπριακό αγρινό
   phonetic_hint: toh kee-pree-ah-KOH ah-ghree-NOH
@@ -444,8 +478,10 @@ entries:
     κυπριακά κέρματα του ευρώ.
   example2_en: The mouflon lives protected in the Paphos Forest and is depicted on
     Cypriot euro coins.
-  audio: null
-  status: pending_tts
+  audio: to-kypriako-agrino-03131d.mp3
+  status: verified
+  example_audio: poio-einai-to-megaly-afd48d.mp3
+  example2_audio: to-agrino-zei-prosta-488ff1.mp3
 - id: CYP-U03-019
   greek: η λατζιά (η χρυσή δρυς της Κύπρου)
   phonetic_hint: ee lah-TZAH (ee khree-SEE threes tees KEE-proo)
@@ -467,8 +503,10 @@ entries:
     ο ενδημικός κυπριακός κέδρος.
   example2_en: Besides the golden oak, the endemic Cyprus cedar grows in Cedar Valley
     in the Paphos Forest.
-  audio: null
-  status: pending_tts
+  audio: i-latzia-i-chrysi-dr-e2622c.mp3
+  status: verified
+  example_audio: poio-einai-to-ethnik-588c18.mp3
+  example2_audio: ektos-apo-ti-latzia--e1f16b.mp3
 - id: CYP-U03-020
   greek: οι αλυκές (Λάρνακας και Ακρωτηρίου)
   phonetic_hint: ee ah-lee-KEHS (LAHR-nah-kahs keh ah-kroh-tee-REE-oo)
@@ -490,8 +528,10 @@ entries:
     αλατιού.
   example2_en: In summer, the water in the salt lakes evaporates, leaving a thick
     layer of salt.
-  audio: null
-  status: pending_tts
+  audio: oi-alykes-larnakas-k-5b8083.mp3
+  status: verified
+  example_audio: oi-dyo-simantikotero-f00c87.mp3
+  example2_audio: to-kalokairi-to-nero-5a1967.mp3
 - id: CYP-U03-021
   greek: το μεσογειακό κλίμα
   phonetic_hint: toh meh-soh-yee-ah-KOH KLEE-mah
@@ -511,8 +551,10 @@ entries:
     τον χρόνο.
   example2_en: The island enjoys more than three hundred (300) days of sunshine a
     year.
-  audio: null
-  status: pending_tts
+  audio: to-mesogeiako-klima-edbb16.mp3
+  status: verified
+  example_audio: i-kypros-echei-mesog-9c4cd0.mp3
+  example2_audio: to-nisi-apolamvanei--32e04e.mp3
 - id: CYP-U03-022
   greek: τα Κρασοχώρια της Λεμεσού (π.χ. το Όμοδος)
   phonetic_hint: tah krah-soh-KHOH-ryah tees leh-meh-SOO (toh OH-moh-thos)
@@ -534,8 +576,10 @@ entries:
     Αγρός, καθώς και το παραλιακό Πισσούρι.
   example2_en: Also located in the Limassol district are the mountain resorts of Platres
     and Agros, as well as coastal Pissouri.
-  audio: null
-  status: pending_tts
+  audio: ta-krasochoria-tis-l-78359e.mp3
+  status: verified
+  example_audio: se-poia-eparchia-vri-f58968.mp3
+  example2_audio: stin-eparchia-lemeso-ec2dbe.mp3
 - id: CYP-U03-023
   greek: τα Λεύκαρα (επαρχία Λάρνακας)
   phonetic_hint: tah LEHF-kah-rah (eh-pahr-KHEE-ah LAHR-nah-kahs)
@@ -558,8 +602,10 @@ entries:
     το 1481 και αγόρασε κέντημα για τον καθεδρικό ναό του Μιλάνου.
   example2_en: According to tradition, Leonardo da Vinci visited Lefkara in 1481 and
     bought embroidery for the Milan Cathedral.
-  audio: null
-  status: pending_tts
+  audio: ta-leykara-eparchia--f9c834.mp3
+  status: verified
+  example_audio: se-poia-eparchia-vri-c1e9b3.mp3
+  example2_audio: symfona-me-tin-parad-ab7c2c.mp3
 - id: CYP-U03-024
   greek: η Κακοπετριά και το Φικάρδου (επαρχία Λευκωσίας)
   phonetic_hint: ee kah-koh-peh-tree-AH keh toh fee-KAHR-thoo
@@ -580,8 +626,10 @@ entries:
     με το βραβείο Europa Nostra.
   example2_en: The entire village of Fikardou has been declared an ancient monument
     and honored with the Europa Nostra award.
-  audio: null
-  status: pending_tts
+  audio: i-kakopetria-kai-to--4d98d4.mp3
+  status: verified
+  example_audio: to-paradosiako-chori-9bae33.mp3
+  example2_audio: olokliro-to-chorio-f-dce1e8.mp3
 - id: CYP-U03-025
   greek: τα Κοκκινοχώρια
   phonetic_hint: tah koh-kee-noh-KHOH-ryah
@@ -604,8 +652,10 @@ entries:
     κυπριακής πατάτας και του κολοκασιού.
   example2_en: The Kokkinochoria region is particularly famous for the production
     of Cyprus potatoes and taro (kolokasi).
-  audio: null
-  status: pending_tts
+  audio: ta-kokkinochoria-72ce62.mp3
+  status: verified
+  example_audio: ta-kokkinochoria-sti-8b5654.mp3
+  example2_audio: i-periochi-ton-kokki-62213a.mp3
 - id: CYP-U03-026
   greek: η Μόρφου
   phonetic_hint: ee MOR-foo
@@ -627,8 +677,10 @@ entries:
     του Αγίου Μάμαντος.
   example2_en: Morphou is known for its citrus fruits and the Byzantine church of
     Saint Mamas.
-  audio: null
-  status: pending_tts
+  audio: i-morfoy-58baf0.mp3
+  status: verified
+  example_audio: i-komopoli-tis-morfo-bcd030.mp3
+  example2_audio: i-morfoy-einai-gnost-4cb4e4.mp3
 - id: CYP-U03-027
   greek: ο χαλκός (το μέταλλο της Κύπρου)
   phonetic_hint: oh khahl-KOHS (toh MEH-tah-loh tees KEE-proo)
@@ -650,8 +702,10 @@ entries:
     τα πλούσια κοιτάσματα χαλκού του νησιού.
   example2_en: The color of the map on the flag of the Republic of Cyprus symbolizes
     the island's rich copper deposits.
-  audio: null
-  status: pending_tts
+  audio: o-chalkos-to-metallo-34dc95.mp3
+  status: verified
+  example_audio: poio-metallo-syndeth-c1eb2f.mp3
+  example2_audio: to-chroma-toy-charti-ef4b5e.mp3
 - id: CYP-U03-028
   greek: η Πέτρα του Ρωμιού
   phonetic_hint: ee PEH-trah too roh-MYOO
@@ -673,8 +727,10 @@ entries:
     συχνά «το νησί της Αφροδίτης».
   example2_en: Because of the worship of Aphrodite in antiquity, Cyprus is often called
     'the island of Aphrodite'.
-  audio: null
-  status: pending_tts
+  audio: i-petra-toy-romioy-957aad.mp3
+  status: verified
+  example_audio: i-petra-toy-romioy-v-a34c2e.mp3
+  example2_audio: logo-tis-latreias-ti-e03677.mp3
 - id: CYP-U03-029
   greek: το Κάβο Γκρέκο (το Ακρωτήριο Πηδάλιο)
   phonetic_hint: toh KAH-voh GREH-koh (toh ah-kroh-TEE-ree-oh pee-THAH-lee-oh)
@@ -694,8 +750,10 @@ entries:
     σπηλιές και τα κρυστάλλινα νερά της.
   example2_en: The area is a designated National Forest Park, known for its sea caves
     and crystal-clear waters.
-  audio: null
-  status: pending_tts
+  audio: to-kavo-gkreko-to-ak-984c84.mp3
+  status: verified
+  example_audio: to-kavo-gkreko-vrisk-cb1e5c.mp3
+  example2_audio: i-periochi-einai-kir-bc7d8f.mp3
 - id: CYP-U03-030
   greek: — Ποιες χώρες βρίσκονται γεωγραφικά πιο κοντά στην Κύπρο; — Η Τουρκία, η
     Συρία, ο Λίβανος, το Ισραήλ, η Αίγυπτος και η Ελλάδα.
@@ -720,5 +778,7 @@ entries:
     το Καστελλόριζο (Μεγίστη).
   example2_en: The Greek island located geographically closest to Cyprus is Kastellorizo
     (Megisti).
-  audio: null
-  status: pending_tts
+  audio: poies-chores-vriskon-761aa1.mp3
+  status: verified
+  example_audio: anatolika-tis-kyproy-a01de6.mp3
+  example2_audio: to-elliniko-nisi-poy-63c3bf.mp3
