@@ -1,0 +1,440 @@
+unit_id: unit-b1-07
+lesson_id: lesson-01
+title: 'Β1 Μάθημα 7: Εκπαίδευση & Επιχειρηματολογία (Education and Argument)'
+description: Studies, opinions and the connectors that build an argument.
+lesson_status: not_started
+lesson_notes: 'Grammar focus: connectors of cause (επειδή, αφού), contrast (ενώ, αν και, ωστόσο) and purpose
+  (για να, ώστε να).'
+entries:
+- id: B1-U07-001
+  greek: η εκπαίδευση
+  english: education
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-ekpaideysi-a0a986.mp3
+  status: verified
+  example_el: Η δημόσια εκπαίδευση είναι δωρεάν.
+  example_en: State education is free.
+  example_audio: i-dimosia-ekpaideysi-35b941.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι εκπαιδεύσεις
+    accusative_singular: την εκπαίδευση
+  keg_communicative_function: Giving and supporting an opinion
+- id: B1-U07-002
+  greek: το νηπιαγωγείο
+  english: nursery school
+  notes: ''
+  gender_or_pos: noun (neuter)
+  audio: to-nipiagogeio-4ac200.mp3
+  status: verified
+  example_el: Ο γιος μου πηγαίνει στο νηπιαγωγείο.
+  example_en: My son goes to nursery school.
+  example_audio: o-gios-moy-pigainei--54ae25.mp3
+  grammatical_info:
+    part_of_speech: noun (neuter)
+    plural: τα νηπιαγωγεία
+    accusative_singular: το νηπιαγωγείο
+  keg_communicative_function: Giving and supporting an opinion
+- id: B1-U07-003
+  greek: το δημοτικό σχολείο
+  english: primary school
+  notes: ''
+  gender_or_pos: phrase
+  audio: to-dimotiko-scholeio-fad70f.mp3
+  status: verified
+  example_el: Το δημοτικό σχολείο διαρκεί έξι χρόνια.
+  example_en: Primary school lasts six years.
+  example_audio: to-dimotiko-scholeio-c626de.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Giving and supporting an opinion
+- id: B1-U07-004
+  greek: το λύκειο
+  english: upper secondary school
+  notes: ''
+  gender_or_pos: noun (neuter)
+  audio: to-lykeio-590eee.mp3
+  status: verified
+  example_el: Τελείωσε το λύκειο με άριστα.
+  example_en: They finished upper secondary with top marks.
+  example_audio: teleiose-to-lykeio-m-b7478a.mp3
+  grammatical_info:
+    part_of_speech: noun (neuter)
+    plural: τα λύκεια
+    accusative_singular: το λύκειο
+  keg_communicative_function: Giving and supporting an opinion
+- id: B1-U07-005
+  greek: το πανεπιστήμιο
+  english: university
+  notes: ''
+  gender_or_pos: noun (neuter)
+  audio: to-panepistimio-7d0e6a.mp3
+  status: verified
+  example_el: Σπούδασα οικονομικά στο πανεπιστήμιο.
+  example_en: I studied economics at university.
+  example_audio: spoydasa-oikonomika--2f51cb.mp3
+  grammatical_info:
+    part_of_speech: noun (neuter)
+    plural: τα πανεπιστήμια
+    accusative_singular: το πανεπιστήμιο
+  keg_communicative_function: Giving and supporting an opinion
+- id: B1-U07-006
+  greek: το πτυχίο
+  english: degree
+  notes: ''
+  gender_or_pos: noun (neuter)
+  audio: to-ptychio-a61772.mp3
+  status: verified
+  example_el: Πήρα το πτυχίο μου πριν από πέντε χρόνια.
+  example_en: I got my degree five years ago.
+  example_audio: pira-to-ptychio-moy--994775.mp3
+  grammatical_info:
+    part_of_speech: noun (neuter)
+    plural: τα πτυχία
+    accusative_singular: το πτυχίο
+  keg_communicative_function: Giving and supporting an opinion
+- id: B1-U07-007
+  greek: η υποτροφία
+  english: scholarship
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-ypotrofia-84798c.mp3
+  status: verified
+  example_el: Κέρδισε υποτροφία για μεταπτυχιακό.
+  example_en: They won a scholarship for a master's.
+  example_audio: kerdise-ypotrofia-gi-c1d26f.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι υποτροφίες
+    accusative_singular: την υποτροφία
+  keg_communicative_function: Giving and supporting an opinion
+- id: B1-U07-008
+  greek: τα δίδακτρα
+  english: tuition fees
+  notes: ''
+  gender_or_pos: phrase
+  audio: ta-didaktra-9c6c97.mp3
+  status: verified
+  example_el: Τα δίδακτρα στα ιδιωτικά σχολεία είναι ακριβά.
+  example_en: Fees at private schools are expensive.
+  example_audio: ta-didaktra-sta-idio-1499d6.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Giving and supporting an opinion
+- id: B1-U07-009
+  greek: η γλωσσομάθεια
+  english: knowledge of languages
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-glossomatheia-e85754.mp3
+  status: verified
+  example_el: Η γλωσσομάθεια ανοίγει πόρτες.
+  example_en: Knowing languages opens doors.
+  example_audio: i-glossomatheia-anoi-74ec43.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι γλωσσομάθειες
+    accusative_singular: τη γλωσσομάθεια
+  keg_communicative_function: Giving and supporting an opinion
+- id: B1-U07-010
+  greek: η επιμόρφωση
+  english: further training
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-epimorfosi-288dde.mp3
+  status: verified
+  example_el: Η εταιρεία προσφέρει προγράμματα επιμόρφωσης.
+  example_en: The company offers training programmes.
+  example_audio: i-etaireia-prosferei-c0c8d9.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι επιμορφώσεις
+    accusative_singular: την επιμόρφωση
+  keg_communicative_function: Giving and supporting an opinion
+- id: B1-U07-011
+  greek: η άποψη
+  english: view, opinion
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-apopsi-0a3900.mp3
+  status: verified
+  example_el: Σέβομαι την άποψή σας.
+  example_en: I respect your view.
+  example_audio: sevomai-tin-apopsi-s-0d949a.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι απόψεις
+    accusative_singular: την άποψη
+  keg_communicative_function: Giving and supporting an opinion
+- id: B1-U07-012
+  greek: το πλεονέκτημα
+  english: advantage
+  notes: ''
+  gender_or_pos: noun (neuter)
+  audio: to-pleonektima-c953df.mp3
+  status: verified
+  example_el: Το βασικό πλεονέκτημα είναι το κόστος.
+  example_en: The main advantage is the cost.
+  example_audio: to-vasiko-pleonektim-6a9006.mp3
+  grammatical_info:
+    part_of_speech: noun (neuter)
+    plural: τα πλεονεκτήματα
+    accusative_singular: το πλεονέκτημα
+  keg_communicative_function: Giving and supporting an opinion
+- id: B1-U07-013
+  greek: το μειονέκτημα
+  english: disadvantage
+  notes: ''
+  gender_or_pos: noun (neuter)
+  audio: to-meionektima-e5c8c7.mp3
+  status: verified
+  example_el: Το μόνο μειονέκτημα είναι η απόσταση.
+  example_en: The only disadvantage is the distance.
+  example_audio: to-mono-meionektima--66e85e.mp3
+  grammatical_info:
+    part_of_speech: noun (neuter)
+    plural: τα μειονεκτήματα
+    accusative_singular: το μειονέκτημα
+  keg_communicative_function: Giving and supporting an opinion
+- id: B1-U07-014
+  greek: φοιτώ
+  english: to attend (a course, university)
+  notes: ''
+  gender_or_pos: verb
+  audio: foito-64662a.mp3
+  status: verified
+  example_el: Η κόρη μου φοιτά στο Πανεπιστήμιο Κύπρου.
+  example_en: My daughter attends the University of Cyprus.
+  example_audio: i-kori-moy-foita-sto-d4b557.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: φοιτά
+    first_person_plural: φοιτούμε
+    verb_type: Type B
+  keg_communicative_function: Giving and supporting an opinion
+- id: B1-U07-015
+  greek: αποφοιτώ
+  english: to graduate
+  notes: ''
+  gender_or_pos: verb
+  audio: apofoito-c40187.mp3
+  status: verified
+  example_el: Αποφοίτησα το δύο χιλιάδες δεκαπέντε.
+  example_en: I graduated in 2015.
+  example_audio: apofoitisa-to-dyo-ch-eb11e5.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: αποφοιτά
+    first_person_plural: αποφοιτούμε
+    verb_type: Type B
+  keg_communicative_function: Giving and supporting an opinion
+- id: B1-U07-016
+  greek: παρακολουθώ
+  english: to attend, to follow
+  notes: ''
+  gender_or_pos: verb
+  audio: parakoloytho-f466fd.mp3
+  status: verified
+  example_el: Παρακολουθώ μαθήματα ελληνικών δύο φορές την εβδομάδα.
+  example_en: I attend Greek lessons twice a week.
+  example_audio: parakoloytho-mathima-e95a68.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: παρακολουθεί
+    first_person_plural: παρακολουθούμε
+    verb_type: Type B
+  keg_communicative_function: Giving and supporting an opinion
+- id: B1-U07-017
+  greek: υποστηρίζω
+  english: to support, to argue
+  notes: ''
+  gender_or_pos: verb
+  audio: ypostirizo-1f62e6.mp3
+  status: verified
+  example_el: Υποστηρίζω την άποψη ότι η γλώσσα είναι απαραίτητη.
+  example_en: I support the view that the language is essential.
+  example_audio: ypostirizo-tin-apops-222136.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: υποστηρίζει
+    first_person_plural: υποστηρίζουμε
+    verb_type: Type A
+  keg_communicative_function: Giving and supporting an opinion
+- id: B1-U07-018
+  greek: διαφωνώ
+  english: to disagree
+  notes: ''
+  gender_or_pos: verb
+  audio: diafono-25974f.mp3
+  status: verified
+  example_el: Με όλο τον σεβασμό, διαφωνώ.
+  example_en: With all respect, I disagree.
+  example_audio: me-olo-ton-sevasmo-d-a34a5a.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: διαφωνεί
+    first_person_plural: διαφωνούμε
+    verb_type: Type B
+  keg_communicative_function: Giving and supporting an opinion
+- id: B1-U07-019
+  greek: συμφωνώ
+  english: to agree
+  notes: ''
+  gender_or_pos: verb
+  audio: symfono-d45499.mp3
+  status: verified
+  example_el: Συμφωνώ απόλυτα μαζί σας.
+  example_en: I completely agree with you.
+  example_audio: symfono-apolyta-mazi-2ebdc6.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: συμφωνεί
+    first_person_plural: συμφωνούμε
+    verb_type: Type B
+  keg_communicative_function: Giving and supporting an opinion
+- id: B1-U07-020
+  greek: υποχρεωτικός
+  english: compulsory
+  notes: ''
+  gender_or_pos: adjective
+  audio: ypochreotikos-3d6e40.mp3
+  status: verified
+  example_el: Το σχολείο είναι υποχρεωτικό μέχρι τα δεκαπέντε.
+  example_en: School is compulsory until fifteen.
+  example_audio: to-scholeio-einai-yp-378235.mp3
+  grammatical_info:
+    part_of_speech: adjective
+    forms: υποχρεωτικός, υποχρεωτική, υποχρεωτικό
+  keg_communicative_function: Giving and supporting an opinion
+- id: B1-U07-021
+  greek: χρήσιμος
+  english: useful
+  notes: ''
+  gender_or_pos: adjective
+  audio: chrisimos-f4cb6b.mp3
+  status: verified
+  example_el: Ήταν ένα πολύ χρήσιμο σεμινάριο.
+  example_en: It was a very useful seminar.
+  example_audio: itan-ena-poly-chrisi-6ebd77.mp3
+  grammatical_info:
+    part_of_speech: adjective
+    forms: χρήσιμος, χρήσιμη, χρήσιμο
+  keg_communicative_function: Giving and supporting an opinion
+- id: B1-U07-022
+  greek: αν και
+  english: although
+  notes: ''
+  gender_or_pos: phrase
+  audio: an-kai-890a9a.mp3
+  status: verified
+  example_el: Αν και δουλεύω πολύ, βρίσκω χρόνο για διάβασμα.
+  example_en: Although I work a lot, I find time to study.
+  example_audio: an-kai-doyleyo-poly--c83843.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Giving and supporting an opinion
+- id: B1-U07-023
+  greek: ωστόσο
+  english: however
+  notes: ''
+  gender_or_pos: adverb
+  audio: ostoso-ea025f.mp3
+  status: verified
+  example_el: Τα μαθήματα είναι δύσκολα, ωστόσο μου αρέσουν.
+  example_en: The lessons are hard; however, I like them.
+  example_audio: ta-mathimata-einai-d-33ce80.mp3
+  grammatical_info:
+    part_of_speech: adverb
+  keg_communicative_function: Giving and supporting an opinion
+- id: B1-U07-024
+  greek: επομένως
+  english: therefore
+  notes: ''
+  gender_or_pos: adverb
+  audio: epomenos-58f448.mp3
+  status: verified
+  example_el: Μένω εδώ μόνιμα, επομένως χρειάζομαι τη γλώσσα.
+  example_en: I live here permanently, therefore I need the language.
+  example_audio: meno-edo-monima-epom-0e8849.mp3
+  grammatical_info:
+    part_of_speech: adverb
+  keg_communicative_function: Giving and supporting an opinion
+- id: B1-U07-025
+  greek: παρόλο που
+  english: even though
+  notes: ''
+  gender_or_pos: phrase
+  audio: parolo-poy-335c94.mp3
+  status: verified
+  example_el: Παρόλο που ήμουν κουρασμένος, πήγα στο μάθημα.
+  example_en: Even though I was tired, I went to class.
+  example_audio: parolo-poy-imoyn-koy-3850f6.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Giving and supporting an opinion
+- id: B1-U07-026
+  greek: όχι μόνο, αλλά και
+  english: not only, but also
+  notes: ''
+  gender_or_pos: phrase
+  audio: ochi-mono-alla-kai-4580d4.mp3
+  status: verified
+  example_el: Η γλώσσα βοηθάει όχι μόνο στη δουλειά, αλλά και στην καθημερινότητα.
+  example_en: The language helps not only at work but also in daily life.
+  example_audio: i-glossa-voithaei-oc-d2deab.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Giving and supporting an opinion
+- id: B1-U07-027
+  greek: με σκοπό να
+  english: with the aim of
+  notes: ''
+  gender_or_pos: phrase
+  audio: me-skopo-na-dfc84f.mp3
+  status: verified
+  example_el: Διαβάζω κάθε μέρα με σκοπό να περάσω την εξέταση.
+  example_en: I study every day with the aim of passing the exam.
+  example_audio: diavazo-kathe-mera-m-b42e8e.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Giving and supporting an opinion
+- id: B1-U07-028
+  greek: αρχικά
+  english: firstly, initially
+  notes: ''
+  gender_or_pos: adverb
+  audio: archika-f34c69.mp3
+  status: verified
+  example_el: Αρχικά, θα ήθελα να εξηγήσω τη θέση μου.
+  example_en: Firstly, I would like to explain my position.
+  example_audio: archika-tha-ithela-n-b3fa76.mp3
+  grammatical_info:
+    part_of_speech: adverb
+  keg_communicative_function: Giving and supporting an opinion
+- id: B1-U07-029
+  greek: συμπερασματικά
+  english: in conclusion
+  notes: ''
+  gender_or_pos: adverb
+  audio: symperasmatika-6b0690.mp3
+  status: verified
+  example_el: Συμπερασματικά, τα θετικά είναι περισσότερα.
+  example_en: In conclusion, the positives outweigh.
+  example_audio: symperasmatika-ta-th-7b67de.mp3
+  grammatical_info:
+    part_of_speech: adverb
+  keg_communicative_function: Giving and supporting an opinion
+- id: B1-U07-030
+  greek: θα ήθελα να προσθέσω ότι
+  english: I would like to add that
+  notes: ''
+  gender_or_pos: phrase
+  audio: tha-ithela-na-prosth-c9cca4.mp3
+  status: verified
+  example_el: Θα ήθελα να προσθέσω ότι το θέμα αφορά όλους.
+  example_en: I would like to add that the matter concerns everyone.
+  example_audio: tha-ithela-na-prosth-a7730a.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Giving and supporting an opinion

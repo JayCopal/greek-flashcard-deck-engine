@@ -324,7 +324,7 @@ export function App() {
                   GreekDeck
                 </span>
                 <span className="hidden lg:inline text-[10px] font-extrabold px-1.5 py-0.5 rounded-md bg-sky-500/20 text-sky-300 border border-sky-500/30">
-                  A1 • A2
+                  A1 – B1
                 </span>
               </div>
               <p className="text-[10px] text-slate-400 font-medium hidden lg:block leading-none mt-0.5">

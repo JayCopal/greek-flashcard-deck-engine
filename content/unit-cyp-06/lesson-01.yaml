@@ -56,8 +56,10 @@ entries:
     Ευρωπαϊκής Ένωσης.
   example2_en: European elections are held every five years across all member states
     of the European Union.
-  audio: null
-  status: pending_tts
+  audio: posoys-eyrovoyleytes-909d27.mp3
+  status: verified
+  example_audio: i-kypriaki-dimokrati-9882cf.mp3
+  example2_audio: oi-eyroekloges-diexa-d87565.mp3
 - id: CYP-U06-002
   greek: — Σε ποιον από τους παρακάτω διεθνείς οργανισμούς ΔΕΝ είναι μέλος η Κυπριακή
     Δημοκρατία; — Στο ΝΑΤΟ (Βορειοατλαντική Συμμαχία).
@@ -80,8 +82,10 @@ entries:
     του 1960, λίγο μετά την ανεξαρτησία της.
   example2_en: Cyprus became a member of the United Nations (UN) in September 1960,
     shortly after its independence.
-  audio: null
-  status: pending_tts
+  audio: se-poion-apo-toys-pa-1ba70b.mp3
+  status: verified
+  example_audio: i-kypriaki-dimokrati-f23fe3.mp3
+  example2_audio: i-kypros-egine-melos-db0abe.mp3
 - id: CYP-U06-003
   greek: η Κυπριακή Προεδρία του Συμβουλίου της Ευρωπαϊκής Ένωσης (2012 & 2026)
   phonetic_hint: ee kee-pree-ah-KEE proh-eth-REE-ah too seem-voo-LEE-oo tees ev-roh-pah-ee-KEES
@@ -104,8 +108,10 @@ entries:
     Επιτρόπου στην Ευρωπαϊκή Επιτροπή.
   example2_en: Each EU member state also nominates one European Commissioner to the
     European Commission.
-  audio: null
-  status: pending_tts
+  audio: i-kypriaki-proedria--386fe2.mp3
+  status: verified
+  example_audio: i-kypros-anelave-gia-9a957b.mp3
+  example2_audio: kathe-kratos-melos-t-d86b65.mp3
 - id: CYP-U06-004
   greek: η Κοινοπολιτεία των Εθνών (Commonwealth)
   phonetic_hint: ee kee-noh-poh-lee-TEE-ah ton eth-NON
@@ -126,8 +132,10 @@ entries:
     Ευρώπης που εδρεύει στο Στρασβούργο.
   example2_en: Also, since 1961 Cyprus has been a full member of the Council of Europe
     based in Strasbourg.
-  audio: null
-  status: pending_tts
+  audio: i-koinopoliteia-ton--bb05b8.mp3
+  status: verified
+  example_audio: i-kypriaki-dimokrati-e61b72.mp3
+  example2_audio: episis-apo-to-1961-i-62125b.mp3
 - id: CYP-U06-005
   greek: — Ποια είναι τα τρία (3) δημόσια πανεπιστήμια της Κυπριακής Δημοκρατίας;
     — Το Πανεπιστήμιο Κύπρου, το ΤΕΠΑΚ και το Ανοικτό Πανεπιστήμιο Κύπρου.
@@ -153,8 +161,10 @@ entries:
     φοιτητές το 1992.
   example2_en: The University of Cyprus was founded in 1989 and admitted its first
     students in 1992.
-  audio: null
-  status: pending_tts
+  audio: poia-einai-ta-tria-3-b79222.mp3
+  status: verified
+  example_audio: to-panepistimio-kypr-d7678a.mp3
+  example2_audio: to-panepistimio-kypr-57e5bc.mp3
 - id: CYP-U06-006
   greek: η υποχρεωτική εκπαίδευση στην Κύπρο
   phonetic_hint: ee ee-poh-khreh-oh-tee-KEE ehk-PEH-thef-see steen KEE-proo
@@ -175,8 +185,10 @@ entries:
     και Επαγγελματικές Σχολές.
   example2_en: After Gymnasium follows three years of study at Lyceum or at Technical
     and Vocational Schools.
-  audio: null
-  status: pending_tts
+  audio: i-ypochreotiki-ekpai-82a1c6.mp3
+  status: verified
+  example_audio: i-ekpaideysi-stin-ky-2231eb.mp3
+  example2_audio: meta-to-gymnasio-ako-060b31.mp3
 - id: CYP-U06-007
   greek: — Ποιος είναι ο πρώτος (και μοναδικός) Κύπριος αθλητής που κατέκτησε Ολυμπιακό
     μετάλλιο για την Κύπρο; — Ο Παύλος Κοντίδης στην ιστιοπλοΐα.
@@ -199,8 +211,10 @@ entries:
     Καρολίνα Πελενδρίτου με χρυσά μετάλλια.
   example2_en: At the Paralympic Games, Cypriot swimmer Karolina Pelendritou excelled
     with gold medals.
-  audio: null
-  status: pending_tts
+  audio: poios-einai-o-protos-94a27c.mp3
+  status: verified
+  example_audio: o-istioploos-paylos--d8455f.mp3
+  example2_audio: stoys-paraolympiakoy-3136e8.mp3
 - id: CYP-U06-008
   greek: η Μεταρρύθμιση της Τοπικής Αυτοδιοίκησης (2024)
   phonetic_hint: ee meh-tah-REETH-mee-see tees toh-pee-KEES ahf-toh-thee-EE-kee-sees
@@ -223,8 +237,10 @@ entries:
     την ύδρευση, την αποχέτευση και τις πολεοδομικές άδειες.
   example2_en: At the same time, District Local Government Organizations (EOA) were
     established for water supply, sewerage, and planning permits.
-  audio: null
-  status: pending_tts
+  audio: i-metarrythmisi-tis--7b2950.mp3
+  status: verified
+  example_audio: me-ti-metarrythmisi--f47561.mp3
+  example2_audio: parallila-systathika-b117c5.mp3
 - id: CYP-U06-009
   greek: τα έξι (6) Υφυπουργεία της Κυπριακής Δημοκρατίας
   phonetic_hint: tah EHK-see ee-fee-poor-YEE-ah tees kee-pree-ah-KEES theem-oh-krah-TEE-ahs
@@ -248,8 +264,10 @@ entries:
     τα υπόλοιπα εδρεύουν στη Λευκωσία.
   example2_en: The Deputy Ministry of Shipping is the only one headquartered in Limassol,
     while the rest are based in Nicosia.
-  audio: null
-  status: pending_tts
+  audio: ta-exi-6-yfypoyrgeia-3da950.mp3
+  status: verified
+  example_audio: stin-kypriaki-dimokr-83ba6f.mp3
+  example2_audio: to-yfypoyrgeio-nayti-80440d.mp3
 - id: CYP-U06-010
   greek: το Ινστιτούτο Νευρολογίας και Γενετικής Κύπρου (ΙΝΓΚ) και το Ινστιτούτο Κύπρου
   phonetic_hint: toh een-stee-TOO-toh nev-roh-loh-YEE-ahs keh yeh-neh-tee-KEES KEE-proo
@@ -270,8 +288,10 @@ entries:
     Νευρολογίας και Γενετικής.
   example2_en: The annual charity event 'Telethon' supports the work of the Institute
     of Neurology and Genetics.
-  audio: null
-  status: pending_tts
+  audio: to-institoyto-neyrol-50c772.mp3
+  status: verified
+  example_audio: to-institoyto-neyrol-9b1080.mp3
+  example2_audio: o-etisios-filanthrop-bf1b67.mp3
 - id: CYP-U06-011
   greek: η εκστρατεία «Ραδιομαραθώνιος» και η «Πορεία Χριστοδούλας»
   phonetic_hint: ee ehk-strah-TEE-ah rah-thee-oh-mah-rah-THOH-nee-os keh ee poh-REE-ah
@@ -295,8 +315,10 @@ entries:
     παιδιών με ειδικές ανάγκες.
   example2_en: The 'Radiomarathon' is a pan-Cyprian charity institution supporting
     children with special needs.
-  audio: null
-  status: pending_tts
+  audio: i-ekstrateia-radioma-f85854.mp3
+  status: verified
+  example_audio: i-poreia-christodoyl-8ffe2f.mp3
+  example2_audio: o-radiomarathonios-e-d8a49f.mp3
 - id: CYP-U06-012
   greek: ο ΚΟΑ (Κυπριακός Οργανισμός Αθλητισμού) και το Στάδιο ΓΣΠ
   phonetic_hint: oh KOH-AH (kee-pree-ah-KOHS or-ghah-nee-ZMOHS ah-thlee-tee-ZMOO)
@@ -318,8 +340,10 @@ entries:
   example2_el: Το Στάδιο ΓΣΠ στη Λευκωσία είναι το μεγαλύτερο ποδοσφαιρικό στάδιο
     της Κύπρου.
   example2_en: The GSP Stadium in Nicosia is the largest football stadium in Cyprus.
-  audio: null
-  status: pending_tts
+  audio: o-koa-kypriakos-orga-673946.mp3
+  status: verified
+  example_audio: o-kypriakos-organism-f36be4.mp3
+  example2_audio: to-stadio-gsp-sti-le-55df2c.mp3
 - id: CYP-U06-013
   greek: — Ποια υπηρεσία διοργανώνει την εξέταση γνώσεων της σύγχρονης πολιτικής και
     κοινωνικής πραγματικότητας της Κύπρου; — Η Υπηρεσία Εξετάσεων του Υπουργείου Παιδείας,
@@ -344,8 +368,10 @@ entries:
     ή καθεστώς επί μακρόν διαμένοντος.
   example2_en: Third-country nationals applying for naturalization or long-term residence
     status are eligible to participate.
-  audio: null
-  status: pending_tts
+  audio: poia-ypiresia-diorga-81cb64.mp3
+  status: verified
+  example_audio: i-exetasi-dienergeit-c6ed0f.mp3
+  example2_audio: dikaioma-symmetochis-9322d5.mp3
 - id: CYP-U06-014
   greek: — Ποια είναι η βάση επιτυχίας στην εξέταση για πολιτογράφηση και ποια για
     το καθεστώς επί μακρόν διαμένοντος; — 60% για πολιτογράφηση και 50% για επί μακρόν
@@ -368,8 +394,10 @@ entries:
   example2_el: Για την απόκτηση καθεστώτος επί μακρόν διαμένοντος απαιτείται βαθμολογία
     τουλάχιστον 50%.
   example2_en: To obtain long-term resident status, a score of at least 50% is required.
-  audio: null
-  status: pending_tts
+  audio: poia-einai-i-vasi-ep-67b03d.mp3
+  status: verified
+  example_audio: gia-toys-aitites-pol-c89b0f.mp3
+  example2_audio: gia-tin-apoktisi-kat-888fd7.mp3
 - id: CYP-U06-015
   greek: η πολιτογράφηση (η απόκτηση της κυπριακής υπηκοότητας)
   phonetic_hint: ee poh-lee-toh-GHRAH-fee-see (ee ah-POHK-tee-see tees kee-pree-ah-KEES
@@ -393,8 +421,10 @@ entries:
     διαμονή στην Κυπριακή Δημοκρατία.
   example2_en: The applicant must also have a clean criminal record and stable, legal
     residence in the Republic of Cyprus.
-  audio: null
-  status: pending_tts
+  audio: i-politografisi-i-ap-f32a3a.mp3
+  status: verified
+  example_audio: gia-tin-politografis-74449d.mp3
+  example2_audio: o-aititis-prepei-epi-9e2095.mp3
 - id: CYP-U06-016
   greek: το καθεστώς του επί μακρόν διαμένοντος
   phonetic_hint: toh kah-theh-STOHS too eh-PEE mah-KRON theeah-MEH-nohn-dos
@@ -415,8 +445,10 @@ entries:
     τουλάχιστον 50% στην εξέταση.
   example2_en: Candidates for long-term resident status must achieve at least 50%
     in the examination.
-  audio: null
-  status: pending_tts
+  audio: to-kathestos-toy-epi-92d652.mp3
+  status: verified
+  example_audio: to-kathestos-toy-epi-fba597.mp3
+  example2_audio: oi-ypopsifioi-gia-to-2e81d7.mp3
 - id: CYP-U06-017
   greek: ο Επίτροπος Προστασίας Δεδομένων Προσωπικού Χαρακτήρα
   phonetic_hint: oh eh-PEE-troh-pos proh-stah-SEE-ahs theh-thoh-MEH-non proh-soh-pee-KOO
@@ -437,8 +469,10 @@ entries:
     Δικαιωμάτων του Παιδιού.
   example2_en: In Cyprus, the institution of the Commissioner for the Protection of
     the Rights of the Child also operates.
-  audio: null
-  status: pending_tts
+  audio: o-epitropos-prostasi-41e97b.mp3
+  status: verified
+  example_audio: o-epitropos-prostasi-b6a633.mp3
+  example2_audio: stin-kypro-leitoyrge-f0deaf.mp3
 - id: CYP-U06-018
   greek: το Κυπριακό Πρακτορείο Ειδήσεων (ΚΥΠΕ)
   phonetic_hint: toh kee-pree-ah-KOH prahk-toh-REE-oh ee-THEE-seh-on (KEE-peh)
@@ -457,8 +491,10 @@ entries:
   example2_el: Το ΚΥΠΕ μεταδίδει ειδήσεις στην ελληνική, την αγγλική, την τουρκική
     και την αραβική γλώσσα.
   example2_en: CNA transmits news in Greek, English, Turkish, and Arabic.
-  audio: null
-  status: pending_tts
+  audio: to-kypriako-praktore-f85317.mp3
+  status: verified
+  example_audio: to-kypriako-praktore-da2c4f.mp3
+  example2_audio: to-kype-metadidei-ei-97e2fd.mp3
 - id: CYP-U06-019
   greek: το Γραφείο Τύπου και Πληροφοριών (ΓΤΠ)
   phonetic_hint: toh ghrah-FEE-oh TEE-poo keh plee-roh-foh-ree-ON
@@ -478,8 +514,10 @@ entries:
     της Κύπρου δημοσιεύονται στην ιστοσελίδα του ΓΤΠ.
   example2_en: Extensive information on the history, polity, and culture of Cyprus
     is published on the PIO website.
-  audio: null
-  status: pending_tts
+  audio: to-grafeio-typoy-kai-3036e7.mp3
+  status: verified
+  example_audio: to-grafeio-typoy-kai-854af7.mp3
+  example2_audio: polles-plirofories-g-0578fa.mp3
 - id: CYP-U06-020
   greek: η τριμερής συνεργασία Κύπρου – Ελλάδας – Ισραήλ (και Κύπρου – Ελλάδας – Αιγύπτου)
   phonetic_hint: ee tree-meh-REES see-nehr-ghah-SEE-ah KEE-proo eh-LAH-thahs ee-srah-EEL
@@ -502,8 +540,10 @@ entries:
     του ηλεκτρικού δικτύου της Κύπρου με την Κρήτη και το Ισραήλ.
   example2_en: The Great Sea Interconnector aims to link the electricity grid of Cyprus
     with Crete and Israel.
-  audio: null
-  status: pending_tts
+  audio: i-trimeris-synergasi-f53eff.mp3
+  status: verified
+  example_audio: i-kypriaki-dimokrati-63390b.mp3
+  example2_audio: i-ilektriki-diasynde-dd6799.mp3
 - id: CYP-U06-021
   greek: ο ανθρωπιστικός θαλάσσιος διάδρομος «Αμάλθεια»
   phonetic_hint: oh ahn-throh-pee-stee-KOHS thah-LAH-see-os thee-AH-throh-mos ah-MAHL-thee-ah
@@ -524,8 +564,10 @@ entries:
     κεντρικό ρόλο σε ανθρωπιστικές επιχειρήσεις στην Ανατολική Μεσόγειο.
   example2_en: The Joint Rescue Coordination Centre (JRCC) in Larnaca plays a central
     role in humanitarian operations in the Eastern Mediterranean.
-  audio: null
-  status: pending_tts
+  audio: o-anthropistikos-tha-2078dc.mp3
+  status: verified
+  example_audio: to-schedio-amaltheia-fbe858.mp3
+  example2_audio: to-kentro-syntonismo-1e8c25.mp3
 - id: CYP-U06-022
   greek: η Ζώνη Σένγκεν (Schengen) και η Κύπρος
   phonetic_hint: ee ZOH-nee SEHN-gehn keh ee KEE-pros
@@ -547,8 +589,10 @@ entries:
     ή ταυτοτήτων στα νόμιμα αεροδρόμια και λιμάνια.
   example2_en: To enter the Republic of Cyprus, passport or ID checks are carried
     out at legal airports and ports.
-  audio: null
-  status: pending_tts
+  audio: i-zoni-sengken-schen-41af7c.mp3
+  status: verified
+  example_audio: i-kypros-einai-melos-c82e9a.mp3
+  example2_audio: gia-tin-eisodo-stin--6d62ab.mp3
 - id: CYP-U06-023
   greek: η Κυπριακή Ολυμπιακή Επιτροπή (ΚΟΕ) και η ΚΟΠ
   phonetic_hint: ee kee-pree-ah-KEE oh-leem-byah-KEE eh-pee-troh-PEE (KOH-eh) keh
@@ -571,8 +615,10 @@ entries:
     την Κύπρο στους Ολυμπιακούς Αγώνες.
   example2_en: The Cyprus Olympic Committee (COC) was founded in 1974 and represents
     Cyprus at the Olympic Games.
-  audio: null
-  status: pending_tts
+  audio: i-kypriaki-olympiaki-038341.mp3
+  status: verified
+  example_audio: i-kypriaki-omospondi-91f055.mp3
+  example2_audio: i-kypriaki-olympiaki-9dac28.mp3
 - id: CYP-U06-024
   greek: οι συνδικαλιστικές οργανώσεις στην Κύπρο (ΣΕΚ, ΠΕΟ, ΠΑΣΥΔΥ, ΟΕΛΜΕΚ, ΠΟΕΔ)
   phonetic_hint: ee seen-thee-kah-lee-stee-KEHS or-ghah-NOH-sees steen KEE-proo
@@ -594,8 +640,10 @@ entries:
     Εμπορικό και Βιομηχανικό Επιμελητήριο) και την ΟΕΒ (Ομοσπονδία Εργοδοτών και Βιομηχάνων).
   example2_en: Employers' organizations are represented mainly by CCCI (Cyprus Chamber
     of Commerce and Industry) and OEB (Federation of Employers and Industrialists).
-  audio: null
-  status: pending_tts
+  audio: oi-syndikalistikes-o-8394ba.mp3
+  status: verified
+  example_audio: oi-megalyteres-syndi-becaa2.mp3
+  example2_audio: oi-ergodotikes-organ-54b5f3.mp3
 - id: CYP-U06-025
   greek: ο Κανονισμός της Πράσινης Γραμμής (2004)
   phonetic_hint: oh kah-noh-nee-ZMOHS tees PRAH-see-nees ghrah-MEES
@@ -616,8 +664,10 @@ entries:
     εξωτερικό σύνορο της Κυπριακής Δημοκρατίας.
   example2_en: The Regulation was adopted in 2004 because the Green Line does not
     constitute an external border of the Republic of Cyprus.
-  audio: null
-  status: pending_tts
+  audio: o-kanonismos-tis-pra-e84cfe.mp3
+  status: verified
+  example_audio: o-kanonismos-tis-pra-9c5ff3.mp3
+  example2_audio: o-kanonismos-yiothet-c2e44a.mp3
 - id: CYP-U06-026
   greek: η Πολιτική Άμυνα της Κύπρου
   phonetic_hint: ee poh-lee-tee-KEE AH-mee-nah tees KEE-proo
@@ -638,8 +688,10 @@ entries:
     Άμυνας μέσω της εφαρμογής «SafeCY».
   example2_en: Citizens can locate the nearest Civil Defence shelter through the 'SafeCY'
     mobile application.
-  audio: null
-  status: pending_tts
+  audio: i-politiki-amyna-tis-3b269c.mp3
+  status: verified
+  example_audio: i-dynami-politikis-a-4b28f3.mp3
+  example2_audio: oi-polites-mporoyn-n-897cf3.mp3
 - id: CYP-U06-027
   greek: η Ευρωπαϊκή Κάρτα Ασφάλισης Ασθένειας (ΕΚΑΑ)
   phonetic_hint: ee ev-roh-pah-ee-KEE KAHR-tah ah-sfah-LEE-sees ah-STHEH-nee-ahs
@@ -661,8 +713,10 @@ entries:
     Υγείας.
   example2_en: In Cyprus it is issued free of charge for beneficiaries of the General
     Healthcare System.
-  audio: null
-  status: pending_tts
+  audio: i-eyropaiki-karta-as-03e849.mp3
+  status: verified
+  example_audio: i-eyropaiki-karta-as-70b7d9.mp3
+  example2_audio: stin-kypro-ekdidetai-29eb0e.mp3
 - id: CYP-U06-028
   greek: το Χρηματιστήριο Αξιών Κύπρου (ΧΑΚ)
   phonetic_hint: toh khree-mah-tee-STEE-ree-oh ahk-see-ON KEE-proo (KHAHK)
@@ -682,8 +736,10 @@ entries:
     αρχή για τις επενδυτικές εταιρείες.
   example2_en: The Cyprus Securities and Exchange Commission (CySEC) is the independent
     supervisory authority for investment firms.
-  audio: null
-  status: pending_tts
+  audio: to-chrimatistirio-ax-9a3ea6.mp3
+  status: verified
+  example_audio: to-chrimatistirio-ax-ceb19d.mp3
+  example2_audio: i-epitropi-kefalaiag-a92e89.mp3
 - id: CYP-U06-029
   greek: η Διεθνής Κρατική Έκθεση Κύπρου και το Συνεδριακό Κέντρο «Φιλοξενία»
   phonetic_hint: ee theeh-THNEES krah-tee-KEE EHK-theh-see KEE-proo keh toh see-neh-three-ah-KOH
@@ -704,8 +760,10 @@ entries:
     Ελευθερίας, σχεδιασμένη από τη Ζάχα Χαντίντ.
   example2_en: Also located in Nicosia are the Nicosia Municipal Theatre and Eleftheria
     Square, designed by Zaha Hadid.
-  audio: null
-  status: pending_tts
+  audio: i-diethnis-kratiki-e-a3356b.mp3
+  status: verified
+  example_audio: to-synedriako-kentro-7ee64d.mp3
+  example2_audio: sti-leykosia-vriskon-f3c368.mp3
 - id: CYP-U06-030
   greek: — Πόσες ερωτήσεις περιλαμβάνει η εξέταση πολιτικής και κοινωνικής πραγματικότητας
     της Κύπρου και ποια είναι η διάρκειά της; — 25 ερωτήσεις πολλαπλής επιλογής σε
@@ -728,5 +786,7 @@ entries:
     τις εκατό (100) μονάδες.
   example2_en: Each correct answer is graded with four (4) points, out of a maximum
     of one hundred (100) points.
-  audio: null
-  status: pending_tts
+  audio: poses-erotiseis-peri-c85181.mp3
+  status: verified
+  example_audio: to-exetastiko-dokimi-775c38.mp3
+  example2_audio: kathe-sosti-apantisi-71dcd0.mp3

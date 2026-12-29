@@ -1,0 +1,209 @@
+unit_id: unit-ls-05
+lesson_id: lesson-01
+title: 'Ακρόαση 5: Αριθμοί, Ώρα & Τιμές (Numbers, Times and Prices)'
+description: Catching times, prices, dates, phone numbers and addresses by ear.
+lesson_status: not_started
+lesson_notes: 'How to use: read the question, play the clip twice, answer aloud, then flip.
+
+  Write the number down as you hear it, then check the second play.'
+entries:
+- id: A2-LS05-001
+  greek: Η ώρα είναι τρεις παρά τέταρτο.
+  english: It is quarter to three.
+  notes: παρά = to (before the hour).
+  gender_or_pos: listening · numbers
+  listening_question: What time is it?
+  listening_answer: '2:45.'
+  audio: i-ora-einai-treis-pa-5d3c83.mp3
+  status: verified
+  keg_communicative_function: Catching numerical details
+- id: A2-LS05-002
+  greek: Θα συναντηθούμε στις πέντε και είκοσι.
+  english: We will meet at twenty past five.
+  notes: ''
+  gender_or_pos: listening · numbers
+  listening_question: What time will they meet?
+  listening_answer: '5:20.'
+  audio: tha-synantithoyme-st-906974.mp3
+  status: verified
+  keg_communicative_function: Catching numerical details
+- id: A2-LS05-003
+  greek: Το μάθημα τελειώνει στη μία παρά δέκα.
+  english: The lesson finishes at ten to one.
+  notes: ''
+  gender_or_pos: listening · numbers
+  listening_question: When does the lesson finish?
+  listening_answer: '12:50.'
+  audio: to-mathima-teleionei-ef6cf4.mp3
+  status: verified
+  keg_communicative_function: Catching numerical details
+- id: A2-LS05-004
+  greek: Αυτή η τσάντα κοστίζει σαράντα εφτά ευρώ και πενήντα λεπτά.
+  english: This bag costs forty-seven euros fifty.
+  notes: λεπτό = cent, and also minute.
+  gender_or_pos: listening · numbers
+  listening_question: How much is the bag?
+  listening_answer: €47.50.
+  audio: ayti-i-tsanta-kostiz-ed61ff.mp3
+  status: verified
+  keg_communicative_function: Catching numerical details
+- id: A2-LS05-005
+  greek: Το τηλέφωνό μου είναι ενενήντα εννιά, δεκατέσσερα, εξήντα τρία, είκοσι πέντε.
+  english: My number is ninety-nine, fourteen, sixty-three, twenty-five.
+  notes: ''
+  gender_or_pos: listening · numbers
+  listening_question: Write down the number.
+  listening_answer: 99 14 63 25.
+  audio: to-tilefono-moy-eina-cdeb19.mp3
+  status: verified
+  keg_communicative_function: Catching numerical details
+- id: A2-LS05-006
+  greek: Μένω στην οδό Σολωμού, αριθμός εκατόν δώδεκα.
+  english: I live at number one hundred and twelve, Solomou Street.
+  notes: ''
+  gender_or_pos: listening · numbers
+  listening_question: What is the house number?
+  listening_answer: '112.'
+  audio: meno-stin-odo-solomo-326ec2.mp3
+  status: verified
+  keg_communicative_function: Catching numerical details
+- id: A2-LS05-007
+  greek: Γεννήθηκα στις δεκαεφτά Μαρτίου του χίλια εννιακόσια ενενήντα.
+  english: I was born on the seventeenth of March, nineteen ninety.
+  notes: ''
+  gender_or_pos: listening · numbers
+  listening_question: What is the date of birth?
+  listening_answer: 17 March 1990.
+  audio: gennithika-stis-deka-05ddb2.mp3
+  status: verified
+  keg_communicative_function: Catching numerical details
+- id: A2-LS05-008
+  greek: Το ενοίκιο είναι εξακόσια πενήντα ευρώ τον μήνα, χωρίς τα κοινόχρηστα.
+  english: The rent is six hundred and fifty euros a month, without service charges.
+  notes: κοινόχρηστα = shared building charges.
+  gender_or_pos: listening · numbers
+  listening_question: How much is the rent?
+  listening_answer: €650, service charges extra.
+  audio: to-enoikio-einai-exa-56cd19.mp3
+  status: verified
+  keg_communicative_function: Catching numerical details
+- id: A2-LS05-009
+  greek: Το κατάστημα ανοίγει στις οχτώ και μισή και κλείνει στις δυόμισι.
+  english: The shop opens at half past eight and closes at half past two.
+  notes: δυόμισι = half past two.
+  gender_or_pos: listening · numbers
+  listening_question: When does the shop close?
+  listening_answer: '2:30.'
+  audio: to-katastima-anoigei-6a5726.mp3
+  status: verified
+  keg_communicative_function: Catching numerical details
+- id: A2-LS05-010
+  greek: Η πτήση μας είναι στις έξι και πέντε το πρωί.
+  english: Our flight is at five past six in the morning.
+  notes: ''
+  gender_or_pos: listening · numbers
+  listening_question: What time is the flight?
+  listening_answer: 6:05 a.m.
+  audio: i-ptisi-mas-einai-st-81e378.mp3
+  status: verified
+  keg_communicative_function: Catching numerical details
+- id: A2-LS05-011
+  greek: Θα λείψω από τις τρεις ως τις δεκατρείς Αυγούστου.
+  english: I'll be away from the third to the thirteenth of August.
+  notes: Do not confuse τρεις and δεκατρείς.
+  gender_or_pos: listening · numbers
+  listening_question: Until which date?
+  listening_answer: 13 August.
+  audio: tha-leipso-apo-tis-t-3c1bdd.mp3
+  status: verified
+  keg_communicative_function: Catching numerical details
+- id: A2-LS05-012
+  greek: Είμαστε δεκαπέντε άτομα και όχι πενήντα.
+  english: We are fifteen people, not fifty.
+  notes: δεκαπέντε vs πενήντα.
+  gender_or_pos: listening · numbers
+  listening_question: How many people?
+  listening_answer: '15.'
+  audio: eimaste-dekapente-at-c29d21.mp3
+  status: verified
+  keg_communicative_function: Catching numerical details
+- id: A2-LS05-013
+  greek: Το λεωφορείο για το αεροδρόμιο είναι το τετρακόσια δεκαοχτώ.
+  english: The airport bus is the four hundred and eighteen.
+  notes: ''
+  gender_or_pos: listening · numbers
+  listening_question: Which bus goes to the airport?
+  listening_answer: '418.'
+  audio: to-leoforeio-gia-to--b704af.mp3
+  status: verified
+  keg_communicative_function: Catching numerical details
+- id: A2-LS05-014
+  greek: Τα εισιτήρια κάνουν δώδεκα ευρώ για τους μεγάλους και έξι για τα παιδιά.
+  english: Tickets are twelve euros for adults and six for children.
+  notes: ''
+  gender_or_pos: listening · numbers
+  listening_question: What do two adults and one child pay?
+  listening_answer: €30.
+  audio: ta-eisitiria-kanoyn--5eeac9.mp3
+  status: verified
+  keg_communicative_function: Catching numerical details
+- id: A2-LS05-015
+  greek: Ο κωδικός της πόρτας είναι εφτά, δύο, μηδέν, εννιά.
+  english: The door code is seven, two, zero, nine.
+  notes: μηδέν = zero.
+  gender_or_pos: listening · numbers
+  listening_question: What is the door code?
+  listening_answer: '7209.'
+  audio: o-kodikos-tis-portas-e69b0a.mp3
+  status: verified
+  keg_communicative_function: Catching numerical details
+- id: A2-LS05-016
+  greek: Η θερμοκρασία σήμερα στη Λεμεσό είναι τριάντα εννέα βαθμοί.
+  english: The temperature in Limassol today is thirty-nine degrees.
+  notes: ''
+  gender_or_pos: listening · numbers
+  listening_question: What is the temperature?
+  listening_answer: 39 degrees.
+  audio: i-thermokrasia-simer-3ca6b3.mp3
+  status: verified
+  keg_communicative_function: Catching numerical details
+- id: A2-LS05-017
+  greek: Το διαμέρισμα είναι ογδόντα πέντε τετραγωνικά στον τέταρτο όροφο.
+  english: The flat is eighty-five square metres on the fourth floor.
+  notes: ''
+  gender_or_pos: listening · numbers
+  listening_question: Which floor is the flat on?
+  listening_answer: The fourth.
+  audio: to-diamerisma-einai--b35c32.mp3
+  status: verified
+  keg_communicative_function: Catching numerical details
+- id: A2-LS05-018
+  greek: Η προσφορά ισχύει μέχρι τις τριάντα Νοεμβρίου.
+  english: The offer is valid until the thirtieth of November.
+  notes: ισχύει = is valid.
+  gender_or_pos: listening · numbers
+  listening_question: When does the offer end?
+  listening_answer: 30 November.
+  audio: i-prosfora-ischyei-m-cf2db4.mp3
+  status: verified
+  keg_communicative_function: Catching numerical details
+- id: A2-LS05-019
+  greek: Θέλω διακόσια γραμμάρια φέτα και ένα κιλό πορτοκάλια.
+  english: I want two hundred grams of feta and a kilo of oranges.
+  notes: ''
+  gender_or_pos: listening · numbers
+  listening_question: How much feta?
+  listening_answer: 200 grams.
+  audio: thelo-diakosia-gramm-efae00.mp3
+  status: verified
+  keg_communicative_function: Catching numerical details
+- id: A2-LS05-020
+  greek: Το τρένο κάνει τέσσερις ώρες και σαράντα πέντε λεπτά.
+  english: The train takes four hours and forty-five minutes.
+  notes: ''
+  gender_or_pos: listening · numbers
+  listening_question: How long is the journey?
+  listening_answer: 4 hours 45 minutes.
+  audio: to-treno-kanei-tesse-e496c7.mp3
+  status: verified
+  keg_communicative_function: Catching numerical details

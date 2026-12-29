@@ -1,0 +1,265 @@
+unit_id: unit-ls-04
+lesson_id: lesson-01
+title: 'Ακρόαση 4: Διάλογοι στην Καθημερινότητα (Everyday Dialogues)'
+description: Two-person exchanges in shops, cafés, surgeries and offices.
+lesson_status: not_started
+lesson_notes: 'How to use: read the question, play the clip twice, answer aloud, then flip.
+
+  Listen for: where the speakers are and what is decided at the end.'
+entries:
+- id: A2-LS04-001
+  greek: '– Τι θα πάρετε;
+
+    – Έναν φραπέ μέτριο και ένα νερό, παρακαλώ.'
+  english: What will you have? / A medium-sweet frappé and a water, please.
+  notes: μέτριο = medium sweet.
+  gender_or_pos: listening · dialogue
+  listening_question: Where is this conversation?
+  listening_answer: In a café.
+  audio: ti-tha-parete-enan-f-17edcf.mp3
+  status: verified
+  keg_communicative_function: Following short transactional conversations
+- id: A2-LS04-002
+  greek: '– Πόσο κάνουν οι ντομάτες;
+
+    – Δύο ευρώ το κιλό.
+
+    – Δώστε μου μισό κιλό.'
+  english: How much are the tomatoes? / Two euros a kilo. / Give me half a kilo.
+  notes: μισό κιλό = half a kilo.
+  gender_or_pos: listening · dialogue
+  listening_question: How much will the customer pay?
+  listening_answer: 1 euro.
+  audio: poso-kanoyn-oi-ntoma-2644df.mp3
+  status: verified
+  keg_communicative_function: Following short transactional conversations
+- id: A2-LS04-003
+  greek: '– Μπορώ να δοκιμάσω αυτό το παντελόνι;
+
+    – Βεβαίως, τα δοκιμαστήρια είναι στο βάθος δεξιά.'
+  english: May I try on these trousers? / Of course, the fitting rooms are at the back on the right.
+  notes: δοκιμαστήριο = fitting room.
+  gender_or_pos: listening · dialogue
+  listening_question: Where are the fitting rooms?
+  listening_answer: At the back, on the right.
+  audio: mporo-na-dokimaso-ay-b06d65.mp3
+  status: verified
+  keg_communicative_function: Following short transactional conversations
+- id: A2-LS04-004
+  greek: '– Πού πονάτε;
+
+    – Στον λαιμό, και έχω και λίγο πυρετό.'
+  english: Where does it hurt? / My throat, and I also have a slight fever.
+  notes: πυρετός = fever.
+  gender_or_pos: listening · dialogue
+  listening_question: What are the symptoms?
+  listening_answer: Sore throat and a slight fever.
+  audio: poy-ponate-ston-laim-093afd.mp3
+  status: verified
+  keg_communicative_function: Following short transactional conversations
+- id: A2-LS04-005
+  greek: '– Θα ήθελα ένα εισιτήριο για την Πάτρα.
+
+    – Απλό ή με επιστροφή;
+
+    – Με επιστροφή.'
+  english: I'd like a ticket to Patras. / Single or return? / Return.
+  notes: με επιστροφή = return.
+  gender_or_pos: listening · dialogue
+  listening_question: What kind of ticket?
+  listening_answer: A return.
+  audio: tha-ithela-ena-eisit-f99e23.mp3
+  status: verified
+  keg_communicative_function: Following short transactional conversations
+- id: A2-LS04-006
+  greek: '– Συγγνώμη, πού είναι η τράπεζα;
+
+    – Θα πάτε ευθεία και θα στρίψετε αριστερά στο φανάρι.'
+  english: Excuse me, where is the bank? / Go straight on and turn left at the lights.
+  notes: φανάρι = traffic light.
+  gender_or_pos: listening · dialogue
+  listening_question: Which way do you turn at the lights?
+  listening_answer: Left.
+  audio: syggnomi-poy-einai-i-3924a2.mp3
+  status: verified
+  keg_communicative_function: Following short transactional conversations
+- id: A2-LS04-007
+  greek: '– Θέλετε σακούλα;
+
+    – Όχι, ευχαριστώ, έχω τη δική μου.'
+  english: Would you like a bag? / No, thank you, I have my own.
+  notes: σακούλα = carrier bag.
+  gender_or_pos: listening · dialogue
+  listening_question: Why does the customer refuse a bag?
+  listening_answer: They have their own.
+  audio: thelete-sakoyla-ochi-aa1482.mp3
+  status: verified
+  keg_communicative_function: Following short transactional conversations
+- id: A2-LS04-008
+  greek: '– Έχετε δωμάτιο για απόψε;
+
+    – Μόνο ένα δίκλινο, εβδομήντα ευρώ με πρωινό.'
+  english: Do you have a room for tonight? / Only a double, seventy euros with breakfast.
+  notes: δίκλινο = double room.
+  gender_or_pos: listening · dialogue
+  listening_question: What is included in the price?
+  listening_answer: Breakfast.
+  audio: echete-domatio-gia-a-261894.mp3
+  status: verified
+  keg_communicative_function: Following short transactional conversations
+- id: A2-LS04-009
+  greek: '– Τι ώρα αρχίζει η ταινία;
+
+    – Στις δέκα και τέταρτο.
+
+    – Ωραία, δύο εισιτήρια.'
+  english: What time does the film start? / At quarter past ten. / Great, two tickets.
+  notes: ''
+  gender_or_pos: listening · dialogue
+  listening_question: What time does the film start?
+  listening_answer: '10:15.'
+  audio: ti-ora-archizei-i-ta-10e54f.mp3
+  status: verified
+  keg_communicative_function: Following short transactional conversations
+- id: A2-LS04-010
+  greek: '– Αυτά τα παπούτσια μου είναι μικρά.
+
+    – Μήπως θέλετε ένα νούμερο μεγαλύτερο;'
+  english: These shoes are too small for me. / Would you like one size bigger?
+  notes: νούμερο = size.
+  gender_or_pos: listening · dialogue
+  listening_question: What is the problem?
+  listening_answer: The shoes are too small.
+  audio: ayta-ta-papoytsia-mo-425ecf.mp3
+  status: verified
+  keg_communicative_function: Following short transactional conversations
+- id: A2-LS04-011
+  greek: '– Θα πληρώσετε με κάρτα ή μετρητά;
+
+    – Με κάρτα, αν γίνεται.'
+  english: Will you pay by card or cash? / By card, if possible.
+  notes: μετρητά = cash.
+  gender_or_pos: listening · dialogue
+  listening_question: How does the customer pay?
+  listening_answer: By card.
+  audio: tha-plirosete-me-kar-4080b2.mp3
+  status: verified
+  keg_communicative_function: Following short transactional conversations
+- id: A2-LS04-012
+  greek: '– Θέλω να στείλω αυτό το γράμμα στην Κύπρο.
+
+    – Θα κοστίσει δύο ευρώ.'
+  english: I want to send this letter to Cyprus. / It will cost two euros.
+  notes: ''
+  gender_or_pos: listening · dialogue
+  listening_question: Where is the letter going?
+  listening_answer: To Cyprus.
+  audio: thelo-na-steilo-ayto-20bd2e.mp3
+  status: verified
+  keg_communicative_function: Following short transactional conversations
+- id: A2-LS04-013
+  greek: '– Ο λογαριασμός, παρακαλώ.
+
+    – Αμέσως. Είναι τριάντα δύο ευρώ.'
+  english: The bill, please. / Right away. It's thirty-two euros.
+  notes: ''
+  gender_or_pos: listening · dialogue
+  listening_question: How much is the bill?
+  listening_answer: 32 euros.
+  audio: o-logariasmos-paraka-4c1287.mp3
+  status: verified
+  keg_communicative_function: Following short transactional conversations
+- id: A2-LS04-014
+  greek: '– Πότε μπορώ να δω τον γιατρό;
+
+    – Έχουμε κενό την Τετάρτη το πρωί.
+
+    – Δυστυχώς δουλεύω.
+
+    – Τότε την Πέμπτη το απόγευμα.'
+  english: When can I see the doctor? / We have a slot on Wednesday morning. / Unfortunately I'm working.
+    / Then Thursday afternoon.
+  notes: κενό = free slot.
+  gender_or_pos: listening · dialogue
+  listening_question: When will the patient probably go?
+  listening_answer: Thursday afternoon.
+  audio: pote-mporo-na-do-ton-035a8f.mp3
+  status: verified
+  keg_communicative_function: Following short transactional conversations
+- id: A2-LS04-015
+  greek: '– Πόσο συχνά περνάει το λεωφορείο;
+
+    – Κάθε είκοσι λεπτά.'
+  english: How often does the bus come? / Every twenty minutes.
+  notes: ''
+  gender_or_pos: listening · dialogue
+  listening_question: How often does the bus run?
+  listening_answer: Every 20 minutes.
+  audio: poso-sychna-pernaei--474385.mp3
+  status: verified
+  keg_communicative_function: Following short transactional conversations
+- id: A2-LS04-016
+  greek: '– Έχετε αυτή την μπλούζα σε άλλο χρώμα;
+
+    – Την έχουμε σε κόκκινο και σε πράσινο.'
+  english: Do you have this top in another colour? / We have it in red and green.
+  notes: ''
+  gender_or_pos: listening · dialogue
+  listening_question: Which colours are available?
+  listening_answer: Red and green.
+  audio: echete-ayti-tin-mplo-7ea97f.mp3
+  status: verified
+  keg_communicative_function: Following short transactional conversations
+- id: A2-LS04-017
+  greek: '– Θα ήθελα να ανοίξω έναν λογαριασμό.
+
+    – Χρειάζομαι την ταυτότητά σας και έναν λογαριασμό ρεύματος.'
+  english: I'd like to open an account. / I need your ID and an electricity bill.
+  notes: ''
+  gender_or_pos: listening · dialogue
+  listening_question: Which two documents are needed?
+  listening_answer: ID and an electricity bill.
+  audio: tha-ithela-na-anoixo-00f3d8.mp3
+  status: verified
+  keg_communicative_function: Following short transactional conversations
+- id: A2-LS04-018
+  greek: '– Πάμε για μπάνιο την Κυριακή;
+
+    – Πολύ θα ήθελα, αλλά έχω τη μητέρα μου για φαγητό.'
+  english: Shall we go swimming on Sunday? / I'd love to, but I have my mother over for a meal.
+  notes: μπάνιο = a swim.
+  gender_or_pos: listening · dialogue
+  listening_question: Does the second speaker accept?
+  listening_answer: No, their mother is coming to eat.
+  audio: pame-gia-mpanio-tin--dc55eb.mp3
+  status: verified
+  keg_communicative_function: Following short transactional conversations
+- id: A2-LS04-019
+  greek: '– Το ίντερνετ δεν λειτουργεί από το πρωί.
+
+    – Θα στείλουμε έναν τεχνικό αύριο.'
+  english: The internet hasn't worked since this morning. / We'll send a technician tomorrow.
+  notes: ''
+  gender_or_pos: listening · dialogue
+  listening_question: What will the company do?
+  listening_answer: Send a technician tomorrow.
+  audio: to-internet-den-leit-f208ba.mp3
+  status: verified
+  keg_communicative_function: Following short transactional conversations
+- id: A2-LS04-020
+  greek: '– Τι δουλειά κάνεις τώρα;
+
+    – Δουλεύω σε ένα ξενοδοχείο στη ρεσεψιόν.
+
+    – Σου αρέσει;
+
+    – Ναι, αλλά τα ωράρια είναι δύσκολα.'
+  english: What work do you do now? / I work on reception at a hotel. / Do you like it? / Yes, but the
+    hours are hard.
+  notes: ωράριο = working hours.
+  gender_or_pos: listening · dialogue
+  listening_question: What does the second speaker dislike?
+  listening_answer: The working hours.
+  audio: ti-doyleia-kaneis-to-fd9c9a.mp3
+  status: verified
+  keg_communicative_function: Following short transactional conversations

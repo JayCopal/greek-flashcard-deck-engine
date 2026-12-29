@@ -1,0 +1,209 @@
+unit_id: unit-ls-02
+lesson_id: lesson-01
+title: 'Ακρόαση 2: Καιρός & Ραδιόφωνο (Weather and Radio)'
+description: Weather forecasts, radio adverts and short radio notices.
+lesson_status: not_started
+lesson_notes: 'How to use: read the question, play the clip twice, answer aloud, then flip.
+
+  Listen for: the day, the place, the temperature and the advice.'
+entries:
+- id: A2-LS02-001
+  greek: Αύριο στην Αθήνα θα έχει ήλιο και η θερμοκρασία θα φτάσει τους τριάντα βαθμούς.
+  english: Tomorrow in Athens it will be sunny and the temperature will reach thirty degrees.
+  notes: βαθμοί = degrees.
+  gender_or_pos: listening · radio
+  listening_question: What will the weather be like in Athens?
+  listening_answer: Sunny, up to 30 degrees.
+  audio: ayrio-stin-athina-th-94015e.mp3
+  status: verified
+  keg_communicative_function: Understanding forecasts and radio adverts
+- id: A2-LS02-002
+  greek: Το Σάββατο θα βρέχει όλη μέρα στη βόρεια Ελλάδα.
+  english: On Saturday it will rain all day in northern Greece.
+  notes: βόρειος = northern.
+  gender_or_pos: listening · radio
+  listening_question: Where will it rain?
+  listening_answer: In northern Greece.
+  audio: to-savvato-tha-vrech-619c5c.mp3
+  status: verified
+  keg_communicative_function: Understanding forecasts and radio adverts
+- id: A2-LS02-003
+  greek: Στα βουνά θα χιονίσει από το απόγευμα. Πάρτε αλυσίδες μαζί σας.
+  english: It will snow in the mountains from the afternoon. Take chains with you.
+  notes: αλυσίδες = chains.
+  gender_or_pos: listening · radio
+  listening_question: What should drivers take?
+  listening_answer: Snow chains.
+  audio: sta-voyna-tha-chioni-d7ada7.mp3
+  status: verified
+  keg_communicative_function: Understanding forecasts and radio adverts
+- id: A2-LS02-004
+  greek: Σήμερα ο καιρός θα είναι συννεφιασμένος, αλλά δεν θα βρέξει.
+  english: Today the weather will be cloudy, but it will not rain.
+  notes: ''
+  gender_or_pos: listening · radio
+  listening_question: Will it rain today?
+  listening_answer: No, it will only be cloudy.
+  audio: simera-o-kairos-tha--652d87.mp3
+  status: verified
+  keg_communicative_function: Understanding forecasts and radio adverts
+- id: A2-LS02-005
+  greek: Στο Αιγαίο οι άνεμοι θα είναι πολύ δυνατοί, έως οχτώ μποφόρ.
+  english: In the Aegean the winds will be very strong, up to eight Beaufort.
+  notes: μποφόρ = Beaufort scale.
+  gender_or_pos: listening · radio
+  listening_question: How strong will the wind be?
+  listening_answer: Up to 8 Beaufort.
+  audio: sto-aigaio-oi-anemoi-f7c7d9.mp3
+  status: verified
+  keg_communicative_function: Understanding forecasts and radio adverts
+- id: A2-LS02-006
+  greek: Ζέστη αναμένεται όλη την εβδομάδα. Πίνετε πολύ νερό και αποφεύγετε τον ήλιο το μεσημέρι.
+  english: Heat is expected all week. Drink plenty of water and avoid the sun at midday.
+  notes: αποφεύγω = to avoid.
+  gender_or_pos: listening · radio
+  listening_question: When should you avoid the sun?
+  listening_answer: At midday.
+  audio: zesti-anamenetai-oli-ae81b4.mp3
+  status: verified
+  keg_communicative_function: Understanding forecasts and radio adverts
+- id: A2-LS02-007
+  greek: Το βράδυ η θερμοκρασία θα πέσει στους πέντε βαθμούς. Ντυθείτε ζεστά.
+  english: At night the temperature will drop to five degrees. Dress warmly.
+  notes: ''
+  gender_or_pos: listening · radio
+  listening_question: What is the advice?
+  listening_answer: Dress warmly.
+  audio: to-vrady-i-thermokra-4e2ad6.mp3
+  status: verified
+  keg_communicative_function: Understanding forecasts and radio adverts
+- id: A2-LS02-008
+  greek: Την Κυριακή ο καιρός θα βελτιωθεί και θα βγει ο ήλιος.
+  english: On Sunday the weather will improve and the sun will come out.
+  notes: βελτιώνομαι = to improve.
+  gender_or_pos: listening · radio
+  listening_question: What happens on Sunday?
+  listening_answer: The weather improves and it is sunny.
+  audio: tin-kyriaki-o-kairos-c4c7bc.mp3
+  status: verified
+  keg_communicative_function: Understanding forecasts and radio adverts
+- id: A2-LS02-009
+  greek: Καινούρια πιτσαρία στη γειτονιά σας! Κάθε Τρίτη, δύο πίτσες στην τιμή της μίας.
+  english: A new pizzeria in your neighbourhood! Every Tuesday, two pizzas for the price of one.
+  notes: τιμή = price.
+  gender_or_pos: listening · radio
+  listening_question: What is the Tuesday offer?
+  listening_answer: Two pizzas for the price of one.
+  audio: kainoyria-pitsaria-s-1d609c.mp3
+  status: verified
+  keg_communicative_function: Understanding forecasts and radio adverts
+- id: A2-LS02-010
+  greek: Θέλετε να μάθετε αγγλικά; Τα μαθήματα στο κέντρο μας αρχίζουν την πρώτη Οκτωβρίου.
+  english: Do you want to learn English? Lessons at our centre start on the first of October.
+  notes: ''
+  gender_or_pos: listening · radio
+  listening_question: When do lessons start?
+  listening_answer: 1 October.
+  audio: thelete-na-mathete-a-11b693.mp3
+  status: verified
+  keg_communicative_function: Understanding forecasts and radio adverts
+- id: A2-LS02-011
+  greek: Μόνο αυτή την εβδομάδα, όλα τα κινητά με τριάντα τοις εκατό έκπτωση.
+  english: This week only, all mobile phones thirty percent off.
+  notes: ''
+  gender_or_pos: listening · radio
+  listening_question: How long does the offer last?
+  listening_answer: Only this week.
+  audio: mono-ayti-tin-evdoma-28ccd3.mp3
+  status: verified
+  keg_communicative_function: Understanding forecasts and radio adverts
+- id: A2-LS02-012
+  greek: Το φαρμακείο μας είναι ανοιχτό και τις Κυριακές, απέναντι από τον σταθμό.
+  english: Our pharmacy is also open on Sundays, opposite the station.
+  notes: απέναντι από = opposite.
+  gender_or_pos: listening · radio
+  listening_question: Where is the pharmacy?
+  listening_answer: Opposite the station.
+  audio: to-farmakeio-mas-ein-dec84e.mp3
+  status: verified
+  keg_communicative_function: Understanding forecasts and radio adverts
+- id: A2-LS02-013
+  greek: Ζητείται σερβιτόρος για τα βράδια. Τηλεφωνήστε μετά τις πέντε.
+  english: Waiter wanted for evenings. Call after five.
+  notes: ζητείται = wanted.
+  gender_or_pos: listening · radio
+  listening_question: What job is advertised?
+  listening_answer: An evening waiter.
+  audio: ziteitai-servitoros--37789c.mp3
+  status: verified
+  keg_communicative_function: Understanding forecasts and radio adverts
+- id: A2-LS02-014
+  greek: Ενοικιάζεται διαμέρισμα με δύο υπνοδωμάτια κοντά στη θάλασσα, πεντακόσια ευρώ τον μήνα.
+  english: Two-bedroom flat to let near the sea, five hundred euros a month.
+  notes: ενοικιάζεται = to let.
+  gender_or_pos: listening · radio
+  listening_question: How much is the rent?
+  listening_answer: 500 euros a month.
+  audio: enoikiazetai-diameri-d4aef2.mp3
+  status: verified
+  keg_communicative_function: Understanding forecasts and radio adverts
+- id: A2-LS02-015
+  greek: Το φεστιβάλ μουσικής θα γίνει στο πάρκο και η είσοδος είναι ελεύθερη.
+  english: The music festival will take place in the park and entry is free.
+  notes: ελεύθερη είσοδος = free entry.
+  gender_or_pos: listening · radio
+  listening_question: How much does entry cost?
+  listening_answer: Nothing, it is free.
+  audio: to-festival-moysikis-49956d.mp3
+  status: verified
+  keg_communicative_function: Understanding forecasts and radio adverts
+- id: A2-LS02-016
+  greek: Στην εθνική οδό έχει πολλή κίνηση λόγω ατυχήματος. Προτιμήστε άλλο δρόμο.
+  english: There is heavy traffic on the national road because of an accident. Choose another road.
+  notes: κίνηση = traffic.
+  gender_or_pos: listening · radio
+  listening_question: Why is there traffic?
+  listening_answer: Because of an accident.
+  audio: stin-ethniki-odo-ech-ca4eff.mp3
+  status: verified
+  keg_communicative_function: Understanding forecasts and radio adverts
+- id: A2-LS02-017
+  greek: Ο δήμος μας ζητάει εθελοντές για να καθαρίσουμε την παραλία το Σάββατο το πρωί.
+  english: Our municipality is asking for volunteers to clean the beach on Saturday morning.
+  notes: εθελοντής = volunteer.
+  gender_or_pos: listening · radio
+  listening_question: What will the volunteers do?
+  listening_answer: Clean the beach.
+  audio: o-dimos-mas-zitaei-e-350faa.mp3
+  status: verified
+  keg_communicative_function: Understanding forecasts and radio adverts
+- id: A2-LS02-018
+  greek: Απόψε στις εννιά, στο κανάλι ένα, μην χάσετε τον τελικό του μπάσκετ.
+  english: Tonight at nine, on channel one, don't miss the basketball final.
+  notes: τελικός = final.
+  gender_or_pos: listening · radio
+  listening_question: What is on tonight at nine?
+  listening_answer: The basketball final.
+  audio: apopse-stis-ennia-st-7dd003.mp3
+  status: verified
+  keg_communicative_function: Understanding forecasts and radio adverts
+- id: A2-LS02-019
+  greek: Την Πέμπτη το πρωί θα έχει ομίχλη. Οδηγείτε αργά και με προσοχή.
+  english: On Thursday morning there will be fog. Drive slowly and carefully.
+  notes: ομίχλη = fog.
+  gender_or_pos: listening · radio
+  listening_question: What should drivers do?
+  listening_answer: Drive slowly and carefully.
+  audio: tin-pempti-to-proi-t-149d5a.mp3
+  status: verified
+  keg_communicative_function: Understanding forecasts and radio adverts
+- id: A2-LS02-020
+  greek: Δωρεάν παγωτό για τα παιδιά με κάθε οικογενειακό γεύμα, μόνο το Σαββατοκύριακο.
+  english: Free ice cream for children with every family meal, weekends only.
+  notes: δωρεάν = free of charge.
+  gender_or_pos: listening · radio
+  listening_question: When do children get free ice cream?
+  listening_answer: At weekends, with a family meal.
+  audio: dorean-pagoto-gia-ta-355c04.mp3
+  status: verified
+  keg_communicative_function: Understanding forecasts and radio adverts

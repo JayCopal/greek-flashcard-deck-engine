@@ -1,0 +1,264 @@
+unit_id: unit-b1-10
+lesson_id: lesson-01
+title: 'Β1 Ακρόαση 10: Υπηρεσίες & Συζητήσεις (Services and Discussions)'
+description: Two-person conversations at public services, work and home.
+lesson_status: not_started
+lesson_notes: 'How to use: read the question, play the clip twice, answer aloud, then flip.
+
+  Listen for what is missing, what is decided and who disagrees.'
+entries:
+- id: B1-U10-001
+  greek: '– Ήρθα να υποβάλω την αίτησή μου.
+
+    – Λείπει το πιστοποιητικό γέννησης. Πρέπει να είναι μεταφρασμένο.'
+  english: I've come to submit my application. / The birth certificate is missing. It must be translated.
+  notes: ''
+  gender_or_pos: listening · dialogue
+  listening_question: What is missing?
+  listening_answer: A translated birth certificate.
+  audio: irtha-na-ypovalo-tin-75a202.mp3
+  status: verified
+  keg_communicative_function: Following longer two-person conversations
+- id: B1-U10-002
+  greek: '– Πότε θα έχω απάντηση για την άδεια διαμονής;
+
+    – Συνήθως χρειάζονται τρεις μήνες, αλλά θα σας ειδοποιήσουμε.'
+  english: When will I get an answer about the residence permit? / It usually takes three months, but
+    we'll notify you.
+  notes: ''
+  gender_or_pos: listening · dialogue
+  listening_question: How long does it usually take?
+  listening_answer: Three months.
+  audio: pote-tha-echo-apanti-2d09b8.mp3
+  status: verified
+  keg_communicative_function: Following longer two-person conversations
+- id: B1-U10-003
+  greek: '– Μπορώ να πληρώσω το τέλος με κάρτα;
+
+    – Ναι, ή και ηλεκτρονικά, μέσω της ιστοσελίδας.'
+  english: Can I pay the fee by card? / Yes, or online through the website.
+  notes: μέσω = through.
+  gender_or_pos: listening · dialogue
+  listening_question: How can the fee be paid?
+  listening_answer: By card or online.
+  audio: mporo-na-pliroso-to--f6d078.mp3
+  status: verified
+  keg_communicative_function: Following longer two-person conversations
+- id: B1-U10-004
+  greek: '– Σκέφτομαι να κάνω αίτηση για πολιτογράφηση.
+
+    – Έχεις το πιστοποιητικό ελληνικών;
+
+    – Όχι ακόμα, θα δώσω εξετάσεις τον Μάιο.'
+  english: I'm thinking of applying for naturalisation. / Do you have the Greek certificate? / Not yet,
+    I'm taking the exam in May.
+  notes: δίνω εξετάσεις = sit an exam.
+  gender_or_pos: listening · dialogue
+  listening_question: What is the first speaker still missing?
+  listening_answer: The Greek language certificate.
+  audio: skeftomai-na-kano-ai-6fe787.mp3
+  status: verified
+  keg_communicative_function: Following longer two-person conversations
+- id: B1-U10-005
+  greek: '– Γιατί θέλετε να αλλάξετε δουλειά;
+
+    – Η τωρινή μου θέση είναι καλή, αλλά δεν έχει προοπτικές.'
+  english: Why do you want to change jobs? / My current post is good, but it has no prospects.
+  notes: προοπτικές = prospects.
+  gender_or_pos: listening · dialogue
+  listening_question: Why does the candidate want to leave?
+  listening_answer: No prospects.
+  audio: giati-thelete-na-all-f91b6d.mp3
+  status: verified
+  keg_communicative_function: Following longer two-person conversations
+- id: B1-U10-006
+  greek: '– Θα μπορούσα να πάρω άδεια την επόμενη εβδομάδα;
+
+    – Δύσκολα, έχουμε πολλή δουλειά. Τι θα λέγατε για τη μεθεπόμενη;'
+  english: Could I take leave next week? / That's difficult, we're very busy. How about the week after?
+  notes: μεθεπόμενη = the one after next.
+  gender_or_pos: listening · dialogue
+  listening_question: What does the manager suggest?
+  listening_answer: Taking leave the week after next.
+  audio: tha-mporoysa-na-paro-e4ff04.mp3
+  status: verified
+  keg_communicative_function: Following longer two-person conversations
+- id: B1-U10-007
+  greek: '– Ο θερμοσίφωνας χάλασε ξανά.
+
+    – Λυπάμαι. Θα στείλω υδραυλικό σήμερα και θα πληρώσω εγώ.'
+  english: The water heater has broken again. / I'm sorry. I'll send a plumber today and I'll pay.
+  notes: υδραυλικός = plumber.
+  gender_or_pos: listening · dialogue
+  listening_question: Who will pay for the repair?
+  listening_answer: The landlord.
+  audio: o-thermosifonas-chal-672e6a.mp3
+  status: verified
+  keg_communicative_function: Following longer two-person conversations
+- id: B1-U10-008
+  greek: '– Νομίζω ότι η τηλεργασία είναι ιδανική.
+
+    – Διαφωνώ. Εγώ νιώθω απομονωμένος όταν δουλεύω από το σπίτι.'
+  english: I think remote working is ideal. / I disagree. I feel isolated when I work from home.
+  notes: απομονωμένος = isolated.
+  gender_or_pos: listening · dialogue
+  listening_question: Why does the second speaker disagree?
+  listening_answer: They feel isolated at home.
+  audio: nomizo-oti-i-tilerga-24aae8.mp3
+  status: verified
+  keg_communicative_function: Following longer two-person conversations
+- id: B1-U10-009
+  greek: '– Γιατρέ, μπορώ να ξαναρχίσω το τρέξιμο;
+
+    – Καλύτερα να περιμένετε δύο εβδομάδες και να ξεκινήσετε με περπάτημα.'
+  english: Doctor, can I start running again? / You'd better wait two weeks and start with walking.
+  notes: ''
+  gender_or_pos: listening · dialogue
+  listening_question: What should the patient do first?
+  listening_answer: Wait two weeks, then walk.
+  audio: giatre-mporo-na-xana-4ebfb1.mp3
+  status: verified
+  keg_communicative_function: Following longer two-person conversations
+- id: B1-U10-010
+  greek: '– Πώς τα πάει ο γιος μου στο σχολείο;
+
+    – Πολύ καλά στα μαθηματικά, όμως χρειάζεται βοήθεια στην ορθογραφία.'
+  english: How is my son doing at school? / Very well in maths, but he needs help with spelling.
+  notes: ''
+  gender_or_pos: listening · dialogue
+  listening_question: What does the child need help with?
+  listening_answer: Spelling.
+  audio: pos-ta-paei-o-gios-m-e2113a.mp3
+  status: verified
+  keg_communicative_function: Following longer two-person conversations
+- id: B1-U10-011
+  greek: '– Θα ήθελα να επιστρέψω αυτό το πλυντήριο.
+
+    – Έχετε την απόδειξη;
+
+    – Την έχασα, αλλά πλήρωσα με κάρτα.'
+  english: I'd like to return this washing machine. / Do you have the receipt? / I lost it, but I paid
+    by card.
+  notes: ''
+  gender_or_pos: listening · dialogue
+  listening_question: What proof can the customer offer?
+  listening_answer: The card payment.
+  audio: tha-ithela-na-epistr-200cea.mp3
+  status: verified
+  keg_communicative_function: Following longer two-person conversations
+- id: B1-U10-012
+  greek: '– Θα πάμε με το αυτοκίνητο στη Λεμεσό;
+
+    – Όχι, θα δυσκολευτούμε να παρκάρουμε. Ας πάρουμε το λεωφορείο.'
+  english: Shall we drive to Limassol? / No, we'll struggle to park. Let's take the bus.
+  notes: ''
+  gender_or_pos: listening · dialogue
+  listening_question: Why do they choose the bus?
+  listening_answer: Parking is difficult.
+  audio: tha-pame-me-to-aytok-390b35.mp3
+  status: verified
+  keg_communicative_function: Following longer two-person conversations
+- id: B1-U10-013
+  greek: '– Έμαθες ότι ο Αντρέας παραιτήθηκε;
+
+    – Σοβαρά; Νόμιζα ότι είχε πάρει προαγωγή.'
+  english: Did you hear Andreas resigned? / Really? I thought he had been promoted.
+  notes: προαγωγή = promotion.
+  gender_or_pos: listening · dialogue
+  listening_question: Why is the second speaker surprised?
+  listening_answer: They thought Andreas had been promoted.
+  audio: emathes-oti-o-antrea-3d6858.mp3
+  status: verified
+  keg_communicative_function: Following longer two-person conversations
+- id: B1-U10-014
+  greek: '– Το σεμινάριο ακυρώθηκε.
+
+    – Κρίμα, γιατί είχα ήδη πληρώσει.
+
+    – Θα σας επιστρέψουμε τα χρήματα.'
+  english: The seminar has been cancelled. / Pity, I had already paid. / We'll refund your money.
+  notes: ''
+  gender_or_pos: listening · dialogue
+  listening_question: What will happen to the payment?
+  listening_answer: It will be refunded.
+  audio: to-seminario-akyroth-f987da.mp3
+  status: verified
+  keg_communicative_function: Following longer two-person conversations
+- id: B1-U10-015
+  greek: '– Πρέπει να φέρω τα πρωτότυπα;
+
+    – Ναι, και από ένα αντίγραφο. Τα πρωτότυπα θα σας τα δώσουμε πίσω.'
+  english: Do I need to bring the originals? / Yes, plus one copy of each. We'll give you the originals
+    back.
+  notes: πρωτότυπο = original.
+  gender_or_pos: listening · dialogue
+  listening_question: What should the applicant bring?
+  listening_answer: The originals and a copy of each.
+  audio: prepei-na-fero-ta-pr-c37756.mp3
+  status: verified
+  keg_communicative_function: Following longer two-person conversations
+- id: B1-U10-016
+  greek: '– Γιατί δεν ήρθες στη συνέλευση των κατοίκων;
+
+    – Δούλευα. Τι αποφασίσατε;
+
+    – Να ζητήσουμε από τον δήμο περισσότερα φώτα.'
+  english: Why didn't you come to the residents' meeting? / I was working. What did you decide? / To ask
+    the municipality for more lights.
+  notes: συνέλευση = meeting, assembly.
+  gender_or_pos: listening · dialogue
+  listening_question: What did residents decide?
+  listening_answer: To ask for more street lights.
+  audio: giati-den-irthes-sti-0928ee.mp3
+  status: verified
+  keg_communicative_function: Following longer two-person conversations
+- id: B1-U10-017
+  greek: '– Ψάχνω μαθήματα ελληνικών για το επίπεδο Β1.
+
+    – Έχουμε τμήμα Δευτέρα και Τετάρτη, από τις έξι ως τις οχτώ.'
+  english: I'm looking for B1 Greek lessons. / We have a class Monday and Wednesday, from six to eight.
+  notes: τμήμα = class group.
+  gender_or_pos: listening · dialogue
+  listening_question: How many hours a week is the class?
+  listening_answer: Four.
+  audio: psachno-mathimata-el-89bfd3.mp3
+  status: verified
+  keg_communicative_function: Following longer two-person conversations
+- id: B1-U10-018
+  greek: '– Αν μου το είχες πει νωρίτερα, θα σε είχα βοηθήσει.
+
+    – Το ξέρω, αλλά δεν ήθελα να σε ενοχλήσω.'
+  english: If you had told me earlier, I would have helped you. / I know, but I didn't want to bother
+    you.
+  notes: ενοχλώ = to bother.
+  gender_or_pos: listening · dialogue
+  listening_question: Why didn't the second speaker ask for help?
+  listening_answer: They didn't want to be a bother.
+  audio: an-moy-to-eiches-pei-970c89.mp3
+  status: verified
+  keg_communicative_function: Following longer two-person conversations
+- id: B1-U10-019
+  greek: '– Η αίτησή σας εγκρίθηκε. Θα λάβετε επιστολή για την ορκωμοσία.
+
+    – Επιτέλους! Περίμενα τόσο καιρό.'
+  english: Your application has been approved. You will receive a letter about the oath ceremony. / At
+    last! I've waited so long.
+  notes: ορκωμοσία = swearing-in.
+  gender_or_pos: listening · dialogue
+  listening_question: What happens next?
+  listening_answer: A letter about the oath ceremony.
+  audio: i-aitisi-sas-egkrith-74b35d.mp3
+  status: verified
+  keg_communicative_function: Following longer two-person conversations
+- id: B1-U10-020
+  greek: '– Πόσο καιρό μένετε στην Κύπρο;
+
+    – Σχεδόν εννιά χρόνια. Τα παιδιά μου γεννήθηκαν εδώ.'
+  english: How long have you lived in Cyprus? / Almost nine years. My children were born here.
+  notes: ''
+  gender_or_pos: listening · dialogue
+  listening_question: How long has the speaker lived in Cyprus?
+  listening_answer: Almost nine years.
+  audio: poso-kairo-menete-st-94d1ab.mp3
+  status: verified
+  keg_communicative_function: Following longer two-person conversations

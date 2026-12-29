@@ -1,0 +1,209 @@
+unit_id: unit-ls-03
+lesson_id: lesson-01
+title: 'Ακρόαση 3: Τηλεφωνικά Μηνύματα (Phone Messages)'
+description: Voicemails about appointments, changes of plan and requests.
+lesson_status: not_started
+lesson_notes: 'How to use: read the question, play the clip twice, answer aloud, then flip.
+
+  Listen for: who is calling, why, and what you must do next.'
+entries:
+- id: A2-LS03-001
+  greek: Γεια σου Μαρία, ο Νίκος είμαι. Θα αργήσω μισή ώρα, περίμενέ με στο καφέ.
+  english: Hi Maria, it's Nikos. I'll be half an hour late, wait for me at the café.
+  notes: θα αργήσω = I'll be late.
+  gender_or_pos: listening · voicemail
+  listening_question: What should Maria do?
+  listening_answer: Wait for Nikos at the café.
+  audio: geia-soy-maria-o-nik-2eba17.mp3
+  status: verified
+  keg_communicative_function: Understanding messages and requests
+- id: A2-LS03-002
+  greek: Καλημέρα σας, τηλεφωνώ από το ιατρείο. Το ραντεβού σας άλλαξε για την Πέμπτη στις έντεκα.
+  english: Good morning, I'm calling from the surgery. Your appointment has moved to Thursday at eleven.
+  notes: ιατρείο = doctor's surgery.
+  gender_or_pos: listening · voicemail
+  listening_question: When is the new appointment?
+  listening_answer: Thursday at 11.
+  audio: kalimera-sas-tilefon-6e879e.mp3
+  status: verified
+  keg_communicative_function: Understanding messages and requests
+- id: A2-LS03-003
+  greek: Ελένη, πάρε γάλα και ψωμί όταν γυρίσεις, γιατί δεν έχουμε τίποτα.
+  english: Eleni, get milk and bread on your way back, because we have nothing.
+  notes: ''
+  gender_or_pos: listening · voicemail
+  listening_question: What should Eleni buy?
+  listening_answer: Milk and bread.
+  audio: eleni-pare-gala-kai--d7e2e2.mp3
+  status: verified
+  keg_communicative_function: Understanding messages and requests
+- id: A2-LS03-004
+  greek: Κύριε Γεωργίου, το αυτοκίνητό σας είναι έτοιμο. Μπορείτε να το πάρετε μέχρι τις εφτά.
+  english: Mr Georgiou, your car is ready. You can collect it until seven.
+  notes: έτοιμο = ready.
+  gender_or_pos: listening · voicemail
+  listening_question: By when can he collect the car?
+  listening_answer: By 7.
+  audio: kyrie-georgioy-to-ay-cff4a7.mp3
+  status: verified
+  keg_communicative_function: Understanding messages and requests
+- id: A2-LS03-005
+  greek: Σου τηλεφωνώ για το πάρτι του Σαββάτου. Θα γίνει στο σπίτι της Άννας και όχι στο δικό μου.
+  english: I'm calling about Saturday's party. It will be at Anna's house and not at mine.
+  notes: ''
+  gender_or_pos: listening · voicemail
+  listening_question: Where is the party?
+  listening_answer: At Anna's house.
+  audio: soy-tilefono-gia-to--0a2cbb.mp3
+  status: verified
+  keg_communicative_function: Understanding messages and requests
+- id: A2-LS03-006
+  greek: Γεια σας, έχετε ένα δέμα στο ταχυδρομείο. Φέρτε μαζί σας την ταυτότητά σας.
+  english: Hello, you have a parcel at the post office. Bring your identity card with you.
+  notes: δέμα = parcel.
+  gender_or_pos: listening · voicemail
+  listening_question: What must you bring?
+  listening_answer: Your identity card.
+  audio: geia-sas-echete-ena--05bcfd.mp3
+  status: verified
+  keg_communicative_function: Understanding messages and requests
+- id: A2-LS03-007
+  greek: Μαμά, ξέχασα τα κλειδιά μου. Θα είσαι σπίτι στις τρεις;
+  english: Mum, I forgot my keys. Will you be home at three?
+  notes: ''
+  gender_or_pos: listening · voicemail
+  listening_question: What has the child forgotten?
+  listening_answer: Their keys.
+  audio: mama-xechasa-ta-klei-1ce0e7.mp3
+  status: verified
+  keg_communicative_function: Understanding messages and requests
+- id: A2-LS03-008
+  greek: Παύλο, το μάθημα των ελληνικών δεν θα γίνει σήμερα, γιατί η καθηγήτρια είναι άρρωστη.
+  english: Pavlos, the Greek lesson is not happening today, because the teacher is ill.
+  notes: ''
+  gender_or_pos: listening · voicemail
+  listening_question: Why is there no lesson?
+  listening_answer: The teacher is ill.
+  audio: paylo-to-mathima-ton-51d6f3.mp3
+  status: verified
+  keg_communicative_function: Understanding messages and requests
+- id: A2-LS03-009
+  greek: Καλησπέρα, η κράτησή σας για τέσσερα άτομα στις εννιά είναι εντάξει.
+  english: Good evening, your booking for four people at nine is confirmed.
+  notes: κράτηση = booking.
+  gender_or_pos: listening · voicemail
+  listening_question: How many people is the booking for?
+  listening_answer: Four.
+  audio: kalispera-i-kratisi--3b22d0.mp3
+  status: verified
+  keg_communicative_function: Understanding messages and requests
+- id: A2-LS03-010
+  greek: Σοφία, δεν μπορώ να έρθω στο σινεμά, πρέπει να δουλέψω ως αργά. Πάμε αύριο;
+  english: Sofia, I can't come to the cinema, I have to work late. Shall we go tomorrow?
+  notes: ''
+  gender_or_pos: listening · voicemail
+  listening_question: Why can't the caller come?
+  listening_answer: They have to work late.
+  audio: sofia-den-mporo-na-e-eade04.mp3
+  status: verified
+  keg_communicative_function: Understanding messages and requests
+- id: A2-LS03-011
+  greek: Σας καλούμε από την τράπεζα. Η καινούρια σας κάρτα είναι έτοιμη στο κατάστημα της οδού Ερμού.
+  english: We're calling from the bank. Your new card is ready at the Ermou Street branch.
+  notes: κατάστημα = branch, shop.
+  gender_or_pos: listening · voicemail
+  listening_question: What is ready?
+  listening_answer: A new bank card.
+  audio: sas-kaloyme-apo-tin--6500c4.mp3
+  status: verified
+  keg_communicative_function: Understanding messages and requests
+- id: A2-LS03-012
+  greek: Γιώργο, όταν φύγεις, κλείσε τα παράθυρα και δώσε φαγητό στη γάτα.
+  english: Giorgo, when you leave, close the windows and feed the cat.
+  notes: ''
+  gender_or_pos: listening · voicemail
+  listening_question: Name two things Giorgos must do.
+  listening_answer: Close the windows and feed the cat.
+  audio: giorgo-otan-fygeis-k-9cdacf.mp3
+  status: verified
+  keg_communicative_function: Understanding messages and requests
+- id: A2-LS03-013
+  greek: Ο τεχνικός είμαι. Θα περάσω αύριο ανάμεσα στις δέκα και τις δώδεκα για το πλυντήριο.
+  english: It's the technician. I'll come by tomorrow between ten and twelve about the washing machine.
+  notes: ανάμεσα σε = between.
+  gender_or_pos: listening · voicemail
+  listening_question: What will the technician look at?
+  listening_answer: The washing machine.
+  audio: o-technikos-eimai-th-9d1acb.mp3
+  status: verified
+  keg_communicative_function: Understanding messages and requests
+- id: A2-LS03-014
+  greek: Χρόνια πολλά, Δημήτρη! Θα σε δω το βράδυ, θα φέρω εγώ την τούρτα.
+  english: Happy birthday, Dimitri! I'll see you tonight, I'll bring the cake.
+  notes: ''
+  gender_or_pos: listening · voicemail
+  listening_question: What will the caller bring?
+  listening_answer: The birthday cake.
+  audio: chronia-polla-dimitr-41a1a2.mp3
+  status: verified
+  keg_communicative_function: Understanding messages and requests
+- id: A2-LS03-015
+  greek: Η παραγγελία σας θα φτάσει την Τρίτη. Αν λείπετε, θα την αφήσουμε στον γείτονα.
+  english: Your order will arrive on Tuesday. If you're out, we'll leave it with your neighbour.
+  notes: παραγγελία = order.
+  gender_or_pos: listening · voicemail
+  listening_question: What happens if nobody is home?
+  listening_answer: It is left with a neighbour.
+  audio: i-paraggelia-sas-tha-53ff4f.mp3
+  status: verified
+  keg_communicative_function: Understanding messages and requests
+- id: A2-LS03-016
+  greek: Κατερίνα, το πάρκινγκ κοντά στο γραφείο είναι γεμάτο. Έλα καλύτερα με το λεωφορείο.
+  english: Katerina, the car park near the office is full. You'd better come by bus.
+  notes: γεμάτο = full.
+  gender_or_pos: listening · voicemail
+  listening_question: How should Katerina travel?
+  listening_answer: By bus.
+  audio: katerina-to-parkingk-67b545.mp3
+  status: verified
+  keg_communicative_function: Understanding messages and requests
+- id: A2-LS03-017
+  greek: Γεια, είμαι στον φούρνο. Θέλεις τυρόπιτα ή σπανακόπιτα; Πάρε με γρήγορα.
+  english: Hi, I'm at the bakery. Do you want cheese pie or spinach pie? Call me quickly.
+  notes: ''
+  gender_or_pos: listening · voicemail
+  listening_question: What does the caller want to know?
+  listening_answer: Cheese pie or spinach pie.
+  audio: geia-eimai-ston-foyr-962b7d.mp3
+  status: verified
+  keg_communicative_function: Understanding messages and requests
+- id: A2-LS03-018
+  greek: Σας θυμίζουμε ότι ο λογαριασμός του ρεύματος λήγει στις είκοσι του μήνα.
+  english: A reminder that your electricity bill is due on the twentieth of the month.
+  notes: λήγει = expires, is due.
+  gender_or_pos: listening · voicemail
+  listening_question: Which bill is due?
+  listening_answer: The electricity bill.
+  audio: sas-thymizoyme-oti-o-8f691c.mp3
+  status: verified
+  keg_communicative_function: Understanding messages and requests
+- id: A2-LS03-019
+  greek: Ανδρέα, έχασα το τρένο. Θα πάρω το επόμενο και θα φτάσω στις οχτώ και τέταρτο.
+  english: Andrea, I missed the train. I'll take the next one and arrive at quarter past eight.
+  notes: και τέταρτο = quarter past.
+  gender_or_pos: listening · voicemail
+  listening_question: What time will the caller arrive?
+  listening_answer: At 8:15.
+  audio: andrea-echasa-to-tre-eabc1d.mp3
+  status: verified
+  keg_communicative_function: Understanding messages and requests
+- id: A2-LS03-020
+  greek: Το σχολείο τελειώνει νωρίς την Παρασκευή. Μπορείτε να πάρετε τα παιδιά στη μία;
+  english: School finishes early on Friday. Can you collect the children at one?
+  notes: ''
+  gender_or_pos: listening · voicemail
+  listening_question: What time should the children be collected?
+  listening_answer: At 1.
+  audio: to-scholeio-teleione-b662f0.mp3
+  status: verified
+  keg_communicative_function: Understanding messages and requests

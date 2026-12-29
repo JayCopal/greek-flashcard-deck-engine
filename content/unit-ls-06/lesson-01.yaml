@@ -1,0 +1,209 @@
+unit_id: unit-ls-06
+lesson_id: lesson-01
+title: 'Ακρόαση 6: Παγίδες & Αλλαγές (Traps and Changes of Plan)'
+description: Corrections, negatives and changes of plan where the first detail you hear is wrong.
+lesson_status: not_started
+lesson_notes: 'How to use: read the question, play the clip twice, answer aloud, then flip.
+
+  Wait for αλλά, όχι, τελικά and μόνο: the answer often comes after them.'
+entries:
+- id: A2-LS06-001
+  greek: Θα ερχόμουν το πρωί, αλλά τελικά θα έρθω το απόγευμα.
+  english: I was going to come in the morning, but in the end I'll come in the afternoon.
+  notes: τελικά = in the end.
+  gender_or_pos: listening · traps
+  listening_question: When is the speaker coming?
+  listening_answer: In the afternoon.
+  audio: tha-erchomoyn-to-pro-5c0c68.mp3
+  status: verified
+  keg_communicative_function: Separating the final information from distractors
+- id: A2-LS06-002
+  greek: Η συνάντηση δεν είναι την Τρίτη, είναι την Τετάρτη.
+  english: The meeting isn't on Tuesday, it's on Wednesday.
+  notes: ''
+  gender_or_pos: listening · traps
+  listening_question: Which day is the meeting?
+  listening_answer: Wednesday.
+  audio: i-synantisi-den-eina-b43356.mp3
+  status: verified
+  keg_communicative_function: Separating the final information from distractors
+- id: A2-LS06-003
+  greek: Ήθελα να πάρω καφέ, αλλά ήπια τσάι γιατί πονούσε το στομάχι μου.
+  english: I wanted a coffee, but I had tea because my stomach hurt.
+  notes: ''
+  gender_or_pos: listening · traps
+  listening_question: What did the speaker drink?
+  listening_answer: Tea.
+  audio: ithela-na-paro-kafe--5bc47f.mp3
+  status: verified
+  keg_communicative_function: Separating the final information from distractors
+- id: A2-LS06-004
+  greek: Παλιά έμενα στην Πάτρα, τώρα όμως μένω στον Βόλο.
+  english: I used to live in Patras, but now I live in Volos.
+  notes: παλιά = in the past.
+  gender_or_pos: listening · traps
+  listening_question: Where does the speaker live now?
+  listening_answer: In Volos.
+  audio: palia-emena-stin-pat-af91bf.mp3
+  status: verified
+  keg_communicative_function: Separating the final information from distractors
+- id: A2-LS06-005
+  greek: Όλοι πήγαν στην εκδρομή εκτός από τον Κώστα.
+  english: Everyone went on the trip except Kostas.
+  notes: εκτός από = except.
+  gender_or_pos: listening · traps
+  listening_question: Who did not go?
+  listening_answer: Kostas.
+  audio: oloi-pigan-stin-ekdr-6a4edb.mp3
+  status: verified
+  keg_communicative_function: Separating the final information from distractors
+- id: A2-LS06-006
+  greek: Το μαγαζί δεν ανοίγει ποτέ τις Κυριακές, μόνο τον Δεκέμβριο.
+  english: The shop never opens on Sundays, only in December.
+  notes: ''
+  gender_or_pos: listening · traps
+  listening_question: When does it open on Sundays?
+  listening_answer: Only in December.
+  audio: to-magazi-den-anoige-6ad932.mp3
+  status: verified
+  keg_communicative_function: Separating the final information from distractors
+- id: A2-LS06-007
+  greek: Πρώτα θα πάμε στην τράπεζα και μετά για ψώνια.
+  english: First we'll go to the bank and then shopping.
+  notes: ''
+  gender_or_pos: listening · traps
+  listening_question: What do they do first?
+  listening_answer: Go to the bank.
+  audio: prota-tha-pame-stin--8e41ad.mp3
+  status: verified
+  keg_communicative_function: Separating the final information from distractors
+- id: A2-LS06-008
+  greek: Πριν φάμε, θα κάνουμε μια βόλτα.
+  english: Before we eat, we'll go for a walk.
+  notes: πριν = before.
+  gender_or_pos: listening · traps
+  listening_question: What happens first?
+  listening_answer: The walk.
+  audio: prin-fame-tha-kanoym-b6f377.mp3
+  status: verified
+  keg_communicative_function: Separating the final information from distractors
+- id: A2-LS06-009
+  greek: Αφού τελειώσω τη δουλειά, θα περάσω από το γυμναστήριο.
+  english: After I finish work, I'll drop by the gym.
+  notes: αφού = after.
+  gender_or_pos: listening · traps
+  listening_question: What comes first, work or the gym?
+  listening_answer: Work.
+  audio: afoy-teleioso-ti-doy-4971d2.mp3
+  status: verified
+  keg_communicative_function: Separating the final information from distractors
+- id: A2-LS06-010
+  greek: Ο αδελφός μου δεν είναι δάσκαλος, η γυναίκα του είναι.
+  english: My brother isn't a teacher, his wife is.
+  notes: ''
+  gender_or_pos: listening · traps
+  listening_question: Who is the teacher?
+  listening_answer: The brother's wife.
+  audio: o-adelfos-moy-den-ei-25ef74.mp3
+  status: verified
+  keg_communicative_function: Separating the final information from distractors
+- id: A2-LS06-011
+  greek: Δεν πήγαμε με το αυτοκίνητο. Πήραμε το λεωφορείο, γιατί δεν βρίσκεις να παρκάρεις.
+  english: We didn't go by car. We took the bus, because you can't find parking.
+  notes: ''
+  gender_or_pos: listening · traps
+  listening_question: How did they travel?
+  listening_answer: By bus.
+  audio: den-pigame-me-to-ayt-f685e6.mp3
+  status: verified
+  keg_communicative_function: Separating the final information from distractors
+- id: A2-LS06-012
+  greek: Η φούστα έκανε πενήντα ευρώ, αλλά με την έκπτωση την πήρα τριάντα πέντε.
+  english: The skirt cost fifty euros, but with the discount I got it for thirty-five.
+  notes: ''
+  gender_or_pos: listening · traps
+  listening_question: How much did the speaker pay?
+  listening_answer: €35.
+  audio: i-foysta-ekane-penin-cb588a.mp3
+  status: verified
+  keg_communicative_function: Separating the final information from distractors
+- id: A2-LS06-013
+  greek: Θα σου τηλεφωνούσα, αλλά δεν είχα μπαταρία.
+  english: I would have called you, but I had no battery.
+  notes: ''
+  gender_or_pos: listening · traps
+  listening_question: Did the speaker call?
+  listening_answer: No, the battery was flat.
+  audio: tha-soy-tilefonoysa--ba93c3.mp3
+  status: verified
+  keg_communicative_function: Separating the final information from distractors
+- id: A2-LS06-014
+  greek: Μου αρέσει το ποδόσφαιρο, αλλά προτιμώ το κολύμπι.
+  english: I like football, but I prefer swimming.
+  notes: προτιμώ = I prefer.
+  gender_or_pos: listening · traps
+  listening_question: What does the speaker prefer?
+  listening_answer: Swimming.
+  audio: moy-aresei-to-podosf-e12af4.mp3
+  status: verified
+  keg_communicative_function: Separating the final information from distractors
+- id: A2-LS06-015
+  greek: Το ραντεβού ήταν στις δέκα, όμως ο γιατρός με είδε στις έντεκα.
+  english: The appointment was at ten, but the doctor saw me at eleven.
+  notes: ''
+  gender_or_pos: listening · traps
+  listening_question: When did the doctor see the patient?
+  listening_answer: At 11.
+  audio: to-rantevoy-itan-sti-fd7c4c.mp3
+  status: verified
+  keg_communicative_function: Separating the final information from distractors
+- id: A2-LS06-016
+  greek: Σχεδόν όλοι ήρθαν, έλειπαν μόνο δύο.
+  english: Almost everyone came, only two were missing.
+  notes: ''
+  gender_or_pos: listening · traps
+  listening_question: How many were absent?
+  listening_answer: Two.
+  audio: schedon-oloi-irthan--8b18d3.mp3
+  status: verified
+  keg_communicative_function: Separating the final information from distractors
+- id: A2-LS06-017
+  greek: Κανένας δεν ήξερε την απάντηση, ούτε ο καθηγητής.
+  english: Nobody knew the answer, not even the teacher.
+  notes: ούτε = not even.
+  gender_or_pos: listening · traps
+  listening_question: Who knew the answer?
+  listening_answer: Nobody.
+  audio: kanenas-den-ixere-ti-03ca4d.mp3
+  status: verified
+  keg_communicative_function: Separating the final information from distractors
+- id: A2-LS06-018
+  greek: Δεν θέλω ούτε κρέας ούτε ψάρι. Θα πάρω μια σαλάτα.
+  english: I want neither meat nor fish. I'll have a salad.
+  notes: ''
+  gender_or_pos: listening · traps
+  listening_question: What will the speaker order?
+  listening_answer: A salad.
+  audio: den-thelo-oyte-kreas-268ae8.mp3
+  status: verified
+  keg_communicative_function: Separating the final information from distractors
+- id: A2-LS06-019
+  greek: Αν βρέξει, θα μείνουμε σπίτι. Αλλιώς θα πάμε στην παραλία.
+  english: If it rains, we'll stay home. Otherwise we'll go to the beach.
+  notes: αλλιώς = otherwise.
+  gender_or_pos: listening · traps
+  listening_question: Where will they go if it stays dry?
+  listening_answer: To the beach.
+  audio: an-vrexei-tha-meinoy-174593.mp3
+  status: verified
+  keg_communicative_function: Separating the final information from distractors
+- id: A2-LS06-020
+  greek: Το κλειδί δεν είναι πια κάτω από τη γλάστρα. Το έδωσα στη γειτόνισσα.
+  english: The key is no longer under the flowerpot. I gave it to the neighbour.
+  notes: όχι πια = no longer.
+  gender_or_pos: listening · traps
+  listening_question: Who has the key?
+  listening_answer: The neighbour.
+  audio: to-kleidi-den-einai--22c47e.mp3
+  status: verified
+  keg_communicative_function: Separating the final information from distractors

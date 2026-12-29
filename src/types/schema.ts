@@ -17,6 +17,9 @@ export interface CardEntry {
   example2_audio?: string | null;
   grammatical_info?: Record<string, any>;
   keg_communicative_function?: string;
+  /** Set on listening cards: what to listen for, asked before the Greek is shown. */
+  listening_question?: string;
+  listening_answer?: string;
 }
 
 export type LessonStatus = 

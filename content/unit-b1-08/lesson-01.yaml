@@ -1,0 +1,440 @@
+unit_id: unit-b1-08
+lesson_id: lesson-01
+title: 'Β1 Μάθημα 8: Πολιτισμός, Ταξίδια & Εμπειρίες (Culture and Experiences)'
+description: Traditions, celebrations and narrating experiences, with the past perfect.
+lesson_status: not_started
+lesson_notes: 'Grammar focus: Υπερσυντέλικος (είχα + -σει) for an action before another past action.'
+entries:
+- id: B1-U08-001
+  greek: η παράδοση
+  english: tradition
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-paradosi-6629f0.mp3
+  status: verified
+  example_el: Το χωριό κρατάει ζωντανή την παράδοση.
+  example_en: The village keeps the tradition alive.
+  example_audio: to-chorio-krataei-zo-55edf1.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι παραδόσεις
+    accusative_singular: την παράδοση
+  keg_communicative_function: Narrating experiences and describing traditions
+- id: B1-U08-002
+  greek: το έθιμο
+  english: custom
+  notes: ''
+  gender_or_pos: noun (neuter)
+  audio: to-ethimo-d554a1.mp3
+  status: verified
+  example_el: Στον γάμο υπάρχουν πολλά έθιμα.
+  example_en: There are many customs at a wedding.
+  example_audio: ston-gamo-yparchoyn--d44471.mp3
+  grammatical_info:
+    part_of_speech: noun (neuter)
+    plural: τα έθιμα
+    accusative_singular: το έθιμο
+  keg_communicative_function: Narrating experiences and describing traditions
+- id: B1-U08-003
+  greek: το πανηγύρι
+  english: village festival
+  notes: ''
+  gender_or_pos: noun (neuter)
+  audio: to-panigyri-ec0e12.mp3
+  status: verified
+  example_el: Το καλοκαίρι κάθε χωριό έχει το πανηγύρι του.
+  example_en: In summer every village has its festival.
+  example_audio: to-kalokairi-kathe-c-f1180d.mp3
+  grammatical_info:
+    part_of_speech: noun (neuter)
+    plural: τα πανηγύρια
+    accusative_singular: το πανηγύρι
+  keg_communicative_function: Narrating experiences and describing traditions
+- id: B1-U08-004
+  greek: η γιορτή
+  english: celebration, name day
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-giorti-3385ed.mp3
+  status: verified
+  example_el: Στη γιορτή μου κέρασα γλυκά.
+  example_en: On my name day I treated people to sweets.
+  example_audio: sti-giorti-moy-keras-b1a693.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι γιορτές
+    accusative_singular: τη γιορτή
+  keg_communicative_function: Narrating experiences and describing traditions
+- id: B1-U08-005
+  greek: το μνημείο
+  english: monument
+  notes: ''
+  gender_or_pos: noun (neuter)
+  audio: to-mnimeio-ac2ece.mp3
+  status: verified
+  example_el: Η Πάφος έχει σημαντικά αρχαία μνημεία.
+  example_en: Paphos has important ancient monuments.
+  example_audio: i-pafos-echei-simant-97772a.mp3
+  grammatical_info:
+    part_of_speech: noun (neuter)
+    plural: τα μνημεία
+    accusative_singular: το μνημείο
+  keg_communicative_function: Narrating experiences and describing traditions
+- id: B1-U08-006
+  greek: η έκθεση
+  english: exhibition, essay
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-ekthesi-2c52ce.mp3
+  status: verified
+  example_el: Επισκεφθήκαμε μια έκθεση ζωγραφικής.
+  example_en: We visited a painting exhibition.
+  example_audio: episkefthikame-mia-e-1e9253.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι εκθέσεις
+    accusative_singular: την έκθεση
+  keg_communicative_function: Narrating experiences and describing traditions
+- id: B1-U08-007
+  greek: ο προορισμός
+  english: destination
+  notes: ''
+  gender_or_pos: noun (masculine)
+  audio: o-proorismos-aa413b.mp3
+  status: verified
+  example_el: Το Τρόοδος είναι αγαπημένος προορισμός.
+  example_en: Troodos is a favourite destination.
+  example_audio: to-troodos-einai-aga-811f1b.mp3
+  grammatical_info:
+    part_of_speech: noun (masculine)
+    plural: οι προορισμοί
+    accusative_singular: τον προορισμό
+  keg_communicative_function: Narrating experiences and describing traditions
+- id: B1-U08-008
+  greek: η φιλοξενία
+  english: hospitality
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-filoxenia-f12cc3.mp3
+  status: verified
+  example_el: Η κυπριακή φιλοξενία είναι γνωστή.
+  example_en: Cypriot hospitality is well known.
+  example_audio: i-kypriaki-filoxenia-9baf34.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι φιλοξενίες
+    accusative_singular: τη φιλοξενία
+  keg_communicative_function: Narrating experiences and describing traditions
+- id: B1-U08-009
+  greek: η κουλτούρα
+  english: culture
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-koyltoyra-89014b.mp3
+  status: verified
+  example_el: Θέλω να γνωρίσω καλύτερα την κουλτούρα του τόπου.
+  example_en: I want to get to know the local culture better.
+  example_audio: thelo-na-gnoriso-kal-0426db.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι κουλτούρες
+    accusative_singular: την κουλτούρα
+  keg_communicative_function: Narrating experiences and describing traditions
+- id: B1-U08-010
+  greek: η ανάμνηση
+  english: memory
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-anamnisi-19aca1.mp3
+  status: verified
+  example_el: Έχω όμορφες αναμνήσεις από εκείνο το ταξίδι.
+  example_en: I have lovely memories of that trip.
+  example_audio: echo-omorfes-anamnis-4e8a95.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι αναμνήσεις
+    accusative_singular: την ανάμνηση
+  keg_communicative_function: Narrating experiences and describing traditions
+- id: B1-U08-011
+  greek: ο πρόσφυγας
+  english: refugee
+  notes: ''
+  gender_or_pos: noun (masculine)
+  audio: o-prosfygas-1912ba.mp3
+  status: verified
+  example_el: Ο παππούς της ήταν πρόσφυγας από την Κερύνεια.
+  example_en: Her grandfather was a refugee from Kyrenia.
+  example_audio: o-pappoys-tis-itan-p-714e01.mp3
+  grammatical_info:
+    part_of_speech: noun (masculine)
+    plural: οι πρόσφυγες
+    accusative_singular: τον πρόσφυγα
+  keg_communicative_function: Narrating experiences and describing traditions
+- id: B1-U08-012
+  greek: ξεναγώ
+  english: to guide, to show around
+  notes: ''
+  gender_or_pos: verb
+  audio: xenago-10b03b.mp3
+  status: verified
+  example_el: Ένας φίλος μάς ξενάγησε στην παλιά πόλη.
+  example_en: A friend showed us around the old town.
+  example_audio: enas-filos-mas-xenag-bb879b.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: ξεναγεί
+    first_person_plural: ξεναγούμε
+    verb_type: Type B
+  keg_communicative_function: Narrating experiences and describing traditions
+- id: B1-U08-013
+  greek: γιορτάζω
+  english: to celebrate
+  notes: ''
+  gender_or_pos: verb
+  audio: giortazo-4d299e.mp3
+  status: verified
+  example_el: Το Πάσχα γιορτάζουμε με όλη την οικογένεια.
+  example_en: At Easter we celebrate with the whole family.
+  example_audio: to-pascha-giortazoym-70bda8.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: γιορτάζει
+    first_person_plural: γιορτάζουμε
+    verb_type: Type A
+  keg_communicative_function: Narrating experiences and describing traditions
+- id: B1-U08-014
+  greek: φιλοξενώ
+  english: to host
+  notes: ''
+  gender_or_pos: verb
+  audio: filoxeno-b52053.mp3
+  status: verified
+  example_el: Μας φιλοξένησαν στο σπίτι τους.
+  example_en: They put us up in their home.
+  example_audio: mas-filoxenisan-sto--e2615c.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: φιλοξενεί
+    first_person_plural: φιλοξενούμε
+    verb_type: Type B
+  keg_communicative_function: Narrating experiences and describing traditions
+- id: B1-U08-015
+  greek: διηγούμαι
+  english: to narrate, to tell
+  notes: ''
+  gender_or_pos: verb
+  audio: diigoymai-93e77f.mp3
+  status: verified
+  example_el: Η γιαγιά διηγείται ιστορίες από τα παλιά.
+  example_en: Grandma tells stories from the old days.
+  example_audio: i-giagia-diigeitai-i-c4298c.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: διηγείται
+    first_person_plural: διηγούμαστε
+    verb_type: passive form
+  keg_communicative_function: Narrating experiences and describing traditions
+- id: B1-U08-016
+  greek: εντυπωσιάζομαι
+  english: to be impressed
+  notes: ''
+  gender_or_pos: verb
+  audio: entyposiazomai-e6f159.mp3
+  status: verified
+  example_el: Εντυπωσιάστηκα από την ομορφιά του τοπίου.
+  example_en: I was impressed by the beauty of the landscape.
+  example_audio: entyposiastika-apo-t-63fcc2.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: εντυπωσιάζεται
+    first_person_plural: εντυπωσιαζόμαστε
+    verb_type: passive form
+  keg_communicative_function: Narrating experiences and describing traditions
+- id: B1-U08-017
+  greek: συνηθίζω
+  english: to get used to, to usually do
+  notes: ''
+  gender_or_pos: verb
+  audio: synithizo-fe504a.mp3
+  status: verified
+  example_el: Συνήθισα γρήγορα τη ζωή στο νησί.
+  example_en: I quickly got used to island life.
+  example_audio: synithisa-grigora-ti-69808e.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: συνηθίζει
+    first_person_plural: συνηθίζουμε
+    verb_type: Type A
+  keg_communicative_function: Narrating experiences and describing traditions
+- id: B1-U08-018
+  greek: παραδοσιακός
+  english: traditional
+  notes: ''
+  gender_or_pos: adjective
+  audio: paradosiakos-45e9a4.mp3
+  status: verified
+  example_el: Δοκιμάσαμε παραδοσιακό φαγητό.
+  example_en: We tried traditional food.
+  example_audio: dokimasame-paradosia-8081ee.mp3
+  grammatical_info:
+    part_of_speech: adjective
+    forms: παραδοσιακός, παραδοσιακή, παραδοσιακό
+  keg_communicative_function: Narrating experiences and describing traditions
+- id: B1-U08-019
+  greek: αξέχαστος
+  english: unforgettable
+  notes: ''
+  gender_or_pos: adjective
+  audio: axechastos-9e72be.mp3
+  status: verified
+  example_el: Ήταν μια αξέχαστη εμπειρία.
+  example_en: It was an unforgettable experience.
+  example_audio: itan-mia-axechasti-e-6da39c.mp3
+  grammatical_info:
+    part_of_speech: adjective
+    forms: αξέχαστος, αξέχαστη, αξέχαστο
+  keg_communicative_function: Narrating experiences and describing traditions
+- id: B1-U08-020
+  greek: φιλόξενος
+  english: hospitable
+  notes: ''
+  gender_or_pos: adjective
+  audio: filoxenos-b01564.mp3
+  status: verified
+  example_el: Οι άνθρωποι εδώ είναι πολύ φιλόξενοι.
+  example_en: People here are very hospitable.
+  example_audio: oi-anthropoi-edo-ein-3216e8.mp3
+  grammatical_info:
+    part_of_speech: adjective
+    forms: φιλόξενος, φιλόξενη, φιλόξενο
+  keg_communicative_function: Narrating experiences and describing traditions
+- id: B1-U08-021
+  greek: είχα ήδη φύγει
+  english: I had already left
+  notes: Past perfect.
+  gender_or_pos: phrase
+  audio: eicha-idi-fygei-7335a7.mp3
+  status: verified
+  example_el: Όταν τηλεφώνησες, είχα ήδη φύγει.
+  example_en: When you called, I had already left.
+  example_audio: otan-tilefonises-eic-972f73.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Narrating experiences and describing traditions
+- id: B1-U08-022
+  greek: δεν είχα ξαναδεί
+  english: I had never seen before
+  notes: ''
+  gender_or_pos: phrase
+  audio: den-eicha-xanadei-78d34d.mp3
+  status: verified
+  example_el: Δεν είχα ξαναδεί τόσο όμορφο ηλιοβασίλεμα.
+  example_en: I had never seen such a beautiful sunset.
+  example_audio: den-eicha-xanadei-to-29f906.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Narrating experiences and describing traditions
+- id: B1-U08-023
+  greek: την πρώτη φορά που
+  english: the first time that
+  notes: ''
+  gender_or_pos: phrase
+  audio: tin-proti-fora-poy-401770.mp3
+  status: verified
+  example_el: Την πρώτη φορά που ήρθα στην Κύπρο, ήταν καλοκαίρι.
+  example_en: The first time I came to Cyprus, it was summer.
+  example_audio: tin-proti-fora-poy-i-51481c.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Narrating experiences and describing traditions
+- id: B1-U08-024
+  greek: ενώ περπατούσαμε
+  english: while we were walking
+  notes: ''
+  gender_or_pos: phrase
+  audio: eno-perpatoysame-f1d430.mp3
+  status: verified
+  example_el: Ενώ περπατούσαμε, άρχισε να βρέχει.
+  example_en: While we were walking, it started to rain.
+  example_audio: eno-perpatoysame-arc-2d83f5.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Narrating experiences and describing traditions
+- id: B1-U08-025
+  greek: μόλις φτάσαμε
+  english: as soon as we arrived
+  notes: ''
+  gender_or_pos: phrase
+  audio: molis-ftasame-2ec336.mp3
+  status: verified
+  example_el: Μόλις φτάσαμε, πήγαμε για φαγητό.
+  example_en: As soon as we arrived, we went to eat.
+  example_audio: molis-ftasame-pigame-096407.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Narrating experiences and describing traditions
+- id: B1-U08-026
+  greek: στο τέλος
+  english: in the end
+  notes: ''
+  gender_or_pos: phrase
+  audio: sto-telos-148646.mp3
+  status: verified
+  example_el: Στο τέλος όλα πήγαν καλά.
+  example_en: In the end everything went well.
+  example_audio: sto-telos-ola-pigan--edbd39.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Narrating experiences and describing traditions
+- id: B1-U08-027
+  greek: μου έκανε εντύπωση
+  english: it struck me
+  notes: ''
+  gender_or_pos: phrase
+  audio: moy-ekane-entyposi-6692d4.mp3
+  status: verified
+  example_el: Μου έκανε εντύπωση η ηρεμία του χωριού.
+  example_en: The calm of the village struck me.
+  example_audio: moy-ekane-entyposi-i-690ba6.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Narrating experiences and describing traditions
+- id: B1-U08-028
+  greek: χρόνια πολλά
+  english: many happy returns
+  notes: ''
+  gender_or_pos: phrase
+  audio: chronia-polla-a6e13f.mp3
+  status: verified
+  example_el: Χρόνια πολλά και καλή χρονιά!
+  example_en: Many happy returns and happy new year!
+  example_audio: chronia-polla-kai-ka-861502.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Narrating experiences and describing traditions
+- id: B1-U08-029
+  greek: να ζήσετε
+  english: long life to you (to newlyweds)
+  notes: ''
+  gender_or_pos: phrase
+  audio: na-zisete-370b3c.mp3
+  status: verified
+  example_el: Να ζήσετε, να είστε πάντα ευτυχισμένοι!
+  example_en: Long may you live and always be happy!
+  example_audio: na-zisete-na-eiste-p-d7dd93.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Narrating experiences and describing traditions
+- id: B1-U08-030
+  greek: καλή συνέχεια
+  english: enjoy the rest of your day
+  notes: ''
+  gender_or_pos: phrase
+  audio: kali-synecheia-0abe8e.mp3
+  status: verified
+  example_el: Ευχαριστώ για όλα. Καλή συνέχεια!
+  example_en: Thanks for everything. Enjoy the rest of your day!
+  example_audio: eycharisto-gia-ola-k-b6c979.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Narrating experiences and describing traditions

@@ -1,0 +1,436 @@
+unit_id: unit-b1-04
+lesson_id: lesson-01
+title: 'Β1 Μάθημα 4: Δημόσιες Υπηρεσίες & Πολιτογράφηση (Public Services and Citizenship)'
+description: Applications, documents and official language for naturalisation and residency.
+lesson_status: not_started
+lesson_notes: 'Grammar focus: the passive voice in official Greek (υποβάλλεται, εγκρίνεται, απαιτείται).'
+entries:
+- id: B1-U04-001
+  greek: η πολιτογράφηση
+  english: naturalisation
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-politografisi-4e1e7c.mp3
+  status: verified
+  example_el: Έκανα αίτηση για πολιτογράφηση.
+  example_en: I applied for naturalisation.
+  example_audio: ekana-aitisi-gia-pol-9c9959.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι πολιτογραφήσεις
+    accusative_singular: την πολιτογράφηση
+  keg_communicative_function: Dealing with public services and official procedures
+- id: B1-U04-002
+  greek: η υπηκοότητα
+  english: citizenship, nationality
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-ypikootita-869511.mp3
+  status: verified
+  example_el: Θέλω να αποκτήσω την κυπριακή υπηκοότητα.
+  example_en: I want to acquire Cypriot citizenship.
+  example_audio: thelo-na-apoktiso-ti-16f763.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι υπηκοότητες
+    accusative_singular: την υπηκοότητα
+  keg_communicative_function: Dealing with public services and official procedures
+- id: B1-U04-003
+  greek: η άδεια διαμονής
+  english: residence permit
+  notes: ''
+  gender_or_pos: phrase
+  audio: i-adeia-diamonis-30dd95.mp3
+  status: verified
+  example_el: Η άδεια διαμονής μου λήγει τον Μάρτιο.
+  example_en: My residence permit expires in March.
+  example_audio: i-adeia-diamonis-moy-a05274.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Dealing with public services and official procedures
+- id: B1-U04-004
+  greek: η αίτηση
+  english: application
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-aitisi-01baf8.mp3
+  status: verified
+  example_el: Η αίτηση υποβάλλεται μαζί με όλα τα έγγραφα.
+  example_en: The application is submitted with all the documents.
+  example_audio: i-aitisi-ypovalletai-8848aa.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι αιτήσεις
+    accusative_singular: την αίτηση
+  keg_communicative_function: Dealing with public services and official procedures
+- id: B1-U04-005
+  greek: ο αιτητής
+  english: applicant
+  notes: 'Cypriot official usage; in Greece: ο αιτών.'
+  gender_or_pos: noun (masculine)
+  audio: o-aititis-2f4eb8.mp3
+  status: verified
+  example_el: Ο αιτητής πρέπει να παρουσιαστεί προσωπικά.
+  example_en: The applicant must attend in person.
+  example_audio: o-aititis-prepei-na--375cf2.mp3
+  grammatical_info:
+    part_of_speech: noun (masculine)
+    plural: οι αιτητές
+    accusative_singular: τον αιτητή
+  keg_communicative_function: Dealing with public services and official procedures
+- id: B1-U04-006
+  greek: το έγγραφο
+  english: document
+  notes: ''
+  gender_or_pos: noun (neuter)
+  audio: to-eggrafo-0b70b5.mp3
+  status: verified
+  example_el: Όλα τα έγγραφα πρέπει να είναι μεταφρασμένα.
+  example_en: All documents must be translated.
+  example_audio: ola-ta-eggrafa-prepe-6978ca.mp3
+  grammatical_info:
+    part_of_speech: noun (neuter)
+    plural: τα έγγραφα
+    accusative_singular: το έγγραφο
+  keg_communicative_function: Dealing with public services and official procedures
+- id: B1-U04-007
+  greek: το πιστοποιητικό γέννησης
+  english: birth certificate
+  notes: ''
+  gender_or_pos: phrase
+  audio: to-pistopoiitiko-gen-58b94f.mp3
+  status: verified
+  example_el: Χρειάζεται πρόσφατο πιστοποιητικό γέννησης.
+  example_en: A recent birth certificate is required.
+  example_audio: chreiazetai-prosfato-3452df.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Dealing with public services and official procedures
+- id: B1-U04-008
+  greek: το λευκό ποινικό μητρώο
+  english: clean criminal record
+  notes: ''
+  gender_or_pos: phrase
+  audio: to-leyko-poiniko-mit-9843ed.mp3
+  status: verified
+  example_el: Πρέπει να προσκομίσετε λευκό ποινικό μητρώο.
+  example_en: You must provide a clean criminal record certificate.
+  example_audio: prepei-na-proskomise-7c7dbf.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Dealing with public services and official procedures
+- id: B1-U04-009
+  greek: το διαβατήριο
+  english: passport
+  notes: ''
+  gender_or_pos: noun (neuter)
+  audio: to-diavatirio-c784df.mp3
+  status: verified
+  example_el: Το διαβατήριό μου ισχύει μέχρι το τέλος του χρόνου.
+  example_en: My passport is valid until the end of the year.
+  example_audio: to-diavatirio-moy-is-b764b8.mp3
+  grammatical_info:
+    part_of_speech: noun (neuter)
+    plural: τα διαβατήρια
+    accusative_singular: το διαβατήριο
+  keg_communicative_function: Dealing with public services and official procedures
+- id: B1-U04-010
+  greek: η νόμιμη διαμονή
+  english: legal residence
+  notes: ''
+  gender_or_pos: phrase
+  audio: i-nomimi-diamoni-c303a9.mp3
+  status: verified
+  example_el: Ζητούνται αρκετά χρόνια νόμιμης διαμονής.
+  example_en: Several years of legal residence are required.
+  example_audio: zitoyntai-arketa-chr-d44aff.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Dealing with public services and official procedures
+- id: B1-U04-011
+  greek: η προθεσμία
+  english: deadline
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-prothesmia-e5f277.mp3
+  status: verified
+  example_el: Η προθεσμία λήγει στο τέλος του μήνα.
+  example_en: The deadline is at the end of the month.
+  example_audio: i-prothesmia-ligei-s-76a088.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι προθεσμίες
+    accusative_singular: την προθεσμία
+  keg_communicative_function: Dealing with public services and official procedures
+- id: B1-U04-012
+  greek: το τέλος
+  english: fee, end
+  notes: ''
+  gender_or_pos: noun (neuter)
+  audio: to-telos-6340d8.mp3
+  status: verified
+  example_el: Πληρώσατε το τέλος της αίτησης;
+  example_en: Have you paid the application fee?
+  example_audio: plirosate-to-telos-t-e585fe.mp3
+  grammatical_info:
+    part_of_speech: noun (neuter)
+    plural: τα τέλη
+    accusative_singular: το τέλος
+  keg_communicative_function: Dealing with public services and official procedures
+- id: B1-U04-013
+  greek: η απόδειξη
+  english: receipt, proof
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-apodeixi-8d4ab6.mp3
+  status: verified
+  example_el: Κρατήστε την απόδειξη πληρωμής.
+  example_en: Keep the payment receipt.
+  example_audio: kratiste-tin-apodeix-96e114.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι αποδείξεις
+    accusative_singular: την απόδειξη
+  keg_communicative_function: Dealing with public services and official procedures
+- id: B1-U04-014
+  greek: ο πολίτης
+  english: citizen
+  notes: ''
+  gender_or_pos: noun (masculine)
+  audio: o-politis-1e0eff.mp3
+  status: verified
+  example_el: Κάθε πολίτης έχει δικαιώματα και υποχρεώσεις.
+  example_en: Every citizen has rights and obligations.
+  example_audio: kathe-politis-echei--1fb98e.mp3
+  grammatical_info:
+    part_of_speech: noun (masculine)
+    plural: οι πολίτες
+    accusative_singular: τον πολίτη
+  keg_communicative_function: Dealing with public services and official procedures
+- id: B1-U04-015
+  greek: το δικαίωμα
+  english: right
+  notes: ''
+  gender_or_pos: noun (neuter)
+  audio: to-dikaioma-2fe617.mp3
+  status: verified
+  example_el: Το δικαίωμα ψήφου είναι σημαντικό.
+  example_en: The right to vote is important.
+  example_audio: to-dikaioma-psifoy-e-83e161.mp3
+  grammatical_info:
+    part_of_speech: noun (neuter)
+    plural: τα δικαιώματα
+    accusative_singular: το δικαίωμα
+  keg_communicative_function: Dealing with public services and official procedures
+- id: B1-U04-016
+  greek: η υποχρέωση
+  english: obligation
+  notes: ''
+  gender_or_pos: noun (feminine)
+  audio: i-ypochreosi-7e9fff.mp3
+  status: verified
+  example_el: Η πληρωμή των φόρων είναι υποχρέωση όλων.
+  example_en: Paying taxes is everyone's obligation.
+  example_audio: i-pliromi-ton-foron--8b5dbc.mp3
+  grammatical_info:
+    part_of_speech: noun (feminine)
+    plural: οι υποχρεώσεις
+    accusative_singular: την υποχρέωση
+  keg_communicative_function: Dealing with public services and official procedures
+- id: B1-U04-017
+  greek: υποβάλλω
+  english: to submit
+  notes: ''
+  gender_or_pos: verb
+  audio: ypovallo-5ab982.mp3
+  status: verified
+  example_el: Υπέβαλα την αίτηση την περασμένη εβδομάδα.
+  example_en: I submitted the application last week.
+  example_audio: ypevala-tin-aitisi-t-10ea60.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: υποβάλλει
+    first_person_plural: υποβάλλουμε
+    verb_type: irregular (aorist υπέβαλα)
+  keg_communicative_function: Dealing with public services and official procedures
+- id: B1-U04-018
+  greek: εγκρίνω
+  english: to approve
+  notes: ''
+  gender_or_pos: verb
+  audio: egkrino-6161a9.mp3
+  status: verified
+  example_el: Η αίτησή μου εγκρίθηκε.
+  example_en: My application was approved.
+  example_audio: i-aitisi-moy-egkrith-87bf67.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: εγκρίνει
+    first_person_plural: εγκρίνουμε
+    verb_type: irregular (aorist ενέκρινα)
+  keg_communicative_function: Dealing with public services and official procedures
+- id: B1-U04-019
+  greek: απορρίπτω
+  english: to reject
+  notes: ''
+  gender_or_pos: verb
+  audio: aporripto-d4add7.mp3
+  status: verified
+  example_el: Η αίτηση απορρίφθηκε λόγω ελλιπών εγγράφων.
+  example_en: The application was rejected because of missing documents.
+  example_audio: i-aitisi-aporrifthik-050ace.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: απορρίπτει
+    first_person_plural: απορρίπτουμε
+    verb_type: irregular (aorist απέρριψα)
+  keg_communicative_function: Dealing with public services and official procedures
+- id: B1-U04-020
+  greek: ανανεώνω
+  english: to renew
+  notes: ''
+  gender_or_pos: verb
+  audio: ananeono-477301.mp3
+  status: verified
+  example_el: Πρέπει να ανανεώσω την άδειά μου.
+  example_en: I need to renew my permit.
+  example_audio: prepei-na-ananeoso-t-eebc67.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: ανανεώνει
+    first_person_plural: ανανεώνουμε
+    verb_type: Type A
+  keg_communicative_function: Dealing with public services and official procedures
+- id: B1-U04-021
+  greek: επισυνάπτω
+  english: to attach
+  notes: ''
+  gender_or_pos: verb
+  audio: episynapto-59777f.mp3
+  status: verified
+  example_el: Σας επισυνάπτω αντίγραφο του διαβατηρίου μου.
+  example_en: I attach a copy of my passport.
+  example_audio: sas-episynapto-antig-53db39.mp3
+  grammatical_info:
+    part_of_speech: verb
+    third_person_singular: επισυνάπτει
+    first_person_plural: επισυνάπτουμε
+    verb_type: Type A
+  keg_communicative_function: Dealing with public services and official procedures
+- id: B1-U04-022
+  greek: απαιτείται
+  english: is required
+  notes: Passive.
+  gender_or_pos: phrase
+  audio: apaiteitai-444bcc.mp3
+  status: verified
+  example_el: Απαιτείται πιστοποιητικό γλωσσομάθειας.
+  example_en: A language certificate is required.
+  example_audio: apaiteitai-pistopoii-4a56c1.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Dealing with public services and official procedures
+- id: B1-U04-023
+  greek: θα ειδοποιηθείτε
+  english: you will be notified
+  notes: ''
+  gender_or_pos: phrase
+  audio: tha-eidopoiitheite-cbcfaa.mp3
+  status: verified
+  example_el: Θα ειδοποιηθείτε με επιστολή.
+  example_en: You will be notified by letter.
+  example_audio: tha-eidopoiitheite-m-907b8a.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Dealing with public services and official procedures
+- id: B1-U04-024
+  greek: σε εκκρεμότητα
+  english: pending
+  notes: ''
+  gender_or_pos: phrase
+  audio: se-ekkremotita-172c82.mp3
+  status: verified
+  example_el: Η υπόθεσή μου είναι ακόμη σε εκκρεμότητα.
+  example_en: My case is still pending.
+  example_audio: i-ypothesi-moy-einai-c487a9.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Dealing with public services and official procedures
+- id: B1-U04-025
+  greek: με την παρούσα επιστολή
+  english: with this letter
+  notes: Formal opening.
+  gender_or_pos: phrase
+  audio: me-tin-paroysa-epist-50a60b.mp3
+  status: verified
+  example_el: Με την παρούσα επιστολή ζητώ πληροφορίες για την αίτησή μου.
+  example_en: With this letter I am asking about my application.
+  example_audio: me-tin-paroysa-epist-301e54.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Dealing with public services and official procedures
+- id: B1-U04-026
+  greek: με εκτίμηση
+  english: yours faithfully
+  notes: ''
+  gender_or_pos: phrase
+  audio: me-ektimisi-bef381.mp3
+  status: verified
+  example_el: Ευχαριστώ εκ των προτέρων. Με εκτίμηση.
+  example_en: Thank you in advance. Yours faithfully.
+  example_audio: eycharisto-ek-ton-pr-ef3e4c.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Dealing with public services and official procedures
+- id: B1-U04-027
+  greek: σε ποιο γραφείο πρέπει να απευθυνθώ;
+  english: which office should I go to?
+  notes: ''
+  gender_or_pos: phrase
+  audio: se-poio-grafeio-prep-f77221.mp3
+  status: verified
+  example_el: Συγγνώμη, σε ποιο γραφείο πρέπει να απευθυνθώ;
+  example_en: Excuse me, which office should I go to?
+  example_audio: syggnomi-se-poio-gra-62e81e.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Dealing with public services and official procedures
+- id: B1-U04-028
+  greek: ποια δικαιολογητικά χρειάζονται;
+  english: which supporting documents are needed?
+  notes: ''
+  gender_or_pos: phrase
+  audio: poia-dikaiologitika--4d51d0.mp3
+  status: verified
+  example_el: Ποια δικαιολογητικά χρειάζονται για την ανανέωση;
+  example_en: Which documents are needed for the renewal?
+  example_audio: poia-dikaiologitika--78789b.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Dealing with public services and official procedures
+- id: B1-U04-029
+  greek: μένω στην Κύπρο εδώ και χρόνια
+  english: I have lived in Cyprus for years
+  notes: ''
+  gender_or_pos: phrase
+  audio: meno-stin-kypro-edo--04c1ec.mp3
+  status: verified
+  example_el: Μένω στην Κύπρο εδώ και οχτώ χρόνια.
+  example_en: I have lived in Cyprus for eight years.
+  example_audio: meno-stin-kypro-edo--2cdf09.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Dealing with public services and official procedures
+- id: B1-U04-030
+  greek: θέλω να γίνω μέρος της κοινωνίας
+  english: I want to be part of society
+  notes: ''
+  gender_or_pos: phrase
+  audio: thelo-na-gino-meros--937716.mp3
+  status: verified
+  example_el: Μαθαίνω ελληνικά γιατί θέλω να γίνω μέρος της κοινωνίας.
+  example_en: I am learning Greek because I want to be part of society.
+  example_audio: mathaino-ellinika-gi-b19df0.mp3
+  grammatical_info:
+    part_of_speech: phrase
+  keg_communicative_function: Dealing with public services and official procedures

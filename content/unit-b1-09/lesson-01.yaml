@@ -1,0 +1,214 @@
+unit_id: unit-b1-09
+lesson_id: lesson-01
+title: 'Β1 Ακρόαση 9: Ειδήσεις & Συνεντεύξεις (News and Interviews)'
+description: News items and interview answers at B1 speed and length.
+lesson_status: not_started
+lesson_notes: 'How to use: read the question, play the clip twice, answer aloud, then flip.
+
+  Catch the topic first, then the reason and the consequence.'
+entries:
+- id: B1-U09-001
+  greek: Από τον επόμενο μήνα τα λεωφορεία στη Λευκωσία θα περνούν πιο συχνά, ώστε να μειωθεί η κίνηση
+    στο κέντρο.
+  english: From next month buses in Nicosia will run more often, to reduce traffic in the centre.
+  notes: ώστε να = so that.
+  gender_or_pos: listening · news
+  listening_question: Why will buses run more often?
+  listening_answer: To reduce traffic in the centre.
+  audio: apo-ton-epomeno-mina-a90c6f.mp3
+  status: verified
+  keg_communicative_function: Understanding news items and interview answers
+- id: B1-U09-002
+  greek: Λόγω της λειψυδρίας, οι αρχές ζητούν από τους πολίτες να μην πλένουν τα αυτοκίνητα με λάστιχο.
+  english: Because of the water shortage, the authorities ask citizens not to wash cars with a hosepipe.
+  notes: λάστιχο = hosepipe.
+  gender_or_pos: listening · news
+  listening_question: What are citizens asked not to do?
+  listening_answer: Wash cars with a hosepipe.
+  audio: logo-tis-leipsydrias-e17ed3.mp3
+  status: verified
+  keg_communicative_function: Understanding news items and interview answers
+- id: B1-U09-003
+  greek: Σύμφωνα με νέα έρευνα, ένας στους τρεις νέους δυσκολεύεται να βρει σπίτι που να μπορεί να πληρώσει.
+  english: According to new research, one in three young people struggles to find a home they can afford.
+  notes: ''
+  gender_or_pos: listening · news
+  listening_question: What do one in three young people struggle with?
+  listening_answer: Finding affordable housing.
+  audio: symfona-me-nea-ereyn-6c0a0d.mp3
+  status: verified
+  keg_communicative_function: Understanding news items and interview answers
+- id: B1-U09-004
+  greek: Η πυρκαγιά στην επαρχία Λεμεσού τέθηκε υπό έλεγχο, αφού έκαψε πολλά στρέμματα δάσους.
+  english: The fire in Limassol district has been brought under control, after burning a large area of
+    forest.
+  notes: τίθεμαι υπό έλεγχο = be brought under control.
+  gender_or_pos: listening · news
+  listening_question: What is the state of the fire now?
+  listening_answer: It is under control.
+  audio: i-pyrkagia-stin-epar-e89dfd.mp3
+  status: verified
+  keg_communicative_function: Understanding news items and interview answers
+- id: B1-U09-005
+  greek: Οι τιμές του ρεύματος αναμένεται να μειωθούν κατά πέντε τοις εκατό από τον Ιούλιο.
+  english: Electricity prices are expected to fall by five percent from July.
+  notes: αναμένεται να = is expected to.
+  gender_or_pos: listening · news
+  listening_question: What will happen to electricity prices?
+  listening_answer: They will fall by 5% from July.
+  audio: oi-times-toy-reymato-e3a772.mp3
+  status: verified
+  keg_communicative_function: Understanding news items and interview answers
+- id: B1-U09-006
+  greek: Οι εργαζόμενοι στα νοσοκομεία ανακοίνωσαν στάση εργασίας για την Πέμπτη, από τις έντεκα ως τη
+    μία.
+  english: Hospital staff announced a work stoppage on Thursday, from eleven to one.
+  notes: στάση εργασίας = work stoppage.
+  gender_or_pos: listening · news
+  listening_question: What is planned for Thursday?
+  listening_answer: A two-hour stoppage by hospital staff.
+  audio: oi-ergazomenoi-sta-n-444767.mp3
+  status: verified
+  keg_communicative_function: Understanding news items and interview answers
+- id: B1-U09-007
+  greek: Ο δήμος θα δώσει δωρεάν κάδους ανακύκλωσης σε όσα νοικοκυριά κάνουν αίτηση μέχρι το τέλος του
+    μήνα.
+  english: The municipality will give free recycling bins to households that apply by the end of the month.
+  notes: νοικοκυριό = household.
+  gender_or_pos: listening · news
+  listening_question: Who gets a free bin?
+  listening_answer: Households that apply by the end of the month.
+  audio: o-dimos-tha-dosei-do-e90d25.mp3
+  status: verified
+  keg_communicative_function: Understanding news items and interview answers
+- id: B1-U09-008
+  greek: Όταν ήρθα στην Κύπρο δεν ήξερα λέξη ελληνικά, ενώ τώρα δουλεύω όλη μέρα στα ελληνικά.
+  english: When I came to Cyprus I didn't know a word of Greek, whereas now I work all day in Greek.
+  notes: ''
+  gender_or_pos: listening · news
+  listening_question: What has changed for the speaker?
+  listening_answer: They now work in Greek.
+  audio: otan-irtha-stin-kypr-273675.mp3
+  status: verified
+  keg_communicative_function: Understanding news items and interview answers
+- id: B1-U09-009
+  greek: Ξεκίνησα την επιχείρηση με μια φίλη μου, επειδή και οι δύο είχαμε μείνει χωρίς δουλειά.
+  english: I started the business with a friend, because we had both been left without work.
+  notes: ''
+  gender_or_pos: listening · news
+  listening_question: Why did they start a business?
+  listening_answer: Both had lost their jobs.
+  audio: xekinisa-tin-epichei-4b2c0d.mp3
+  status: verified
+  keg_communicative_function: Understanding news items and interview answers
+- id: B1-U09-010
+  greek: Το πιο δύσκολο δεν ήταν η δουλειά, αλλά το ότι ήμουν μακριά από την οικογένειά μου.
+  english: The hardest part was not the work, but being far from my family.
+  notes: ''
+  gender_or_pos: listening · news
+  listening_question: What was hardest?
+  listening_answer: Being away from family.
+  audio: to-pio-dyskolo-den-i-1f450f.mp3
+  status: verified
+  keg_communicative_function: Understanding news items and interview answers
+- id: B1-U09-011
+  greek: Αν και βρέχει από το πρωί, η συναυλία θα γίνει κανονικά, αλλά σε κλειστό χώρο.
+  english: Although it has been raining since morning, the concert will go ahead, but indoors.
+  notes: κανονικά = as normal.
+  gender_or_pos: listening · news
+  listening_question: Is the concert cancelled?
+  listening_answer: No, it moves indoors.
+  audio: an-kai-vrechei-apo-t-7077f3.mp3
+  status: verified
+  keg_communicative_function: Understanding news items and interview answers
+- id: B1-U09-012
+  greek: Το υπουργείο υπενθυμίζει ότι οι αιτήσεις για τις υποτροφίες κλείνουν στις δεκαπέντε Ιουνίου.
+  english: The ministry reminds applicants that scholarship applications close on the fifteenth of June.
+  notes: ''
+  gender_or_pos: listening · news
+  listening_question: What closes on 15 June?
+  listening_answer: Scholarship applications.
+  audio: to-ypoyrgeio-ypenthy-a034fd.mp3
+  status: verified
+  keg_communicative_function: Understanding news items and interview answers
+- id: B1-U09-013
+  greek: Εμείς οι εθελοντές μαζευόμαστε κάθε δεύτερο Σάββατο και μοιράζουμε φαγητό σε ηλικιωμένους.
+  english: We volunteers meet every other Saturday and hand out food to elderly people.
+  notes: κάθε δεύτερο = every other.
+  gender_or_pos: listening · news
+  listening_question: How often do they meet?
+  listening_answer: Every other Saturday.
+  audio: emeis-oi-ethelontes--04c072.mp3
+  status: verified
+  keg_communicative_function: Understanding news items and interview answers
+- id: B1-U09-014
+  greek: Περισσότεροι τουρίστες επισκέφθηκαν το νησί φέτος, όμως ξόδεψαν λιγότερα χρήματα από πέρσι.
+  english: More tourists visited the island this year, but they spent less money than last year.
+  notes: ''
+  gender_or_pos: listening · news
+  listening_question: What fell compared with last year?
+  listening_answer: Spending.
+  audio: perissoteroi-toyrist-66779e.mp3
+  status: verified
+  keg_communicative_function: Understanding news items and interview answers
+- id: B1-U09-015
+  greek: Η καινούρια εφαρμογή σας επιτρέπει να κλείνετε ραντεβού με τον γιατρό χωρίς να τηλεφωνείτε.
+  english: The new app lets you book doctor's appointments without phoning.
+  notes: ''
+  gender_or_pos: listening · news
+  listening_question: What is the advantage of the app?
+  listening_answer: Booking without phoning.
+  audio: i-kainoyria-efarmogi-08250b.mp3
+  status: verified
+  keg_communicative_function: Understanding news items and interview answers
+- id: B1-U09-016
+  greek: Ο δρόμος προς το Τρόοδος θα παραμείνει κλειστός για τα φορτηγά μέχρι να καθαριστεί το χιόνι.
+  english: The road to Troodos will remain closed to lorries until the snow is cleared.
+  notes: φορτηγό = lorry.
+  gender_or_pos: listening · news
+  listening_question: Who cannot use the road?
+  listening_answer: Lorries.
+  audio: o-dromos-pros-to-tro-cdfc0c.mp3
+  status: verified
+  keg_communicative_function: Understanding news items and interview answers
+- id: B1-U09-017
+  greek: Κόψαμε το πλαστικό στο εστιατόριό μας και, προς έκπληξή μας, οι πελάτες το στήριξαν αμέσως.
+  english: We cut out plastic in our restaurant and, to our surprise, customers supported it straight
+    away.
+  notes: προς έκπληξή μας = to our surprise.
+  gender_or_pos: listening · news
+  listening_question: How did customers react?
+  listening_answer: They supported it.
+  audio: kopsame-to-plastiko--47f88a.mp3
+  status: verified
+  keg_communicative_function: Understanding news items and interview answers
+- id: B1-U09-018
+  greek: Δεν θα έλεγα ότι μετανιώνω, αλλά αν ξεκινούσα σήμερα, θα σπούδαζα κάτι διαφορετικό.
+  english: I wouldn't say I regret it, but if I were starting today, I would study something different.
+  notes: μετανιώνω = to regret.
+  gender_or_pos: listening · news
+  listening_question: What would the speaker change?
+  listening_answer: What they studied.
+  audio: den-tha-elega-oti-me-c6fef3.mp3
+  status: verified
+  keg_communicative_function: Understanding news items and interview answers
+- id: B1-U09-019
+  greek: Η βιβλιοθήκη της περιοχής θα ανοίγει και τις Κυριακές, μετά από αίτημα των φοιτητών.
+  english: The local library will also open on Sundays, following a request from students.
+  notes: αίτημα = request.
+  gender_or_pos: listening · news
+  listening_question: Who asked for Sunday opening?
+  listening_answer: The students.
+  audio: i-vivliothiki-tis-pe-288d31.mp3
+  status: verified
+  keg_communicative_function: Understanding news items and interview answers
+- id: B1-U09-020
+  greek: Οι γιατροί συμβουλεύουν τους ηλικιωμένους να μένουν σε δροσερούς χώρους όσο διαρκεί ο καύσωνας.
+  english: Doctors advise elderly people to stay somewhere cool while the heatwave lasts.
+  notes: καύσωνας = heatwave.
+  gender_or_pos: listening · news
+  listening_question: Who is the advice for?
+  listening_answer: Elderly people.
+  audio: oi-giatroi-symvoyley-d62d1d.mp3
+  status: verified
+  keg_communicative_function: Understanding news items and interview answers

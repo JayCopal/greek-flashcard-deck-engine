@@ -56,8 +56,10 @@ entries:
     επέτειος γιορτάζεται την 1η Οκτωβρίου.
   example2_en: Although independence was proclaimed on 16 August, the official national
     anniversary is celebrated on 1 October.
-  audio: null
-  status: pending_tts
+  audio: pote-anakirychthike--286c0f.mp3
+  status: verified
+  example_audio: i-kypriaki-dimokrati-aeb121.mp3
+  example2_audio: an-kai-i-anexartisia-8431c7.mp3
 - id: CYP-U02-002
   greek: — Πότε γιορτάζεται η Ημέρα Ανεξαρτησίας της Κυπριακής Δημοκρατίας; — Την
     1η Οκτωβρίου.
@@ -79,8 +81,10 @@ entries:
     Οκτωβρίου λόγω των υψηλών θερμοκρασιών του καλοκαιριού.
   example2_en: Cyprus Independence Day was moved from August to 1 October due to the
     high summer temperatures.
-  audio: null
-  status: pending_tts
+  audio: pote-giortazetai-i-i-aa1e01.mp3
+  status: verified
+  example_audio: tin-1i-oktovrioy-ein-633248.mp3
+  example2_audio: i-imera-anexartisias-ba6af6.mp3
 - id: CYP-U02-003
   greek: ο απελευθερωτικός αγώνας της ΕΟΚΑ
   phonetic_hint: oh ah-peh-lef-theh-roh-tee-KOHS ah-GHOH-nahs tees eh-OH-kah
@@ -99,8 +103,10 @@ entries:
   example2_el: Η 1η Απριλίου είναι επίσημη εθνική επέτειος και αργία στην Κύπρο.
   example2_en: April 1st is an official national anniversary and public holiday in
     Cyprus.
-  audio: null
-  status: pending_tts
+  audio: o-apeleytherotikos-a-0e08a4.mp3
+  status: verified
+  example_audio: o-apeleytherotikos-a-b45868.mp3
+  example2_audio: i-1i-aprilioy-einai--34187d.mp3
 - id: CYP-U02-004
   greek: οι Συμφωνίες Ζυρίχης-Λονδίνου
   phonetic_hint: ee seem-foh-NEE-ehs zee-REE-khees lohn-THEE-noo
@@ -122,8 +128,10 @@ entries:
     στρατιωτικές βάσεις στο Ακρωτήρι και στη Δεκέλεια.
   example2_en: Under these agreements, the United Kingdom retained two Sovereign Base
     Areas at Akrotiri and Dhekelia.
-  audio: null
-  status: pending_tts
+  audio: oi-symfonies-zyrichi-9f09f5.mp3
+  status: verified
+  example_audio: oi-symfonies-zyrichi-6ca841.mp3
+  example2_audio: me-tis-symfonies-ayt-22281e.mp3
 - id: CYP-U02-005
   greek: — Ποιος ήταν ο πρώτος Πρόεδρος της Κυπριακής Δημοκρατίας; — Ο Αρχιεπίσκοπος
     Μακάριος Γ΄.
@@ -145,8 +153,10 @@ entries:
     Φαζίλ Κουτσιούκ.
   example2_en: The Turkish Cypriot Fazil Kucuk was elected first Vice-President of
     the Republic of Cyprus in 1960.
-  audio: null
-  status: pending_tts
+  audio: poios-itan-o-protos--db10e5.mp3
+  status: verified
+  example_audio: o-archiepiskopos-mak-eae3b6.mp3
+  example2_audio: protos-antiproedros--5c9adb.mp3
 - id: CYP-U02-006
   greek: οι εγγυήτριες δυνάμεις
   phonetic_hint: ee ehng-ghee-EE-tree-ehs thee-NAH-mees
@@ -168,8 +178,10 @@ entries:
     και την εδαφική ακεραιότητα της Κύπρου.
   example2_en: The guarantor powers undertook the obligation to protect the independence
     and territorial integrity of Cyprus.
-  audio: null
-  status: pending_tts
+  audio: oi-eggyitries-dyname-620328.mp3
+  status: verified
+  example_audio: poies-itan-oi-treis--fbbe84.mp3
+  example2_audio: oi-eggyitries-dyname-ffc6f9.mp3
 - id: CYP-U02-007
   greek: η Πράσινη Γραμμή (η Νεκρή Ζώνη)
   phonetic_hint: ee PRAH-see-nee ghrah-MEE (ee neh-KREE ZOH-nee)
@@ -191,8 +203,10 @@ entries:
     στην Κύπρο (ΟΥΝΦΙΚΥΠ).
   example2_en: The Buffer Zone is controlled by the United Nations Peacekeeping Force
     in Cyprus (UNFICYP).
-  audio: null
-  status: pending_tts
+  audio: i-prasini-grammi-i-n-2303fe.mp3
+  status: verified
+  example_audio: i-prasini-grammi-cho-cdd753.mp3
+  example2_audio: i-nekri-zoni-elegche-ce3b3f.mp3
 - id: CYP-U02-008
   greek: η ΟΥΝΦΙΚΥΠ (Ειρηνευτική Δύναμη του ΟΗΕ)
   phonetic_hint: ee OON-fee-keep (ee-ree-nef-tee-KEE THEE-nah-mee too oh-ee-EH)
@@ -212,8 +226,10 @@ entries:
     της ειρήνης.
   example2_en: The mission of UNFICYP is the supervision of the Buffer Zone and the
     maintenance of peace.
-  audio: null
-  status: pending_tts
+  audio: i-oynfikyp-eirineyti-423f1a.mp3
+  status: verified
+  example_audio: i-eirineytiki-dynami-4d2ed8.mp3
+  example2_audio: apostoli-tis-oynfiky-deb7e0.mp3
 - id: CYP-U02-009
   greek: το πραξικόπημα της 15ης Ιουλίου 1974
   phonetic_hint: toh prahk-see-KOH-pee-mah tees theh-kah-PEHN-dees ee-oo-LEE-oo 1974
@@ -233,8 +249,10 @@ entries:
     να εισβάλει στην Κύπρο πέντε ημέρες αργότερα.
   example2_en: The coup of 15 July 1974 gave Turkey the pretext to invade Cyprus five
     days later.
-  audio: null
-  status: pending_tts
+  audio: to-praxikopima-tis-1-3dacf9.mp3
+  status: verified
+  example_audio: stis-15-ioylioy-1974-7beedb.mp3
+  example2_audio: to-praxikopima-tis-1-aeb7d6.mp3
 - id: CYP-U02-010
   greek: — Πότε έγινε η τουρκική εισβολή στην Κύπρο; — Στις 20 Ιουλίου 1974.
   phonetic_hint: POH-teh EH-yee-neh ee toor-kee-KEE ees-voh-LEE steen KEE-proh? stees
@@ -254,8 +272,10 @@ entries:
   example2_el: Η δεύτερη φάση της τουρκικής εισβολής εκδηλώθηκε στις 14 Αυγούστου
     1974.
   example2_en: The second phase of the Turkish invasion took place on 14 August 1974.
-  audio: null
-  status: pending_tts
+  audio: pote-egine-i-toyrkik-5c2fab.mp3
+  status: verified
+  example_audio: i-toyrkiki-eisvoli-s-b53b7d.mp3
+  example2_audio: i-deyteri-fasi-tis-t-4382cf.mp3
 - id: CYP-U02-011
   greek: τα κατεχόμενα εδάφη
   phonetic_hint: tah kah-teh-KHOH-meh-nah eh-THAH-fee
@@ -274,8 +294,10 @@ entries:
     under Turkish military occupation since 1974.
   example2_el: Η επαρχία της Κερύνειας βρίσκεται εξ ολοκλήρου στα κατεχόμενα εδάφη.
   example2_en: The district of Kyrenia is located entirely within the occupied territories.
-  audio: null
-  status: pending_tts
+  audio: ta-katechomena-edafi-bce98f.mp3
+  status: verified
+  example_audio: peripoy-to-37-toy-ed-94c752.mp3
+  example2_audio: i-eparchia-tis-keryn-f378a6.mp3
 - id: CYP-U02-012
   greek: οι πρόσφυγες
   phonetic_hint: ee PROH-sfee-yehs
@@ -296,8 +318,10 @@ entries:
   example2_el: Το κράτος δημιούργησε προσφυγικούς συνοικισμούς για τη στέγαση των
     εκτοπισθέντων πολιτών.
   example2_en: The state created refugee housing estates to house the displaced citizens.
-  audio: null
-  status: pending_tts
+  audio: oi-prosfyges-c22eb0.mp3
+  status: verified
+  example_audio: to-1974-peripoy-diak-190c7d.mp3
+  example2_audio: to-kratos-dimioyrgis-62f688.mp3
 - id: CYP-U02-013
   greek: οι αγνοούμενοι
   phonetic_hint: ee ah-ghnoh-OO-meh-nee
@@ -320,8 +344,10 @@ entries:
     πτυχές της τουρκικής εισβολής.
   example2_en: The issue of missing persons constitutes one of the most tragic humanitarian
     aspects of the Turkish invasion.
-  audio: null
-  status: pending_tts
+  audio: oi-agnooymenoi-a7e6ca.mp3
+  status: verified
+  example_audio: i-diereynitiki-epitr-e45114.mp3
+  example2_audio: to-zitima-ton-agnooy-e90ba5.mp3
 - id: CYP-U02-014
   greek: οι εγκλωβισμένοι
   phonetic_hint: ee ehng-gloh-veez-MEH-nee
@@ -344,8 +370,10 @@ entries:
     για τα παιδιά των εγκλωβισμένων.
   example2_en: In Rizokarpaso, a Greek primary school and high school operate for
     the children of the enclaved.
-  audio: null
-  status: pending_tts
+  audio: oi-egklovismenoi-4fe4ef.mp3
+  status: verified
+  example_audio: oi-egklovismenoi-par-e9d86e.mp3
+  example2_audio: sto-rizokarpaso-leit-d450b1.mp3
 - id: CYP-U02-015
   greek: — Πότε έγινε η παράνομη ανακήρυξη του «ψευδοκράτους» στα κατεχόμενα; — Στις
     15 Νοεμβρίου 1983.
@@ -368,8 +396,10 @@ entries:
     541 και κάλεσε όλα τα κράτη να μην το αναγνωρίσουν.
   example2_en: The UN Security Council condemned this action with Resolution 541 and
     called on all states not to recognize it.
-  audio: null
-  status: pending_tts
+  audio: pote-egine-i-paranom-3566b6.mp3
+  status: verified
+  example_audio: stis-15-noemvrioy-19-35b998.mp3
+  example2_audio: to-symvoylio-asfalei-6179b9.mp3
 - id: CYP-U02-016
   greek: — Ποιος διετέλεσε Πρόεδρος της Κυπριακής Δημοκρατίας αμέσως μετά τον θάνατο
     του Μακαρίου Γ΄ (1977–1988); — Ο Σπύρος Κυπριανού.
@@ -391,8 +421,10 @@ entries:
     (1988–1993).
   example2_en: After Spyros Kyprianou, George Vasiliou was elected third President
     (1988–1993).
-  audio: null
-  status: pending_tts
+  audio: poios-dietelese-proe-6ab49f.mp3
+  status: verified
+  example_audio: o-spyros-kyprianoy-y-0da3d7.mp3
+  example2_audio: meta-ton-spyro-kypri-2c1208.mp3
 - id: CYP-U02-017
   greek: ο Γιώργος Βασιλείου (Πρόεδρος 1988–1993)
   phonetic_hint: oh YOR-ghos vah-see-LEE-oo
@@ -412,8 +444,10 @@ entries:
     το 1989.
   example2_en: During George Vasiliou's term, the University of Cyprus was also founded
     in 1989.
-  audio: null
-  status: pending_tts
+  audio: o-giorgos-vasileioy--cc7e45.mp3
+  status: verified
+  example_audio: epi-proedrias-toy-gi-a38dd2.mp3
+  example2_audio: kata-ti-thiteia-toy--159053.mp3
 - id: CYP-U02-018
   greek: ο Γλαύκος Κληρίδης (Πρόεδρος 1993–2003)
   phonetic_hint: oh GHLAHF-kos klee-REE-thees
@@ -433,8 +467,10 @@ entries:
     διαπραγματεύσεις της Κύπρου με την Ευρωπαϊκή Ένωση.
   example2_en: During Glafcos Clerides's administration, Cyprus's accession negotiations
     with the European Union were completed.
-  audio: null
-  status: pending_tts
+  audio: o-glaykos-kliridis-p-ee213f.mp3
+  status: verified
+  example_audio: o-glaykos-kliridis-d-4d2e9f.mp3
+  example2_audio: kata-ti-diakyvernisi-802fc4.mp3
 - id: CYP-U02-019
   greek: — Ποιος ήταν Πρόεδρος της Κυπριακής Δημοκρατίας το 2004 κατά την ένταξη στην
     Ευρωπαϊκή Ένωση; — Ο Τάσσος Παπαδόπουλος.
@@ -458,8 +494,10 @@ entries:
     Ένωση (2004) και στην Ευρωζώνη (2008).
   example2_en: During Tassos Papadopoulos's presidency, Cyprus joined the European
     Union (2004) and the Eurozone (2008).
-  audio: null
-  status: pending_tts
+  audio: poios-itan-proedros--eef916.mp3
+  status: verified
+  example_audio: o-tassos-papadopoylo-110549.mp3
+  example2_audio: epi-proedrias-tassoy-e7fcaa.mp3
 - id: CYP-U02-020
   greek: το δημοψήφισμα για το Σχέδιο Ανάν (24 Απριλίου 2004)
   phonetic_hint: toh theem-oh-PSEE-feez-mah yah toh SKHEH-thee-oh ah-NAHN
@@ -481,8 +519,10 @@ entries:
     και εγκρίθηκε από το 65% των Τουρκοκυπρίων.
   example2_en: The Annan Plan was rejected by the majority (76%) of Greek Cypriots
     and approved by 65% of Turkish Cypriots.
-  audio: null
-  status: pending_tts
+  audio: to-dimopsifisma-gia--888f09.mp3
+  status: verified
+  example_audio: stis-24-aprilioy-200-c1b02d.mp3
+  example2_audio: to-schedio-anan-apor-cf41e1.mp3
 - id: CYP-U02-021
   greek: — Πότε εντάχθηκε επίσημα η Κυπριακή Δημοκρατία στην Ευρωπαϊκή Ένωση; — Την
     1η Μαΐου 2004.
@@ -505,8 +545,10 @@ entries:
     κεκτημένου αναστέλλεται στις κατεχόμενες περιοχές.
   example2_en: While the whole of Cyprus joined the EU, the application of the European
     acquis is suspended in the occupied areas.
-  audio: null
-  status: pending_tts
+  audio: pote-entachthike-epi-a48b0b.mp3
+  status: verified
+  example_audio: i-kypriaki-dimokrati-741394.mp3
+  example2_audio: eno-olokliri-i-kypro-a38a6e.mp3
 - id: CYP-U02-022
   greek: ο Δημήτρης Χριστόφιας (Πρόεδρος 2008–2013)
   phonetic_hint: oh theem-EE-trees khree-STOH-fyahs
@@ -527,8 +569,10 @@ entries:
     του Συμβουλίου της Ευρωπαϊκής Ένωσης.
   example2_en: In the second half of 2012, Cyprus assumed the Presidency of the Council
     of the European Union for the first time.
-  audio: null
-  status: pending_tts
+  audio: o-dimitris-christofi-75a766.mp3
+  status: verified
+  example_audio: o-dimitris-christofi-7cbd3d.mp3
+  example2_audio: to-deytero-examino-t-fd6570.mp3
 - id: CYP-U02-023
   greek: ο Νίκος Αναστασιάδης (Πρόεδρος 2013–2023)
   phonetic_hint: oh NEE-kos ah-nah-stah-see-AH-thees
@@ -549,8 +593,10 @@ entries:
     το 2018.
   example2_en: He was elected President for two consecutive five-year terms, in 2013
     and 2018.
-  audio: null
-  status: pending_tts
+  audio: o-nikos-anastasiadis-8a6e52.mp3
+  status: verified
+  example_audio: o-nikos-anastasiadis-85af75.mp3
+  example2_audio: exelegi-proedros-gia-2064a7.mp3
 - id: CYP-U02-024
   greek: η Διζωνική Δικοινοτική Ομοσπονδία (ΔΔΟ)
   phonetic_hint: ee thee-zoh-nee-KEE thee-kee-noh-tee-KEE oh-moh-spon-THEE-ah
@@ -572,8 +618,10 @@ entries:
     και μία ιθαγένεια.
   example2_en: The solution provides for one state with a single sovereignty, a single
     international personality, and a single citizenship.
-  audio: null
-  status: pending_tts
+  audio: i-dizoniki-dikoinoti-76a851.mp3
+  status: verified
+  example_audio: ta-psifismata-toy-oi-cf6d74.mp3
+  example2_audio: i-lysi-pronoei-ena-k-685762.mp3
 - id: CYP-U02-025
   greek: τα Βαρώσια (η περίκλειστη πόλη της Αμμοχώστου)
   phonetic_hint: tah vah-ROH-syah (ee peh-REE-klee-stee POH-lee tees ah-moh-KHOH-stoo)
@@ -596,8 +644,10 @@ entries:
     κατοίκους τους υπό τη διοίκηση του ΟΗΕ.
   example2_en: UN Resolution 550 calls for the return of Varosha to its lawful inhabitants
     under UN administration.
-  audio: null
-  status: pending_tts
+  audio: ta-varosia-i-perikle-b4fa05.mp3
+  status: verified
+  example_audio: ta-varosia-einai-i-p-e74828.mp3
+  example2_audio: to-psifisma-550-toy--43867e.mp3
 - id: CYP-U02-026
   greek: οι Κυρίαρχες Βρετανικές Βάσεις (Ακρωτήρι & Δεκέλεια)
   phonetic_hint: ee kee-REE-ahr-khehs vreh-tah-nee-KEHS VAH-sees (ah-kroh-TEE-ree
@@ -618,8 +668,10 @@ entries:
   example2_el: Οι Βρετανικές Βάσεις καλύπτουν περίπου το 3% της συνολικής έκτασης
     του νησιού.
   example2_en: The British Bases cover approximately 3% of the total area of the island.
-  audio: null
-  status: pending_tts
+  audio: oi-kyriarches-vretan-c6eab3.mp3
+  status: verified
+  example_audio: poy-vriskontai-oi-dy-ffedbb.mp3
+  example2_audio: oi-vretanikes-vaseis-0c7387.mp3
 - id: CYP-U02-027
   greek: η διάνοιξη των οδοφραγμάτων (2003)
   phonetic_hint: ee thee-AH-neek-see ton oh-thoh-frahgh-MAH-ton
@@ -640,8 +692,10 @@ entries:
   example2_el: Το οδόφραγμα της οδού Λήδρας στο κέντρο της Λευκωσίας άνοιξε το 2008.
   example2_en: The Ledra Street crossing point in the center of Nicosia opened in
     2008.
-  audio: null
-  status: pending_tts
+  audio: i-dianoixi-ton-odofr-a07441.mp3
+  status: verified
+  example_audio: ton-aprilio-toy-2003-2e2077.mp3
+  example2_audio: to-odofragma-tis-odo-2b7f32.mp3
 - id: CYP-U02-028
   greek: τα Φυλακισμένα Μνήματα
   phonetic_hint: tah fee-lah-keez-MEH-nah MNEE-mah-tah
@@ -662,8 +716,10 @@ entries:
     ο Μιχαλάκης Καραολής και ο Ευαγόρας Παλληκαρίδης.
   example2_en: Thirteen EOKA fighters are buried there, including Michalakis Karaolis
     and Evagoras Pallikarides.
-  audio: null
-  status: pending_tts
+  audio: ta-fylakismena-mnima-74a3fe.mp3
+  status: verified
+  example_audio: ta-fylakismena-mnima-5db834.mp3
+  example2_audio: ekei-einai-thammenoi-6ad0d2.mp3
 - id: CYP-U02-029
   greek: ο Τύμβος της Μακεδονίτισσας
   phonetic_hint: oh TEEM-vos tees mah-keh-thoh-NEE-tee-sahs
@@ -684,8 +740,10 @@ entries:
     μνημόσυνο παρουσία του Προέδρου της Δημοκρατίας.
   example2_en: Every year on 20 July, an official memorial service is held at the
     Makedonitissa Tomb in the presence of the President of the Republic.
-  audio: null
-  status: pending_tts
+  audio: o-tymvos-tis-makedon-114219.mp3
+  status: verified
+  example_audio: o-tymvos-tis-makedon-52932e.mp3
+  example2_audio: kathe-chrono-stis-20-8ee5c9.mp3
 - id: CYP-U02-030
   greek: η έκρηξη στη ναυτική βάση στο Μαρί (11 Ιουλίου 2011)
   phonetic_hint: ee EH-kreek-see stee nahf-tee-KEE VAH-see stoh mah-REE
@@ -707,5 +765,7 @@ entries:
     σταθμός του Βασιλικού.
   example2_en: The explosion at Mari also destroyed the neighboring Vassilikos power
     station.
-  audio: null
-  status: pending_tts
+  audio: i-ekrixi-sti-naytiki-31b6f3.mp3
+  status: verified
+  example_audio: stis-11-ioylioy-2011-439d86.mp3
+  example2_audio: apo-tin-ekrixi-sto-m-95e142.mp3

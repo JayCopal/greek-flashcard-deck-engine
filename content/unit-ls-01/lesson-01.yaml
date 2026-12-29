@@ -1,0 +1,209 @@
+unit_id: unit-ls-01
+lesson_id: lesson-01
+title: 'Ακρόαση 1: Ανακοινώσεις (Public Announcements)'
+description: Station, airport, port, shop and school announcements.
+lesson_status: not_started
+lesson_notes: 'How to use: read the question, play the clip twice, answer aloud, then flip.
+
+  Listen for: where, what time, which platform or gate, and what you must do.'
+entries:
+- id: A2-LS01-001
+  greek: Το τρένο για τη Θεσσαλονίκη θα φύγει στις εφτά και μισή από την αποβάθρα δύο.
+  english: The train to Thessaloniki will leave at half past seven from platform two.
+  notes: αποβάθρα = platform.
+  gender_or_pos: listening · announcement
+  listening_question: What time does the train leave?
+  listening_answer: At 7:30.
+  audio: to-treno-gia-ti-thes-1cdb28.mp3
+  status: verified
+  keg_communicative_function: Understanding short public announcements
+- id: A2-LS01-002
+  greek: Προσοχή, παρακαλώ. Η πτήση για το Λονδίνο έχει καθυστέρηση σαράντα λεπτά.
+  english: Attention, please. The flight to London is delayed by forty minutes.
+  notes: καθυστέρηση = delay.
+  gender_or_pos: listening · announcement
+  listening_question: How long is the delay?
+  listening_answer: 40 minutes.
+  audio: prosochi-parakalo-i--053639.mp3
+  status: verified
+  keg_communicative_function: Understanding short public announcements
+- id: A2-LS01-003
+  greek: Οι επιβάτες για τη Ρόδο παρακαλούνται να πάνε στην έξοδο οχτώ.
+  english: Passengers for Rhodes are asked to go to gate eight.
+  notes: έξοδος = gate at an airport.
+  gender_or_pos: listening · announcement
+  listening_question: Which gate should passengers go to?
+  listening_answer: Gate 8.
+  audio: oi-epivates-gia-ti-r-68b85e.mp3
+  status: verified
+  keg_communicative_function: Understanding short public announcements
+- id: A2-LS01-004
+  greek: Το πλοίο για τη Νάξο δεν θα φύγει σήμερα, γιατί φυσάει πολύ.
+  english: The ferry to Naxos will not leave today, because it is very windy.
+  notes: φυσάει = it is windy.
+  gender_or_pos: listening · announcement
+  listening_question: Why is the ferry not leaving?
+  listening_answer: Because of strong wind.
+  audio: to-ploio-gia-ti-naxo-4657ce.mp3
+  status: verified
+  keg_communicative_function: Understanding short public announcements
+- id: A2-LS01-005
+  greek: Αγαπητοί πελάτες, το κατάστημα κλείνει σε δέκα λεπτά. Παρακαλούμε πηγαίνετε στο ταμείο.
+  english: Dear customers, the shop closes in ten minutes. Please go to the checkout.
+  notes: ταμείο = checkout.
+  gender_or_pos: listening · announcement
+  listening_question: What should customers do?
+  listening_answer: Go to the checkout; the shop closes in 10 minutes.
+  audio: agapitoi-pelates-to--cca812.mp3
+  status: verified
+  keg_communicative_function: Understanding short public announcements
+- id: A2-LS01-006
+  greek: Σήμερα στο σούπερ μάρκετ μας τα φρούτα έχουν έκπτωση είκοσι τοις εκατό.
+  english: Today in our supermarket fruit is twenty percent off.
+  notes: έκπτωση = discount.
+  gender_or_pos: listening · announcement
+  listening_question: What is discounted today?
+  listening_answer: Fruit, by 20%.
+  audio: simera-sto-soyper-ma-75fd33.mp3
+  status: verified
+  keg_communicative_function: Understanding short public announcements
+- id: A2-LS01-007
+  greek: Η επόμενη στάση είναι Σύνταγμα. Αλλαγή για την κόκκινη γραμμή.
+  english: The next stop is Syntagma. Change for the red line.
+  notes: αλλαγή = change of line.
+  gender_or_pos: listening · announcement
+  listening_question: What can you do at the next stop?
+  listening_answer: Change to the red line.
+  audio: i-epomeni-stasi-eina-9caa14.mp3
+  status: verified
+  keg_communicative_function: Understanding short public announcements
+- id: A2-LS01-008
+  greek: Το μουσείο θα είναι κλειστό τη Δευτέρα λόγω εργασιών.
+  english: The museum will be closed on Monday because of works.
+  notes: λόγω = because of.
+  gender_or_pos: listening · announcement
+  listening_question: When is the museum closed?
+  listening_answer: On Monday.
+  audio: to-moyseio-tha-einai-2871da.mp3
+  status: verified
+  keg_communicative_function: Understanding short public announcements
+- id: A2-LS01-009
+  greek: Παρακαλείται ο οδηγός του άσπρου αυτοκινήτου να το μετακινήσει από την είσοδο.
+  english: Would the driver of the white car please move it from the entrance.
+  notes: μετακινώ = to move something.
+  gender_or_pos: listening · announcement
+  listening_question: Who is being called?
+  listening_answer: The driver of the white car.
+  audio: parakaleitai-o-odigo-0cf883.mp3
+  status: verified
+  keg_communicative_function: Understanding short public announcements
+- id: A2-LS01-010
+  greek: Χάθηκε ένα μικρό αγόρι με μπλε μπλούζα. Η μητέρα του περιμένει στην πληροφορία.
+  english: A little boy in a blue top is lost. His mother is waiting at the information desk.
+  notes: χάθηκε = got lost.
+  gender_or_pos: listening · announcement
+  listening_question: Where is the mother waiting?
+  listening_answer: At the information desk.
+  audio: chathike-ena-mikro-a-da0692.mp3
+  status: verified
+  keg_communicative_function: Understanding short public announcements
+- id: A2-LS01-011
+  greek: Λόγω απεργίας, το μετρό δεν θα λειτουργήσει αύριο από τις δώδεκα ως τις τέσσερις.
+  english: Because of a strike, the metro will not run tomorrow from twelve to four.
+  notes: απεργία = strike.
+  gender_or_pos: listening · announcement
+  listening_question: Why will the metro stop?
+  listening_answer: Because of a strike.
+  audio: logo-apergias-to-met-4b5e5b.mp3
+  status: verified
+  keg_communicative_function: Understanding short public announcements
+- id: A2-LS01-012
+  greek: Η βιβλιοθήκη ανοίγει κάθε μέρα από τις εννιά το πρωί ως τις οχτώ το βράδυ.
+  english: The library opens every day from nine in the morning until eight in the evening.
+  notes: ''
+  gender_or_pos: listening · announcement
+  listening_question: When does the library close?
+  listening_answer: At 8 in the evening.
+  audio: i-vivliothiki-anoige-97ad3f.mp3
+  status: verified
+  keg_communicative_function: Understanding short public announcements
+- id: A2-LS01-013
+  greek: Παρακαλούμε να κλείσετε τα κινητά σας. Η παράσταση αρχίζει σε πέντε λεπτά.
+  english: Please switch off your mobiles. The performance starts in five minutes.
+  notes: παράσταση = performance.
+  gender_or_pos: listening · announcement
+  listening_question: What are people asked to do?
+  listening_answer: Switch off their mobile phones.
+  audio: parakaloyme-na-kleis-343d86.mp3
+  status: verified
+  keg_communicative_function: Understanding short public announcements
+- id: A2-LS01-014
+  greek: Το λεωφορείο αριθμός δεκαπέντε δεν περνάει σήμερα από το κέντρο.
+  english: Bus number fifteen is not going through the centre today.
+  notes: περνάει = passes through.
+  gender_or_pos: listening · announcement
+  listening_question: Which bus is affected?
+  listening_answer: Number 15.
+  audio: to-leoforeio-arithmo-8c8c16.mp3
+  status: verified
+  keg_communicative_function: Understanding short public announcements
+- id: A2-LS01-015
+  greek: Οι γονείς των μαθητών της πρώτης τάξης να έρθουν στο σχολείο την Τετάρτη στις έξι.
+  english: Parents of first-year pupils should come to the school on Wednesday at six.
+  notes: τάξη = class, year.
+  gender_or_pos: listening · announcement
+  listening_question: Which day is the meeting?
+  listening_answer: Wednesday, at 6.
+  audio: oi-goneis-ton-mathit-e7838f.mp3
+  status: verified
+  keg_communicative_function: Understanding short public announcements
+- id: A2-LS01-016
+  greek: Αύριο δεν θα υπάρχει νερό στην οδό Αθηνάς από τις οχτώ ως τη μία.
+  english: Tomorrow there will be no water on Athinas Street from eight until one.
+  notes: ''
+  gender_or_pos: listening · announcement
+  listening_question: What will be cut off?
+  listening_answer: The water.
+  audio: ayrio-den-tha-yparch-96cae7.mp3
+  status: verified
+  keg_communicative_function: Understanding short public announcements
+- id: A2-LS01-017
+  greek: Στον δεύτερο όροφο θα βρείτε παιδικά ρούχα και παιχνίδια.
+  english: On the second floor you will find children's clothes and toys.
+  notes: όροφος = floor.
+  gender_or_pos: listening · announcement
+  listening_question: What is on the second floor?
+  listening_answer: Children's clothes and toys.
+  audio: ston-deytero-orofo-t-8bbdaa.mp3
+  status: verified
+  keg_communicative_function: Understanding short public announcements
+- id: A2-LS01-018
+  greek: Η πτήση από τη Λάρνακα έφτασε. Οι αποσκευές βγαίνουν στον ιμάντα τρία.
+  english: The flight from Larnaca has arrived. Luggage is coming out on belt three.
+  notes: ιμάντας = baggage belt.
+  gender_or_pos: listening · announcement
+  listening_question: Where do you collect the luggage?
+  listening_answer: On belt 3.
+  audio: i-ptisi-apo-ti-larna-255dd5.mp3
+  status: verified
+  keg_communicative_function: Understanding short public announcements
+- id: A2-LS01-019
+  greek: Το γυμναστήριο θα μείνει κλειστό από την Παρασκευή ως την Κυριακή.
+  english: The gym will stay closed from Friday to Sunday.
+  notes: ''
+  gender_or_pos: listening · announcement
+  listening_question: How many days is the gym closed?
+  listening_answer: 'Three: Friday, Saturday, Sunday.'
+  audio: to-gymnastirio-tha-m-28e8fb.mp3
+  status: verified
+  keg_communicative_function: Understanding short public announcements
+- id: A2-LS01-020
+  greek: Προσοχή στο κενό μεταξύ του συρμού και της αποβάθρας.
+  english: Mind the gap between the train and the platform.
+  notes: συρμός = metro train.
+  gender_or_pos: listening · announcement
+  listening_question: What are you told to watch out for?
+  listening_answer: The gap between the train and the platform.
+  audio: prosochi-sto-keno-me-1deefd.mp3
+  status: verified
+  keg_communicative_function: Understanding short public announcements

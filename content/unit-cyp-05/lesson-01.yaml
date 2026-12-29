@@ -52,8 +52,10 @@ entries:
     Κερύνειας και το ειδώλιο του Πωμού.
   example2_en: Depicted on the Cypriot euro coins are the mouflon, the Kyrenia ship,
     and the idol of Pomos.
-  audio: null
-  status: pending_tts
+  audio: poio-einai-to-episim-a0ac32.mp3
+  status: verified
+  example_audio: tin-1i-ianoyarioy-20-be61d7.mp3
+  example2_audio: sta-kypriaka-kermata-2de2d6.mp3
 - id: CYP-U05-002
   greek: ο τομέας των υπηρεσιών (ο τριτογενής τομέας)
   phonetic_hint: oh toh-MEH-ahs ton ee-pee-reh-see-ON (oh tree-toh-yeh-NEES toh-MEH-ahs)
@@ -74,8 +76,10 @@ entries:
     Εγχώριο Προϊόν (ΑΕΠ) της Κύπρου.
   example2_en: The tertiary services sector contributes over 80% to the Gross Domestic
     Product (GDP) of Cyprus.
-  audio: null
-  status: pending_tts
+  audio: o-tomeas-ton-ypiresi-a5c34c.mp3
+  status: verified
+  example_audio: poios-einai-o-simant-4e099f.mp3
+  example2_audio: o-tritogenis-tomeas--470337.mp3
 - id: CYP-U05-003
   greek: η εμπορική ναυτιλία της Κύπρου
   phonetic_hint: ee ehm-boh-ree-KEE nahf-tee-LEE-ah tees KEE-proo
@@ -96,8 +100,10 @@ entries:
     στη Λεμεσό.
   example2_en: The Shipping Deputy Ministry of the Republic of Cyprus is headquartered
     in Limassol.
-  audio: null
-  status: pending_tts
+  audio: i-emporiki-naytilia--b85956.mp3
+  status: verified
+  example_audio: i-kypros-diathetei-e-82b21e.mp3
+  example2_audio: to-yfypoyrgeio-nayti-6b4c33.mp3
 - id: CYP-U05-004
   greek: η Αποκλειστική Οικονομική Ζώνη (ΑΟΖ) και οι υδρογονάνθρακες
   phonetic_hint: ee ah-poh-klee-stee-KEE ee-koh-noh-mee-KEE ZOH-nee (ah-oh-ZEH) keh
@@ -120,8 +126,10 @@ entries:
     και Βιομηχανίας.
   example2_en: The Hydrocarbons Service falls under the Ministry of Energy, Commerce
     and Industry.
-  audio: null
-  status: pending_tts
+  audio: i-apokleistiki-oikon-dacf42.mp3
+  status: verified
+  example_audio: to-proto-koitasma-fy-a8fa4e.mp3
+  example2_audio: i-ypiresia-ydrogonan-9a9dfe.mp3
 - id: CYP-U05-005
   greek: — Ποιος είναι ο κανονικός συντελεστής ΦΠΑ στην Κύπρο και ποιος ο συντελεστής
     σε βασικά είδη όπως το γάλα και το ψωμί; — 19% ο κανονικός και 0% (ή 5%) στα βασικά
@@ -144,8 +152,10 @@ entries:
     εφαρμόζεται μηδενικός συντελεστής ΦΠΑ (0%).
   example2_en: On basic essential goods, such as milk, bread, and eggs, a zero VAT
     rate (0%) applies.
-  audio: null
-  status: pending_tts
+  audio: poios-einai-o-kanoni-f571cf.mp3
+  status: verified
+  example_audio: o-kanonikos-synteles-f74b5a.mp3
+  example2_audio: se-vasika-agatha-pro-4ae88d.mp3
 - id: CYP-U05-006
   greek: το Γενικό Σύστημα Υγείας (ΓεΣΥ)
   phonetic_hint: toh yeh-nee-KOH SEE-stee-mah ee-YEE-ahs (yeh-SEE)
@@ -166,8 +176,10 @@ entries:
     εκδίδει παραπεμπτικά για ειδικούς γιατρούς.
   example2_en: Every GeSY beneficiary registers with a Personal Doctor, who issues
     referrals to specialist doctors.
-  audio: null
-  status: pending_tts
+  audio: to-geniko-systima-yg-d72764.mp3
+  status: verified
+  example_audio: to-geniko-systima-yg-eebddf.mp3
+  example2_audio: kathe-dikaioychos-to-9942c2.mp3
 - id: CYP-U05-007
   greek: ο Εθνικός Κατώτατος Μισθός
   phonetic_hint: oh eth-nee-KOHS kah-TOH-tah-tos mee-STHOHS
@@ -189,8 +201,10 @@ entries:
     απασχόλησης καθορίστηκε στα 900 ευρώ.
   example2_en: For the first six months of employment, the full-time minimum wage
     is set at 900 euros.
-  audio: null
-  status: pending_tts
+  audio: o-ethnikos-katotatos-ada8db.mp3
+  status: verified
+  example_audio: o-ethnikos-katotatos-32a977.mp3
+  example2_audio: gia-toys-protoys-exi-88241c.mp3
 - id: CYP-U05-008
   greek: οι Κοινωνικές Ασφαλίσεις (ΥΚΑ)
   phonetic_hint: ee kee-noh-nee-KEHS ah-sfah-LEE-sees (EE-KAH)
@@ -212,8 +226,10 @@ entries:
     ασθενείας και ανεργίας.
   example2_en: The Social Insurance Services pay pensions, maternity allowance, sickness
     benefit, and unemployment benefit.
-  audio: null
-  status: pending_tts
+  audio: oi-koinonikes-asfali-fba3d4.mp3
+  status: verified
+  example_audio: kathe-ergazomenos-st-aba374.mp3
+  example2_audio: oi-ypiresies-koinoni-5f7b99.mp3
 - id: CYP-U05-009
   greek: — Σε ποια πλευρά του δρόμου οδηγούν τα οχήματα στην Κύπρο; — Στην αριστερή
     πλευρά.
@@ -236,8 +252,10 @@ entries:
     τα 100 χιλιόμετρα την ώρα.
   example2_en: The maximum speed limit on the motorways of Cyprus is 100 kilometers
     per hour.
-  audio: null
-  status: pending_tts
+  audio: se-poia-pleyra-toy-d-fe7a0e.mp3
+  status: verified
+  example_audio: stin-kypro-i-odigisi-233998.mp3
+  example2_audio: to-anotato-orio-tach-d1ba7a.mp3
 - id: CYP-U05-010
   greek: — Ποια είναι τα δύο νόμιμα διεθνή αεροδρόμια της Κυπριακής Δημοκρατίας; —
     Το Διεθνές Αεροδρόμιο Λάρνακας και το Διεθνές Αεροδρόμιο Πάφου.
@@ -260,8 +278,10 @@ entries:
     και της Αμμοχώστου στα κατεχόμενα είναι παράνομα σημεία εισόδου.
   example2_en: Tymbou (Ercan) airport as well as the ports of Kyrenia and Famagusta
     in the occupied areas are illegal points of entry.
-  audio: null
-  status: pending_tts
+  audio: poia-einai-ta-dyo-no-0f70dc.mp3
+  status: verified
+  example_audio: ta-mona-nomima-aerod-7ca5c6.mp3
+  example2_audio: to-aerodromio-tis-ty-e41678.mp3
 - id: CYP-U05-011
   greek: τα μέσα μαζικής μεταφοράς στην Κύπρο (τα λεωφορεία)
   phonetic_hint: tah MEH-sah mah-zee-KEES meh-tah-foh-RAHS steen KEE-proh (tah leh-oh-foh-REE-ah)
@@ -283,8 +303,10 @@ entries:
     όλες τις ελεύθερες πόλεις της Κύπρου.
   example2_en: The green InterCity buses connect all the free cities of Cyprus on
     a daily basis.
-  audio: null
-  status: pending_tts
+  audio: ta-mesa-mazikis-meta-397c0b.mp3
+  status: verified
+  example_audio: stin-kypro-den-yparc-313b6c.mp3
+  example2_audio: ta-prasina-yperastik-0a4076.mp3
 - id: CYP-U05-012
   greek: — Ποιοι είναι οι τηλεφωνικοί αριθμοί έκτακτης ανάγκης στην Κύπρο; — Το 112
     και το 199.
@@ -306,8 +328,10 @@ entries:
     Δασών.
   example2_en: For forest fires, the special hotline 1407 of the Department of Forests
     also operates.
-  audio: null
-  status: pending_tts
+  audio: poioi-einai-oi-tilef-dcae94.mp3
+  status: verified
+  example_audio: se-periptosi-ektakti-ce3304.mp3
+  example2_audio: gia-dasikes-pyrkagie-9c4815.mp3
 - id: CYP-U05-013
   greek: — Ποιος είναι ο διεθνής τηλεφωνικός κωδικός κλήσης της Κύπρου; — Το +357
     (00357).
@@ -327,8 +351,10 @@ entries:
     στη Λάρνακα από 24, στην Πάφο από 26 και στην Αμμόχωστο από 23.
   example2_en: Landline phones in Nicosia start with 22, in Limassol with 25, in Larnaca
     with 24, in Paphos with 26, and in Famagusta with 23.
-  audio: null
-  status: pending_tts
+  audio: poios-einai-o-diethn-c7baec.mp3
+  status: verified
+  example_audio: o-diethnis-tilefonik-f66ef1.mp3
+  example2_audio: ta-stathera-tilefona-94d92f.mp3
 - id: CYP-U05-014
   greek: τα Κέντρα Εξυπηρέτησης του Πολίτη (ΚΕΠ)
   phonetic_hint: tah KEHN-drah ehk-see-pee-REH-tee-sees too poh-LEE-tee (KEHP)
@@ -351,8 +377,10 @@ entries:
     Ταχυδρομείων.
   example2_en: Alongside them, Citizen Centers (KEPO) also operate through Cyprus
     Post.
-  audio: null
-  status: pending_tts
+  audio: ta-kentra-exypiretis-900a0f.mp3
+  status: verified
+  example_audio: ta-kentra-exypiretis-5042cf.mp3
+  example2_audio: parallila-leitoyrgoy-a2cc96.mp3
 - id: CYP-U05-015
   greek: η Αρχή Ηλεκτρισμού Κύπρου (ΑΗΚ)
   phonetic_hint: ee ahr-KHEE ee-lehk-tree-ZMOO KEE-proo (ah-ee-KAH)
@@ -373,8 +401,10 @@ entries:
     G) με τάση 230 βολτ.
   example2_en: In Cyprus, three-pin British-style sockets (Type G) with a voltage
     of 230 volts are used.
-  audio: null
-  status: pending_tts
+  audio: i-archi-ilektrismoy--b7e2aa.mp3
+  status: verified
+  example_audio: i-archi-ilektrismoy--279764.mp3
+  example2_audio: stin-kypro-chrisimop-8100ba.mp3
 - id: CYP-U05-016
   greek: η Αρχή Τηλεπικοινωνιών Κύπρου (ΑΤΗΚ / Cyta)
   phonetic_hint: ee ahr-KHEE tee-leh-pee-kee-noh-nee-ON KEE-proo (CYTA)
@@ -394,8 +424,10 @@ entries:
     εταιρείες όπως η Epic, η Cablenet και η Primetel.
   example2_en: Private companies such as Epic, Cablenet, and Primetel also operate
     in Cyprus's telecommunications market.
-  audio: null
-  status: pending_tts
+  audio: i-archi-tilepikoinon-db463a.mp3
+  status: verified
+  example_audio: i-archi-tilepikoinon-dccd61.mp3
+  example2_audio: stin-agora-tilepikoi-fdc8c7.mp3
 - id: CYP-U05-017
   greek: το Ραδιοφωνικό Ίδρυμα Κύπρου (ΡΙΚ)
   phonetic_hint: toh rah-thee-oh-foh-nee-KOH EE-three-mah KEE-proo (REEK)
@@ -414,8 +446,10 @@ entries:
   example2_el: Το ΡΙΚ μεταδίδει προγράμματα στην ελληνική, την τουρκική, την αγγλική
     και την αρμενική γλώσσα.
   example2_en: RIK broadcasts programs in Greek, Turkish, English, and Armenian.
-  audio: null
-  status: pending_tts
+  audio: to-radiofoniko-idrym-f323f9.mp3
+  status: verified
+  example_audio: to-radiofoniko-idrym-4e85ed.mp3
+  example2_audio: to-rik-metadidei-pro-771a49.mp3
 - id: CYP-U05-018
   greek: οι επίσημες αργίες της Κύπρου (25 Μαρτίου, 1 Απριλίου, 1 Οκτωβρίου, 28 Οκτωβρίου)
   phonetic_hint: ee eh-PEE-see-mehs ahr-YEE-ehs tees KEE-proo
@@ -439,8 +473,10 @@ entries:
     και η 15η Αυγούστου.
   example2_en: March 25th, October 28th, May 1st, and August 15th are also official
     public holidays.
-  audio: null
-  status: pending_tts
+  audio: oi-episimes-argies-t-9cc4a9.mp3
+  status: verified
+  example_audio: i-1i-aprilioy-enarxi-9f7fdb.mp3
+  example2_audio: episimes-argies-eina-9ad865.mp3
 - id: CYP-U05-019
   greek: η ψηφιακή πύλη «gov.cy» και η «Αριάδνη»
   phonetic_hint: ee psee-fyah-KEE PEE-lee gov.cy keh ee ah-ree-AHTH-nee
@@ -461,8 +497,10 @@ entries:
     γίνεται ηλεκτρονικά μέσω της πλατφόρμας JCCsmart.
   example2_en: Payment of government fees, taxes, and naturalization exam fees is
     done electronically via the JCCsmart platform.
-  audio: null
-  status: pending_tts
+  audio: i-psifiaki-pyli-gov--872f3f.mp3
+  status: verified
+  example_audio: meso-tis-kyvernitiki-a87ff1.mp3
+  example2_audio: i-pliromi-kyvernitik-49bce4.mp3
 - id: CYP-U05-020
   greek: οι μονάδες αφαλάτωσης νερού
   phonetic_hint: ee moh-NAH-thehs ah-fah-LAH-toh-sees neh-ROO
@@ -485,8 +523,10 @@ entries:
     και των υδατικών πόρων.
   example2_en: The Water Development Department is responsible for managing dams and
     water resources.
-  audio: null
-  status: pending_tts
+  audio: oi-monades-afalatosi-d28c97.mp3
+  status: verified
+  example_audio: logo-tis-leipsydrias-7ddf22.mp3
+  example2_audio: to-tmima-anaptyxeos--51e0f0.mp3
 - id: CYP-U05-021
   greek: το Τμήμα Αρχείου Πληθυσμού και Μετανάστευσης (και το Υφυπουργείο Μετανάστευσης)
   phonetic_hint: toh TMEE-mah ahr-KHEE-oo plee-thee-ZMOO keh meh-tah-NAH-stef-sees
@@ -508,8 +548,10 @@ entries:
     Προστασίας.
   example2_en: In 2024, the Deputy Ministry of Migration and International Protection
     was established in Cyprus.
-  audio: null
-  status: pending_tts
+  audio: to-tmima-archeioy-pl-db37d2.mp3
+  status: verified
+  example_audio: oi-aitiseis-gia-poli-608a20.mp3
+  example2_audio: to-2024-idrythike-st-24d174.mp3
 - id: CYP-U05-022
   greek: ο 13ος μισθός και η ΑΤΑ (Αυτόματη Τιμαριθμική Αναπροσαρμογή)
   phonetic_hint: oh theh-kah-tos TREE-tos mee-STHOHS keh ee AH-TAH
@@ -530,8 +572,10 @@ entries:
     Δεκέμβριο πριν από τις γιορτές των Χριστουγέννων.
   example2_en: The thirteenth (13th) salary is paid to employees in December before
     the Christmas holidays.
-  audio: null
-  status: pending_tts
+  audio: o-13os-misthos-kai-i-a0ab1b.mp3
+  status: verified
+  example_audio: i-aytomati-timarithm-b0c26d.mp3
+  example2_audio: o-dekatos-tritos-13o-85588a.mp3
 - id: CYP-U05-023
   greek: η Γαλάζια Σημαία στις παραλίες της Κύπρου
   phonetic_hint: ee ghah-LAH-zyah see-MEH-ah stees pah-rah-LEE-ehs tees KEE-proo
@@ -553,8 +597,10 @@ entries:
     με Γαλάζια Σημαία στην Κύπρο.
   example2_en: The Municipality of Ayia Napa has the largest number of Blue Flag-awarded
     beaches in Cyprus.
-  audio: null
-  status: pending_tts
+  audio: i-galazia-simaia-sti-fbcaf6.mp3
+  status: verified
+  example_audio: i-kypros-katatasseta-c60473.mp3
+  example2_audio: o-dimos-agias-napas--064686.mp3
 - id: CYP-U05-024
   greek: ο εταιρικός φόρος στην Κύπρο (12,5% / 15%)
   phonetic_hint: oh eh-teh-ree-KOHS FOH-ros steen KEE-proh
@@ -575,8 +621,10 @@ entries:
     Δημοκρατίας.
   example2_en: The Tax Department falls under the Ministry of Finance of the Republic
     of Cyprus.
-  audio: null
-  status: pending_tts
+  audio: o-etairikos-foros-st-d15767.mp3
+  status: verified
+  example_audio: to-eynoiko-forologik-d12e3e.mp3
+  example2_audio: to-tmima-forologias--bd4018.mp3
 - id: CYP-U05-025
   greek: το αφορολόγητο εισόδημα φυσικών προσώπων (19.500 ευρώ)
   phonetic_hint: toh ah-foh-roh-LOH-yee-toh ee-SOH-thee-mah fee-see-KON proh-SOH-pon
@@ -596,8 +644,10 @@ entries:
     μέσω του συστήματος TaxisNet.
   example2_en: Every taxpayer submits their tax return electronically through the
     TaxisNet system.
-  audio: null
-  status: pending_tts
+  audio: to-aforologito-eisod-37e5c2.mp3
+  status: verified
+  example_audio: stin-kypro-to-etisio-e70158.mp3
+  example2_audio: kathe-forologoymenos-a67294.mp3
 - id: CYP-U05-026
   greek: η Αστυνομία Κύπρου και η Πυροσβεστική Υπηρεσία
   phonetic_hint: ee ah-stee-noh-MEE-ah KEE-proo keh ee pee-roh-sveh-stee-KEE ee-pee-reh-SEE-ah
@@ -615,8 +665,10 @@ entries:
     and Public Order.
   example2_el: Ο Αρχηγός της Αστυνομίας διορίζεται από τον Πρόεδρο της Δημοκρατίας.
   example2_en: The Chief of Police is appointed by the President of the Republic.
-  audio: null
-  status: pending_tts
+  audio: i-astynomia-kyproy-k-01fe7b.mp3
+  status: verified
+  example_audio: i-astynomia-kyproy-k-465ffd.mp3
+  example2_audio: o-archigos-tis-astyn-6d0286.mp3
 - id: CYP-U05-027
   greek: η Εθνική Φρουρά
   phonetic_hint: ee eth-nee-KEE froo-RAH
@@ -636,8 +688,10 @@ entries:
     (14) μήνες.
   example2_en: Military service in the National Guard has a duration of fourteen (14)
     months.
-  audio: null
-  status: pending_tts
+  audio: i-ethniki-froyra-9fd698.mp3
+  status: verified
+  example_audio: i-ethniki-froyra-idr-279bf1.mp3
+  example2_audio: i-stratiotiki-thitei-1cba03.mp3
 - id: CYP-U05-028
   greek: ο Οργανισμός Κρατικών Υπηρεσιών Υγείας (ΟΚΥπΥ)
   phonetic_hint: oh or-ghah-nee-ZMOHS krah-tee-KON ee-pee-reh-see-ON ee-YEE-ahs (oh-kee-PEE)
@@ -658,8 +712,10 @@ entries:
     νοσοκομείο μητέρας και παιδιού.
   example2_en: The Archbishop Makarios III Hospital in Nicosia is the specialized
     mother and child hospital.
-  audio: null
-  status: pending_tts
+  audio: o-organismos-kratiko-4ed92b.mp3
+  status: verified
+  example_audio: o-okypy-diacheirizet-63ab83.mp3
+  example2_audio: to-nosokomeio-archie-d614db.mp3
 - id: CYP-U05-029
   greek: το Τμήμα Κτηματολογίου και Χωρομετρίας
   phonetic_hint: toh TMEE-mah ktee-mah-toh-loh-YEE-oo keh khoh-roh-meh-TREE-ahs
@@ -679,8 +735,10 @@ entries:
   example2_el: Υπάγεται διοικητικά στο Υπουργείο Εσωτερικών της Κυπριακής Δημοκρατίας.
   example2_en: It falls administratively under the Ministry of Interior of the Republic
     of Cyprus.
-  audio: null
-  status: pending_tts
+  audio: to-tmima-ktimatologi-559c38.mp3
+  status: verified
+  example_audio: to-tmima-ktimatologi-6bdfa2.mp3
+  example2_audio: ypagetai-dioikitika--11ba08.mp3
 - id: CYP-U05-030
   greek: η ώρα Κύπρου (Ζώνη Ώρας Ανατολικής Ευρώπης, UTC+2 / UTC+3)
   phonetic_hint: ee OH-rah KEE-proo (ZOH-nee OH-rahs ah-nah-toh-lee-KEES ev-ROH-pees)
@@ -700,5 +758,7 @@ entries:
     και σε χειμερινή την τελευταία Κυριακή του Οκτωβρίου.
   example2_en: The change to daylight saving time takes place on the last Sunday of
     March and to winter time on the last Sunday of October.
-  audio: null
-  status: pending_tts
+  audio: i-ora-kyproy-zoni-or-82d777.mp3
+  status: verified
+  example_audio: i-kypros-anikei-sti--c5de48.mp3
+  example2_audio: i-allagi-tis-oras-se-c183b6.mp3
